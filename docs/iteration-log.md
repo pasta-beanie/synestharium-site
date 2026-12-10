@@ -185,3 +185,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **Worth a look:** The Mind holds 79 of 125, because I tagged most psychology reels with it when adding the archive (change 0). Retagging some would make the chips more useful; it's the `themes:` line on each entry in `content/transmissions.ts`.
 - **Undo:** revert the commit.
 - **Commit:** `8d567d7`
+
+## 26. Reel rows keep four columns on tablets
+
+- **What:** the homepage reel row and the Related row stay at four columns down to 600px wide (they dropped to two at 820px, making each card about 340×600 px on a tablet). Between 600 and 820px the cards show title and date only, without synopsis and theme tags. Below 600px it's two columns and four cards, as before. Media queries for `.reel-row` in `app/style.css`.
+- **Undo:** revert the commit.
