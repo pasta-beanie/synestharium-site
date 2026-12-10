@@ -245,3 +245,9 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** `/archive` showed all 125 works as one unbroken list. It now has the same month headings as the transmissions grid ("December 2026 · 10"). The grouping helper (`monthKey`, `byMonth`) moved from `app/(site)/transmissions/page.tsx` into `lib/archive.ts` so both pages share it; `EntryList` in `app/_ui/archive-ui.tsx` takes an optional heading level so card titles sit under the month heading. Files: `app/(site)/archive/page.tsx`, `app/(site)/transmissions/page.tsx`, `app/_ui/archive-ui.tsx`, `lib/archive.ts`.
 - **Undo:** revert the commit.
 - **Commit:** `a4f995d`
+
+## 35. Lighter transmissions and archive pages
+
+- **What:** the line figures on cards without a poster are now a client component. The HTML still contains each drawn figure, but React's hydration data carries only the slug instead of a second copy of every circle and line. The transmissions page went from 668 KB to 543 KB (108 KB to 84 KB compressed). File: `app/_ui/slug-figure.tsx` (one line, `"use client"`).
+- **Check:** the figure is seeded from the slug and rounded to two decimals, so server and browser draw the same thing.
+- **Undo:** revert the commit.
