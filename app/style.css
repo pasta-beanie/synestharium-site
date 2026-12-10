@@ -169,7 +169,9 @@ input[type=email], input[type=text], .account-panel input { display: block; widt
 .theme-list span { color: var(--muted); }
 .entry-list { display: grid; border-top: 1px solid var(--line); }
 .entry-list .entry { grid-template-columns: minmax(120px, 240px) minmax(0, 1fr); gap: clamp(16px, 3vw, 36px); padding-block: 28px; border-bottom: 1px solid var(--line); }
-.entry-list .entry-vertical .entry-art { aspect-ratio: 16 / 9; }
+/* Reels in list rows: a narrower 3:4 thumbnail keeps the centred figure whole (16:9 cropped it to a black strip). */
+.entry-list .entry-vertical { grid-template-columns: minmax(84px, 150px) minmax(0, 1fr); }
+.entry-list .entry-vertical .entry-art { aspect-ratio: 3 / 4; }
 .theme-filter { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
 .theme-filter a, .theme-filter button { padding: 6px 14px; border: 1px solid var(--line-strong); border-radius: 999px; font-size: 13px; color: var(--muted); }
 .theme-filter a:hover, .theme-filter button:hover { color: var(--text); border-color: var(--muted); }
@@ -297,6 +299,7 @@ html[data-story] [data-reveal][data-shown] { opacity: 1; transform: none; }
   .theme-index li { grid-template-columns: 36px minmax(0, 1fr); }
   .theme-count { grid-column: 2; }
   .entry-list .entry { grid-template-columns: 112px minmax(0, 1fr); padding-block: 22px; }
+  .entry-list .entry-vertical { grid-template-columns: 84px minmax(0, 1fr); }
   .entry-list .entry-synopsis { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
   .sources li { grid-template-columns: minmax(0, 1fr); gap: 2px; }
 }

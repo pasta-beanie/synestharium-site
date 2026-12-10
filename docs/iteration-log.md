@@ -165,3 +165,9 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** on `/transmissions` the theme chips are now toggle buttons that filter the grid on the page, combined with the search (for example The Mind + "memory"), instead of linking away to the archive theme pages. The theme and the search are kept in the address (`/transmissions?theme=mind&q=memory`), so a filtered view can be bookmarked or shared, and the page restores it on arrival. With no matches there's a "Show everything" reset. Files: `app/_ui/transmission-browser.tsx`, `app/(site)/transmissions/page.tsx`, `.theme-filter button` rules in `app/style.css`. The archive theme pages are unchanged.
 - **Undo:** revert the commit.
 - **Commit:** `eb40856`
+
+## 23. Reel thumbnails in archive and theme lists: 3:4 instead of 16:9
+
+- **What:** in the list rows of `/archive` and the theme pages, reels get a narrower 3:4 thumbnail (84px wide on phones, up to 150px on desktop) instead of a wide 16:9 box. Three rules for `.entry-list .entry-vertical` in `app/style.css`.
+- **Why:** checked live on a phone: cropping a tall 9:16 still into 16:9 left a thin black strip where the figure barely showed.
+- **Undo:** revert the commit.
