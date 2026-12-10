@@ -13,6 +13,8 @@ export type Source = {
   year?: number;
   url?: string;
   kind: "research" | "book" | "essay" | "lecture";
+  /** How the source was read, when it matters (for example "the report was read, not the paper"). */
+  note?: string;
 };
 
 export type Transmission = {

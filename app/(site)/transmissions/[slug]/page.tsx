@@ -103,6 +103,7 @@ export default async function TransmissionPage({ params }: { params: Promise<{ s
         <span>
           {source.url ? <a href={source.url} rel="noopener">{source.title}</a> : <cite>{source.title}</cite>}
           {(source.author || source.year) && <span className="muted"> · {[source.author, source.year].filter(Boolean).join(", ")}</span>}
+          {source.note && <span className="source-note">{source.note}</span>}
         </span>
       </li>)}</ul>
     </section>}

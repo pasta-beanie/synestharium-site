@@ -52,6 +52,9 @@ export const transmissions: Transmission[] = [
       "Every ring here belongs to one centre until others arrive and the field reorganises around them.",
       "What would you notice if the part of you that runs the show went quiet?",
     ],
+    sources: [
+      { title: "Neural correlates of the psychedelic state as determined by fMRI studies with psilocybin", author: "Carhart-Harris et al.", year: 2012, kind: "research", url: "https://doi.org/10.1073/pnas.1119598109", note: "Read via the PubMed abstract." },
+    ],
   },
   {
     slug: "identical-parts-can-split-into-order-and-chaos",
@@ -75,6 +78,9 @@ export const transmissions: Transmission[] = [
       "Physicists Kuramoto and Battogtokh showed that a network of identical oscillators, all following one rule, can split into a region that moves in sync and a region that never does. The pattern is called a chimera state. In 2015, Mark Panaggio and Daniel Abrams showed it on the surface of a sphere, where the spirals appear in pairs. This is a result in mathematics and simulation. The authors only suggest that hearts or brains could behave this way.",
       "The visual is that system: every point on the sphere is one oscillator, smooth stripes are agreement, and the grain inside each whorl is where it fails.",
       "Where in your life do the same rules produce both harmony and noise?",
+    ],
+    sources: [
+      { title: "Chimera states on the surface of a sphere", author: "Panaggio and Abrams", year: 2015, kind: "research", url: "https://arxiv.org/abs/1405.2047" },
     ],
   },
   {
@@ -101,6 +107,9 @@ export const transmissions: Transmission[] = [
       "The visual is a generative maze whose paths keep rerouting and never settle.",
       "Where does your mind go when nothing is asking for it?",
     ],
+    sources: [
+      { title: "A Wandering Mind Is an Unhappy Mind", author: "Killingsworth and Gilbert", year: 2010, kind: "research", url: "https://news.harvard.edu/gazette/story/2010/11/wandering-mind-not-a-happy-mind/", note: "Harvard Gazette report on the Science paper; the report was read, not the paper itself." },
+    ],
   },
   {
     slug: "your-brain-is-full-of-spirals",
@@ -126,6 +135,9 @@ export const transmissions: Transmission[] = [
       "Two swirls of filaments, each turning around its own centre, trading strands and never settling.",
       "What would it mean if a thought had a direction of rotation?",
     ],
+    sources: [
+      { title: "Interacting spiral wave patterns underlie complex brain dynamics and are related to cognitive processing", author: "Xu, Long, Feng and Gong", year: 2023, kind: "research", url: "https://www.sydney.edu.au/news-opinion/news/2023/06/16/scientists-discover-spiral-shaped-signals-that-organise-brain-activity.html", note: "University of Sydney report on the Nature Human Behaviour paper, which is paywalled; the report was read, not the paper itself." },
+    ],
   },
   {
     slug: "no-one-is-leading-the-flock",
@@ -149,6 +161,9 @@ export const transmissions: Transmission[] = [
       "Between 2005 and 2006, Michele Ballerini and colleagues photographed starling flocks over Rome and rebuilt each bird's position in three dimensions. Every starling was tracking only six or seven neighbours, however near or far they were. The researchers argue this keeps a flock together when a predator strikes, though that part rests on simulations, not observation.",
       "Each filament here is one path. Nothing in the cloud steers it.",
       "Who are the six or seven people your own direction comes from?",
+    ],
+    sources: [
+      { title: "Interaction ruling animal collective behavior depends on topological rather than metric distance", author: "Ballerini et al.", year: 2008, kind: "research", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2234121" },
     ],
   },
   {
