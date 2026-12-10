@@ -265,7 +265,9 @@ html[data-story] [data-reveal][data-shown] { opacity: 1; transform: none; }
   .primary-nav a[aria-current="page"] { border-bottom-color: var(--line); color: var(--accent); }
   .account-nav { border: 0; padding: 0; gap: 24px; font-size: 15px; }
   .transmission-layout, .collective-intro { grid-template-columns: minmax(0, 1fr); }
-  .transmission-layout .reel { max-width: 400px; width: 100%; margin-inline: auto; }
+  /* Narrow screens: cap the player at 58% of the screen height, keeping 9:16, so the title shows on first view. */
+  .transmission-layout .reel { max-width: min(400px, calc(58svh * 9 / 16)); width: 100%; margin-inline: auto; }
+  .transmission-layout .reel:has(.reel-frame) { max-width: 400px; }
   .transmission-info { position: static; }
   .registers { grid-template-columns: minmax(0, 1fr); }
 }

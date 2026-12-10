@@ -58,3 +58,9 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **Why:** six cards in a four-column grid left a half-empty second row.
 - **Undo:** revert the commit.
 - **Commit:** `6213cc3`
+
+## 7. Reel pages on phones: title visible on first view
+
+- **What:** below 900px wide, the reel player is capped at 58% of the screen height (keeping 9:16, so it narrows), which brings the title and synopsis into the first screen. Once a reel is playing the cap lifts back to 400px, because Instagram's embed needs the width. Two rules under `.transmission-layout .reel` in `app/style.css`.
+- **Why:** on a phone the page opened on a full-screen blank player with nothing saying what it was.
+- **Undo:** revert the commit.
