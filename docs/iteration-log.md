@@ -416,3 +416,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** the site had no favicon (`/favicon.ico` returned 404), so tabs and bookmarks showed a blank page icon. `app/icon.svg` is the site's own seven-circle seed mark (the `SeedMark` in `app/_ui/icons.tsx`) in the accent blue on a black rounded square; Next.js links it on every page.
 - **Undo:** delete `app/icon.svg`, or revert the commit.
+- **Commit:** `8a789dc`
