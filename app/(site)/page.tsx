@@ -29,6 +29,17 @@ function Section({ id, number, label, title, children, className = "" }: {
   </section>;
 }
 
+// Who publishes the site, for search engines: the project and its Instagram channel.
+const siteUrl = new URL(process.env.SITE_URL || "https://synestharium.com").origin;
+const siteJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "Organization", "@id": siteUrl + "/#org", name: "Synestharium", url: siteUrl,
+      sameAs: [instagramProfile] },
+    { "@type": "WebSite", "@id": siteUrl + "/#site", name: "Synestharium", url: siteUrl, publisher: { "@id": siteUrl + "/#org" } },
+  ],
+};
+
 export default function Home() {
   const reels = featuredTransmissions(8);
   const studio = archive.filter((entry) => entry.format !== "transmission");
@@ -38,6 +49,7 @@ export default function Home() {
   const sample = editionSample(edition);
 
   return <div className="home">
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(siteJsonLd).replace(/</g, "\\u003c") }} />
     <ScrollStory />
     <section className="hero" aria-labelledby="hero-title">
       <div className="hero-art" aria-hidden="true"><SeedField /></div>
