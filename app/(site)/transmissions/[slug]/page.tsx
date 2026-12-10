@@ -50,6 +50,12 @@ export default async function TransmissionPage({ params }: { params: Promise<{ s
     ...(Number.isFinite(minutes) && Number.isFinite(seconds) ? { duration: `PT${minutes}M${seconds}S` } : {}),
     ...(entry.transcript ? { transcript: entry.transcript.join("\n\n") } : {}),
   } : null;
+  // Jump links to the sections below the player, for pages long enough to need them.
+  const jumps = [
+    notes.length > 0 && { href: "#notes-title", label: "Notes" },
+    entry.transcript && entry.transcript.length > 0 && { href: "#transcript-title", label: "Transcript" },
+    entry.sources && entry.sources.length > 0 && { href: "#sources-title", label: "Sources" },
+  ].filter((jump): jump is { href: string; label: string } => Boolean(jump));
   const edition = editionForSample(entry.slug);
 
   return <article className="wrap page transmission">
@@ -76,6 +82,9 @@ export default async function TransmissionPage({ params }: { params: Promise<{ s
           <ThemeList ids={entry.themes} href={(id) => "/transmissions?theme=" + id} />
           <ShareButton title={entry.title} />
         </div>
+        {jumps.length > 1 && <nav className="jump-row mono" aria-label="On this page">
+          {jumps.map((jump) => <a key={jump.href} href={jump.href}>{jump.label}</a>)}
+        </nav>}
         {entry.register && entry.register.length > 0 && <section className="register-note" aria-labelledby="register-title">
           <h2 id="register-title" className="label mono">Kinds of claim in this piece</h2>
           <dl className="registers compact">{entry.register.map((id) => <div key={id} className={"register register-" + id}>

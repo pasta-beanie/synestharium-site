@@ -337,3 +337,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** change 46's desktop-only padding rule sat above the main search-box rule in the stylesheet and lost to it, so on desktop typed text could run under the "/" hint. The rule is now more specific (`.search-row .search-input`). File: `app/style.css`.
 - **Undo:** revert the commit.
 - **Commit:** `53cb477`
+
+## 50. Jump links on longer reel pages
+
+- **What:** under the tags and Share button, reel pages with at least two of Notes, Transcript and Sources show a quiet row of jump links to them ("NOTES  TRANSCRIPT  SOURCES"). The headings they jump to stop clear of the sticky site header. Files: `app/(site)/transmissions/[slug]/page.tsx`; `.jump-row` and a `scroll-margin-top` rule in `app/style.css`.
+- **Undo:** revert the commit.
