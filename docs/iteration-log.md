@@ -295,3 +295,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** cards without a poster drew one of four figures, so neighbours often matched (two near-identical rosettes side by side in a Related row). Three more kinds join them, in the same thin-line style: a spiral, a sunflower (golden-angle) dot pattern, and a field of parallel lines bent by one disturbance. Every slug is re-dealt across seven kinds, so most existing cards change figure. The new shapes use one decimal place and single paths to keep weight down: the transmissions page is 93 KB compressed (84 KB after change 35; 108 KB before it). Files: `app/_ui/slug-figure.tsx`; `.slug-figure-dots` in `app/style.css`.
 - **Undo:** revert the commit (cards go back to the four kinds and their previous figures).
 - **Commit:** `a134943`
+
+## 43. RSS items tagged with their themes
+
+- **What:** each feed item lists its themes as `<category>` tags ("Consciousness", "The Mind"), so feed readers can group or filter them. File: `app/feed.xml/route.ts`.
+- **Undo:** revert the commit.

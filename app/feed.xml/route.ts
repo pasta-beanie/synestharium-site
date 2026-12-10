@@ -1,4 +1,5 @@
 import { notesBeyondSynopsis, transmissions } from "@/lib/archive";
+import { findTheme } from "@/lib/themes";
 
 // RSS feed of every transmission, newest first, built once at deploy.
 export const dynamic = "force-static";
@@ -22,6 +23,7 @@ export function GET() {
       <guid isPermaLink="true">${url}</guid>
       ${entry.published ? `<pubDate>${rfc822(entry.published)}</pubDate>` : ""}
       <description>${escape(body.join("\n\n"))}</description>
+${entry.themes.map((id) => `      <category>${escape(findTheme(id)?.title ?? id)}</category>`).join("\n")}
     </item>`;
   }).join("\n");
   const newest = transmissions.find((entry) => entry.published)?.published;
