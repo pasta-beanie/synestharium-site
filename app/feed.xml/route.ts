@@ -1,4 +1,4 @@
-import { transmissions } from "@/lib/archive";
+import { notesBeyondSynopsis, transmissions } from "@/lib/archive";
 
 // RSS feed of every transmission, newest first, built once at deploy.
 export const dynamic = "force-static";
@@ -15,7 +15,7 @@ export function GET() {
     const url = site + "/transmissions/" + entry.slug;
     const sources = (entry.sources ?? []).map((source) =>
       "Source: " + [source.title, source.author, source.year].filter(Boolean).join(", ") + (source.url ? " " + source.url : ""));
-    const body = [entry.synopsis, ...(entry.notes ?? []).filter((paragraph) => paragraph !== entry.synopsis), ...sources];
+    const body = [entry.synopsis, ...notesBeyondSynopsis(entry), ...sources];
     return `    <item>
       <title>${escape(entry.title)}</title>
       <link>${url}</link>

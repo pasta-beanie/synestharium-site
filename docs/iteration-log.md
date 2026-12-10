@@ -276,3 +276,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** each feed item's description now ends with its sources, one line each ("Source: title, authors, year, link"). File: `app/feed.xml/route.ts`.
 - **Undo:** revert the commit.
 - **Commit:** `4a1bd04`
+
+## 40. Notes no longer repeat the synopsis
+
+- **What:** on 44 reels the Notes section opened with the same sentence shown just above it as the synopsis. A new helper, `notesBeyondSynopsis` in `lib/archive.ts`, drops that opening sentence (and, as before, any paragraph identical to the synopsis) on the reel page and in the RSS feed. Ben's wording is not changed, only not shown twice; the data in `content/transmissions.ts` is untouched. Files: `lib/archive.ts`, `app/(site)/transmissions/[slug]/page.tsx`, `app/feed.xml/route.ts`.
+- **Undo:** revert the commit.

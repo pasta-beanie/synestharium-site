@@ -5,7 +5,7 @@ import { EntryCard, ThemeList } from "@/app/_ui/archive-ui";
 import { Reel } from "@/app/_ui/reel";
 import { ShareButton } from "@/app/_ui/share-button";
 import {
-  adjacentTransmissions, findTransmission, formatDate, reelEmbedSrc, reelPageHref, registerLabel, relatedEntries, transmissions,
+  adjacentTransmissions, findTransmission, formatDate, notesBeyondSynopsis, reelEmbedSrc, reelPageHref, registerLabel, relatedEntries, transmissions,
 } from "@/lib/archive";
 import { editionForSample, editionMonth } from "@/lib/editions";
 
@@ -31,8 +31,8 @@ export default async function TransmissionPage({ params }: { params: Promise<{ s
   if (!entry) notFound();
   const related = relatedEntries(entry.slug, entry.related, 4);
   const { newer, older } = adjacentTransmissions(entry.slug);
-  // The synopsis already sits under the title, so a note paragraph that repeats it word for word is skipped.
-  const notes = (entry.notes ?? []).filter((paragraph) => paragraph.trim() !== entry.synopsis.trim());
+  // The synopsis already sits under the title, so the notes leave out any paragraph or opening sentence that repeats it.
+  const notes = notesBeyondSynopsis(entry);
   // Structured data for search engines. Google needs a thumbnail for a video, so only reels with a poster carry it.
   const site = new URL(process.env.SITE_URL || "https://synestharium.com").origin;
   const [minutes, seconds] = (entry.duration ?? "").split(":").map(Number);

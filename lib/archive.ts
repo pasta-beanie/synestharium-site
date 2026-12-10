@@ -86,6 +86,18 @@ transmissions.forEach((entry) => reelCode(entry.instagram));
 
 export const findTransmission = (slug: string) => transmissions.find((entry) => entry.slug === slug);
 
+/**
+ * The post notes minus what the synopsis already says: a paragraph identical to it is dropped, and a paragraph that
+ * opens with it keeps only the words after it. The wording itself is never changed.
+ */
+export function notesBeyondSynopsis(entry: Transmission) {
+  const synopsis = entry.synopsis.trim();
+  return (entry.notes ?? [])
+    .map((paragraph) => paragraph.trim())
+    .map((paragraph) => paragraph.startsWith(synopsis) ? paragraph.slice(synopsis.length).trim() : paragraph)
+    .filter(Boolean);
+}
+
 /** The transmissions either side of this one in publication order, for walking the archive. */
 export function adjacentTransmissions(slug: string) {
   const index = transmissions.findIndex((entry) => entry.slug === slug);
