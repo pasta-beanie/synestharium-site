@@ -25,7 +25,7 @@ export default async function TransmissionPage({ params }: { params: Promise<{ s
   return <article className="wrap page transmission">
     <Link className="back" href="/transmissions">← Transmissions</Link>
     <div className="transmission-layout">
-      <Reel embedSrc={reelEmbedSrc(entry.instagram)} pageHref={reelPageHref(entry.instagram)} title={entry.title} poster={entry.poster} />
+      <Reel embedSrc={reelEmbedSrc(entry.instagram)} pageHref={reelPageHref(entry.instagram)} title={entry.title} poster={entry.poster} figure={entry.slug} />
       <div className="transmission-info">
         <p className="entry-meta mono">
           <span>Transmission</span>

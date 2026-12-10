@@ -33,3 +33,11 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **Why:** 94 identical blank tiles made the archive read as unfinished. The figures follow the channel's visual standard (compact figure, thin lines, black space) and don't pretend to be stills from the reels.
 - **Undo:** revert the commit. To go back to blank tiles for one card, give it a `poster:`.
 - **Commit:** `4759591`
+
+## 4. Reel pages: figure in the player, Play lower, better "Related"
+
+- **What:**
+  - The player placeholder shows the same line figure as the reel's card when there's no poster (`figure` prop on `Reel` in `app/_ui/reel.tsx`, passed from `app/(site)/transmissions/[slug]/page.tsx`).
+  - The Play pill moved from the centre to the lower third (`.reel-play` `top: 76%` in `app/style.css`) so it no longer covers the figure or the still.
+  - "Related" ranks works by how many themes they share, then by how close their dates are (`relatedEntries` in `lib/archive.ts`). Before, every reel pointed at the three newest pieces.
+- **Undo:** revert the commit. To keep only one part, revert and re-apply the others by hand from the diff.

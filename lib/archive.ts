@@ -118,8 +118,16 @@ export const activeThemes = themes.filter((theme) => entriesForTheme(theme.id).l
 export function relatedEntries(slug: string, explicit: string[] = [], count = 3) {
   const self = findEntry(slug);
   const picked = explicit.map(findEntry).filter((entry): entry is ArchiveEntry => Boolean(entry));
-  const shared = archive.filter((entry) => entry.slug !== slug && !explicit.includes(entry.slug)
-    && entry.themes.some((theme) => self?.themes.includes(theme)));
+  // Most themes in common first, then the nearest in date, so a reel doesn't always point at the newest three.
+  const overlap = (entry: ArchiveEntry) => entry.themes.filter((theme) => self?.themes.includes(theme)).length;
+  const day = (iso?: string) => (iso ? Date.parse(iso + "T00:00:00Z") / 864e5 : Number.NaN);
+  const distance = (entry: ArchiveEntry) => {
+    const gap = Math.abs(day(entry.published) - day(self?.published));
+    return Number.isNaN(gap) ? Infinity : gap;
+  };
+  const shared = archive
+    .filter((entry) => entry.slug !== slug && !explicit.includes(entry.slug) && overlap(entry) > 0)
+    .sort((a, b) => overlap(b) - overlap(a) || distance(a) - distance(b) || a.slug.localeCompare(b.slug));
   return [...picked, ...shared].slice(0, count);
 }
 

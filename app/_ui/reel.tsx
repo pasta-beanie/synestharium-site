@@ -3,13 +3,16 @@
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { SeedMark } from "./icons";
+import { SlugFigure } from "./slug-figure";
 
 /**
  * An Instagram reel behind a click-to-load facade. Nothing is requested from Instagram
  * (no script, no cookies) until the visitor chooses to play, which keeps pages fast and private.
  */
-export function Reel({ embedSrc, pageHref, title, poster, autoload = false, onPlay }: {
-  embedSrc: string; pageHref: string; title: string; poster?: string; autoload?: boolean; onPlay?: () => void;
+export function Reel({ embedSrc, pageHref, title, poster, figure, autoload = false, onPlay }: {
+  embedSrc: string; pageHref: string; title: string; poster?: string;
+  /** Without a poster, draw the line figure for this slug (matching the work's card) instead of the logo. */
+  figure?: string; autoload?: boolean; onPlay?: () => void;
 }) {
   const [loaded, setLoaded] = useState(autoload);
   const [height, setHeight] = useState<number | null>(null);
@@ -38,7 +41,7 @@ export function Reel({ embedSrc, pageHref, title, poster, autoload = false, onPl
     ) : (
       <button type="button" className="reel-facade" onClick={() => { setLoaded(true); onPlay?.(); }}>
         {poster ? <Image src={poster} alt="" fill sizes="(max-width: 700px) 100vw, 400px" />
-          : <span className="reel-blank" aria-hidden="true"><SeedMark size={40} /></span>}
+          : <span className="reel-blank" aria-hidden="true">{figure ? <SlugFigure slug={figure} /> : <SeedMark size={40} />}</span>}
         <span className="reel-play">
           <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5Z" fill="currentColor" /></svg>
           Play <span className="visually-hidden">{title}</span>
