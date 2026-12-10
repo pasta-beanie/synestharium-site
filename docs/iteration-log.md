@@ -264,3 +264,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** the archive theme pages (`/archive/themes/…`) get the same month headings as the archive and transmissions pages. File: `app/(site)/archive/themes/[theme]/page.tsx`.
 - **Undo:** revert the commit.
 - **Commit:** `cb608dd`
+
+## 38. Homepage links to the Sources page
+
+- **What:** under the homepage's row of transmissions, "All 125 transmissions →" is joined by a quieter "The research behind them →" linking to `/transmissions/sources`. Files: `app/(site)/page.tsx`; `.link-row`, `.text-link.quiet` in `app/style.css`.
+- **Undo:** revert the commit.

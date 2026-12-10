@@ -60,7 +60,10 @@ export default function Home() {
       {reels.length > 0 ? <>
         <div className="entry-grid entry-grid-vertical reel-row">{reels.map((entry) =>
           <EntryCard key={entry.slug} entry={entry} />)}</div>
-        <Link className="text-link" href="/transmissions">All {transmissions.length} transmissions →</Link>
+        <p className="link-row">
+          <Link className="text-link" href="/transmissions">All {transmissions.length} transmissions →</Link>
+          <Link className="text-link quiet" href="/transmissions/sources">The research behind them →</Link>
+        </p>
       </> : <div className="callout">
         <p>Transmissions are published on Instagram first and gathered here with their transcripts and sources.</p>
         <a className="button secondary" href={instagramProfile} rel="noopener">Watch on Instagram · @synestharium</a>
