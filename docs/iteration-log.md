@@ -434,3 +434,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** `app/manifest.ts` gives phones a name, the seed-mark icons and black colours when the site is saved to the home screen; it opens on `/transmissions`. Next.js links it on every page.
 - **Undo:** delete `app/manifest.ts`, or revert the commit.
+- **Commit:** `2e2a47a`
