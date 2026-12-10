@@ -422,3 +422,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** `app/apple-icon.png` (180×180, opaque) is the same seed mark, full-bleed on black, for when someone saves the site to an iPhone home screen. Next.js links it automatically.
 - **Undo:** delete `app/apple-icon.png`, or revert the commit.
+- **Commit:** `98b0cd6`
