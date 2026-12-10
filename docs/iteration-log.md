@@ -306,3 +306,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** the Related heading on each reel page carries a small link to the transmissions grid filtered to the reel's first theme, e.g. "More in Reality →", styled like the "All sources →" link beside Sources. File: `app/(site)/transmissions/[slug]/page.tsx`.
 - **Undo:** revert the commit.
+- **Commit:** `b70eb8d`
