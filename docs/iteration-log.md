@@ -233,3 +233,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **Check:** papers were matched, not read. Reels whose notes mention a work without naming it (Nozick's experience machine, Uexküll's Umwelt, Moral Luck, Keats and Feynman, Goodhart) were left alone.
 - **Undo:** revert the commit.
 - **Commit:** `0337166`
+
+## 33. No em dash in page titles
+
+- **What:** browser-tab and link-preview titles read "Transmissions · Synestharium" instead of "Transmissions — Synestharium", in line with the no-em-dash rule for published writing. Also the sign-in confirmation page's title. Files: `app/layout.tsx` (title template), `app/auth/confirm/route.ts`.
+- **Undo:** revert the commit.

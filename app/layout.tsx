@@ -7,7 +7,7 @@ const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500"], variabl
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.SITE_URL || "https://synestharium.com"),
-  title: { default: "Synestharium", template: "%s — Synestharium" },
+  title: { default: "Synestharium", template: "%s · Synestharium" },
   description: "An audiovisual exploration of consciousness and the nature of reality, where neuroscience meets philosophy, ancient wisdom and generative art.",
   alternates: { types: { "application/rss+xml": [{ url: "/feed.xml", title: "Synestharium · Transmissions" }] } },
   // Default link preview; reel pages with a poster use their own still.

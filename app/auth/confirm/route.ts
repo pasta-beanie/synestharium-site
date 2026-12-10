@@ -13,7 +13,7 @@ export function GET(request: Request) {
   // A separate POST prevents automatic email link scans from consuming the token.
   return new Response(`<!doctype html><html lang="en"><meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Confirm sign-in — Synestharium</title>
+    <title>Confirm sign-in · Synestharium</title>
     <style>
       :root{color-scheme:dark}body{margin:0;display:grid;min-height:100svh;place-items:center;background:#000;color:#ecebe6;font:16px/1.55 system-ui}
       main{margin:20px;padding:clamp(24px,6vw,48px);border:1px solid #262926;border-radius:6px}h1{font:600 clamp(1.8rem,6vw,2.4rem) system-ui;margin:10px 0}
