@@ -51,3 +51,9 @@ Commit hashes are listed under each change. A change made of several commits lis
   - Synopses in card grids stop after four lines (`.entry-grid .entry-synopsis` in `app/style.css`). The full text still shows on the reel's page.
 - **Undo:** revert the commit.
 - **Commit:** `940ada9`
+
+## 6. Homepage shows the eight latest reels in full rows
+
+- **What:** the homepage's Transmissions section shows 8 reels instead of 6, in a fixed grid of four columns (two on phones), so rows are always full. The link under it now gives the total ("All 125 transmissions →"). Files: `app/(site)/page.tsx`, `.home-reels` rules in `app/style.css`.
+- **Why:** six cards in a four-column grid left a half-empty second row.
+- **Undo:** revert the commit.

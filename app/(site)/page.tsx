@@ -4,7 +4,7 @@ import { EntryCard } from "@/app/_ui/archive-ui";
 import ScrollStory from "@/app/_ui/scroll-story";
 import SeedField from "@/app/_ui/seed-field";
 import {
-  archive, entriesForTheme, featuredTransmissions, instagramProfile, registerLabel, type Register,
+  archive, entriesForTheme, featuredTransmissions, instagramProfile, registerLabel, transmissions, type Register,
 } from "@/lib/archive";
 import { guidelines } from "@/lib/collective";
 import { EditionParts } from "@/app/_ui/edition";
@@ -29,7 +29,7 @@ function Section({ id, number, label, title, children, className = "" }: {
 }
 
 export default function Home() {
-  const reels = featuredTransmissions(6);
+  const reels = featuredTransmissions(8);
   const studio = archive.filter((entry) => entry.format !== "transmission");
   const registers = Object.entries(registerLabel) as [Register, { title: string; line: string }][];
   const collectiveRule = guidelines[1];
@@ -58,9 +58,9 @@ export default function Home() {
       <p className="section-lede">Short audiovisual pieces that take one idea from neuroscience, physics or philosophy and follow it
         further than usual. Each pairs narration with an original generative film.</p>
       {reels.length > 0 ? <>
-        <div className="entry-grid entry-grid-vertical">{reels.map((entry) =>
+        <div className="entry-grid entry-grid-vertical home-reels">{reels.map((entry) =>
           <EntryCard key={entry.slug} entry={entry} />)}</div>
-        <Link className="text-link" href="/transmissions">All transmissions →</Link>
+        <Link className="text-link" href="/transmissions">All {transmissions.length} transmissions →</Link>
       </> : <div className="callout">
         <p>Transmissions are published on Instagram first and gathered here with their transcripts and sources.</p>
         <a className="button secondary" href={instagramProfile} rel="noopener">Watch on Instagram · @synestharium</a>
