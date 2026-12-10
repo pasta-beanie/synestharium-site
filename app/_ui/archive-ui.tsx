@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { activeThemes, formatDate, formatLabel, type ArchiveEntry } from "@/lib/archive";
 import { findTheme, type ThemeId } from "@/lib/themes";
-import { SeedMark } from "./icons";
+import { SlugFigure } from "./slug-figure";
 
 export function ThemeList({ ids }: { ids: ThemeId[] }) {
   return <ul className="theme-list" aria-label="Themes">{ids.map((id) => {
@@ -20,7 +20,7 @@ export function EntryCard({ entry, headingLevel = 3 }: { entry: ArchiveEntry; he
     <Link href={entry.href} className="entry-art" tabIndex={-1} aria-hidden="true">
       {entry.poster ? <Image src={entry.poster} alt="" width={vertical ? 540 : 960} height={vertical ? 960 : 540}
         sizes={vertical ? "(max-width: 700px) 50vw, 280px" : "(max-width: 700px) 100vw, 520px"} />
-        : <span className="entry-blank"><SeedMark size={32} /></span>}
+        : <span className="entry-blank"><SlugFigure slug={entry.slug} vertical={vertical} /></span>}
     </Link>
     <div className="entry-body">
       <p className="entry-meta mono">

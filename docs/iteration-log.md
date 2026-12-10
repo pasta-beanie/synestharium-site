@@ -26,3 +26,9 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** `/transmissions` now opens with the theme filter chips (the same ones as the archive) and a count, and lists reels under month headings, newest first. Files: `app/(site)/transmissions/page.tsx`, three `.month-*` rules in `app/style.css`.
 - **Why:** 125 reels in one unbroken grid gave no way in.
 - **Commit:** `aa1018d`
+
+## 3. A line figure for every card without a poster
+
+- **What:** cards with no poster still now show a small thin-line figure (rosette, nested polygons, orbits or a looping curve), chosen and drawn from the work's slug so it never changes between builds. New file `app/_ui/slug-figure.tsx`; `app/_ui/archive-ui.tsx` uses it in place of the seed logo; `.entry-blank` and `.slug-figure*` rules in `app/style.css`.
+- **Why:** 94 identical blank tiles made the archive read as unfinished. The figures follow the channel's visual standard (compact figure, thin lines, black space) and don't pretend to be stills from the reels.
+- **Undo:** revert the commit. To go back to blank tiles for one card, give it a `poster:`.
