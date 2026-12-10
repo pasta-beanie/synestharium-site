@@ -128,3 +128,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **Why:** a way to follow new transmissions without Instagram.
 - **Undo:** revert the commit.
 - **Commit:** `7b3fb8d`
+
+## 17. Reel page poster loads first
+
+- **What:** on reel pages the poster still in the player loads eagerly at high priority (`loading="eager" fetchPriority="high"` on the `Image` in `app/_ui/reel.tsx`). It was lazy-loaded, and on the live site the player showed blank for a moment.
+- **Undo:** revert the commit.

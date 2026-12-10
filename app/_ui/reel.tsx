@@ -40,7 +40,7 @@ export function Reel({ embedSrc, pageHref, title, poster, figure, autoload = fal
         allowFullScreen loading="lazy" />
     ) : (
       <button type="button" className="reel-facade" onClick={() => { setLoaded(true); onPlay?.(); }}>
-        {poster ? <Image src={poster} alt="" fill sizes="(max-width: 700px) 100vw, 400px" />
+        {poster ? <Image src={poster} alt="" fill sizes="(max-width: 700px) 100vw, 400px" loading="eager" fetchPriority="high" />
           : <span className="reel-blank" aria-hidden="true">{figure ? <SlugFigure slug={figure} /> : <SeedMark size={40} />}</span>}
         <span className="reel-play">
           <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5Z" fill="currentColor" /></svg>
