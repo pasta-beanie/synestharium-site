@@ -57,3 +57,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** the homepage's Transmissions section shows 8 reels instead of 6, in a fixed grid of four columns (two on phones), so rows are always full. The link under it now gives the total ("All 125 transmissions →"). Files: `app/(site)/page.tsx`, `.home-reels` rules in `app/style.css`.
 - **Why:** six cards in a four-column grid left a half-empty second row.
 - **Undo:** revert the commit.
+- **Commit:** `6213cc3`
