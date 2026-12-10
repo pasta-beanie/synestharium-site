@@ -29,7 +29,7 @@ export function TransmissionSearch({ items }: { items: SearchItem[] }) {
     {words.length > 0 && <style>{(hidden ? hidden + "," : "") + ".month-label span{display:none}"}</style>}
     <div className="search-row">
       <label htmlFor={inputId} className="visually-hidden">Search transmissions</label>
-      <input id={inputId} className="search-input" type="search" placeholder="Search by title, idea or theme"
+      <input id={inputId} className="search-input" type="search" placeholder="Search by title, idea, person or theme"
         value={query} onChange={(event) => setQuery(event.target.value)} autoComplete="off" spellCheck={false} />
     </div>
     <p className="count-line mono" role="status">

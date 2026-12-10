@@ -114,3 +114,9 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** reel pages with a poster still carry a schema.org `VideoObject` (title, synopsis, thumbnail, date, length, Instagram embed URL, transcript where there is one), so search engines can list them as videos. Pages without a poster are left out, because Google requires a thumbnail. In `app/(site)/transmissions/[slug]/page.tsx`.
 - **Undo:** revert the commit.
 - **Commit:** `170f1d1`
+
+## 15. Search also looks in the notes
+
+- **What:** the transmissions search index now includes each reel's post notes, so searching a person or idea (Prigogine, memory, slime) finds reels that only name it there. The placeholder says "title, idea, person or theme". Adds about 45 KB to the page before compression. In `app/(site)/transmissions/page.tsx` and `app/_ui/transmission-browser.tsx`.
+- **Why:** checked live: "memory" found only 3 reels.
+- **Undo:** revert the commit.

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { EntryCard, ThemeFilter } from "@/app/_ui/archive-ui";
 import { TransmissionSearch } from "@/app/_ui/transmission-browser";
-import { featuredTransmissions, instagramProfile, transmissions, type ArchiveEntry } from "@/lib/archive";
+import { featuredTransmissions, findTransmission, instagramProfile, transmissions, type ArchiveEntry } from "@/lib/archive";
 import { fold } from "@/lib/text";
 import { findTheme } from "@/lib/themes";
 
@@ -32,7 +32,9 @@ export default function Transmissions() {
   const index = entries.map((entry) => ({
     slug: entry.slug,
     month: monthKey(entry),
-    text: fold([entry.title, entry.synopsis, ...entry.themes.map((id) => findTheme(id)?.title ?? id)].join(" ")),
+    // Notes are included so a search for an idea finds reels that only name it in their notes.
+    text: fold([entry.title, entry.synopsis, ...entry.themes.map((id) => findTheme(id)?.title ?? id),
+      ...(findTransmission(entry.slug)?.notes ?? [])].join(" ")),
   }));
   return <div className="wrap page">
     <header className="page-head">
