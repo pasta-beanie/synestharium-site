@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { EntryList, ThemeFilter } from "@/app/_ui/archive-ui";
-import { activeThemes, entriesForTheme } from "@/lib/archive";
+import { activeThemes, byMonth, entriesForTheme } from "@/lib/archive";
 
 // Only themes with published work get a page.
 export const dynamicParams = false;
@@ -26,6 +26,9 @@ export default async function ThemePage({ params }: { params: Promise<{ theme: s
     </header>
     <ThemeFilter current={theme.id} />
     <p className="count-line mono" role="status">{entries.length} {entries.length === 1 ? "work" : "works"}</p>
-    <EntryList entries={entries} />
+    {byMonth(entries).map((month) => <section key={month.key} className="month-group" aria-labelledby={"theme-" + month.key}>
+      <h2 id={"theme-" + month.key} className="month-label mono">{month.label} <span>{month.items.length}</span></h2>
+      <EntryList entries={month.items} headingLevel={3} />
+    </section>)}
   </div>;
 }

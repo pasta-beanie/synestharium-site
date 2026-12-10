@@ -258,3 +258,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** on `/transmissions`, pressing "/" anywhere on the page puts the cursor in the search box (not while typing in another field), and Escape clears the search. A small "/" key hint sits inside the box on devices with a mouse; it fades when the box is focused or has text and is hidden on touch screens. Files: `app/_ui/transmission-browser.tsx`; `.search-row`, `.search-key`, `.search-input` padding in `app/style.css`.
 - **Undo:** revert the commit.
 - **Commit:** `2ab7c0a`
+
+## 37. Theme pages grouped by month
+
+- **What:** the archive theme pages (`/archive/themes/…`) get the same month headings as the archive and transmissions pages. File: `app/(site)/archive/themes/[theme]/page.tsx`.
+- **Undo:** revert the commit.
