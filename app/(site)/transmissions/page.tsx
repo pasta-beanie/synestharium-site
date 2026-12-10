@@ -6,6 +6,7 @@ import { fold } from "@/lib/text";
 import { findTheme } from "@/lib/themes";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/transmissions" },
   title: "Transmissions",
   description: "Short audiovisual pieces on consciousness, the mind and the nature of reality, pairing narration with original generative film.",
 };

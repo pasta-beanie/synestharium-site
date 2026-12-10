@@ -10,7 +10,7 @@ export const generateStaticParams = () => activeThemes.map(({ id }) => ({ theme:
 export async function generateMetadata({ params }: { params: Promise<{ theme: string }> }): Promise<Metadata> {
   const { theme: id } = await params;
   const theme = activeThemes.find((entry) => entry.id === id);
-  return theme ? { title: theme.title + " · Archive", description: theme.line } : {};
+  return theme ? { title: theme.title + " · Archive", description: theme.line, alternates: { canonical: "/archive/themes/" + theme.id } } : {};
 }
 
 export default async function ThemePage({ params }: { params: Promise<{ theme: string }> }) {

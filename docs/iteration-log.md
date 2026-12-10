@@ -363,3 +363,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** the site footer's links gain "Sources" (after Archive) and "RSS" (after Instagram). File: `app/(site)/layout.tsx`.
 - **Undo:** revert the commit.
 - **Commit:** `1c9f063`
+
+## 53. Canonical URLs on the list pages
+
+- **What:** the homepage, `/transmissions`, `/archive`, `/collective` and each archive theme page declare their canonical address, so shared filter links such as `/transmissions?theme=mind&q=memory` are treated by search engines as the same page rather than duplicates. Reel pages and the Sources page already had one. Files: `app/(site)/page.tsx`, `app/(site)/transmissions/page.tsx`, `app/(site)/archive/page.tsx`, `app/(site)/collective/page.tsx`, `app/(site)/archive/themes/[theme]/page.tsx`.
+- **Undo:** revert the commit.

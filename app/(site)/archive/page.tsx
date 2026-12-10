@@ -3,6 +3,7 @@ import { EntryList, ThemeFilter } from "@/app/_ui/archive-ui";
 import { archive, byMonth, instagramProfile } from "@/lib/archive";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/archive" },
   title: "Archive",
   description: "Every Synestharium transmission, study and experiment, filed by the questions they explore.",
 };

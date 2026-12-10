@@ -12,6 +12,7 @@ import { currentEdition, editionMonth, editionSample } from "@/lib/editions";
 import { themes } from "@/lib/themes";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/" },
   title: { absolute: "Synestharium: consciousness and the nature of reality" },
   description: "An audiovisual exploration of consciousness and the nature of reality. Where neuroscience meets philosophy, ancient wisdom and generative art.",
 };

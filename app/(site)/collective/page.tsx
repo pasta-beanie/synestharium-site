@@ -11,6 +11,7 @@ import { tiers } from "@/lib/plans";
 import { getViewer, membershipOffer, salesState } from "@/lib/viewer";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/collective" },
   title: "The Collective",
   description: "A monthly audiovisual edition from the Synestharium studio: one piece, the notes and sources behind it, a small experiment, and one conversation.",
 };
