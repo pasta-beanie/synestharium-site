@@ -25,3 +25,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** `/transmissions` now opens with the theme filter chips (the same ones as the archive) and a count, and lists reels under month headings, newest first. Files: `app/(site)/transmissions/page.tsx`, three `.month-*` rules in `app/style.css`.
 - **Why:** 125 reels in one unbroken grid gave no way in.
+- **Commit:** `aa1018d`
