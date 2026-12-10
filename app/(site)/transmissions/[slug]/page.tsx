@@ -13,7 +13,15 @@ export const generateStaticParams = () => transmissions.map(({ slug }) => ({ slu
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const entry = findTransmission((await params).slug);
-  return entry ? { title: entry.title, description: entry.synopsis } : {};
+  if (!entry) return {};
+  // Link previews use the poster still where there is one.
+  const images = entry.poster ? [{ url: entry.poster, width: 540, height: 960, alt: "" }] : undefined;
+  return {
+    title: entry.title, description: entry.synopsis,
+    alternates: { canonical: "/transmissions/" + entry.slug },
+    openGraph: { type: "video.other", siteName: "Synestharium", title: entry.title, description: entry.synopsis, url: "/transmissions/" + entry.slug, images },
+    twitter: { card: entry.poster ? "summary_large_image" : "summary", title: entry.title, description: entry.synopsis },
+  };
 }
 
 export default async function TransmissionPage({ params }: { params: Promise<{ slug: string }> }) {

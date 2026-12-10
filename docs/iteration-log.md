@@ -65,3 +65,12 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **Why:** on a phone the page opened on a full-screen blank player with nothing saying what it was.
 - **Undo:** revert the commit.
 - **Commit:** `f87f358`
+
+## 8. Sitemap, robots.txt and link previews for reel pages
+
+- **What:**
+  - `app/sitemap.ts` serves `/sitemap.xml` with the public pages, the theme pages and every public work (125 transmissions plus the studio's free pieces), with publish dates.
+  - `app/robots.ts` serves `/robots.txt`. It allows the public site and keeps crawlers out of the API and the members' workspace (already `noindex`).
+  - Each reel page now sets a canonical URL plus Open Graph and Twitter tags, using the poster still as the preview image where there is one (`generateMetadata` in `app/(site)/transmissions/[slug]/page.tsx`).
+- **Why:** 125 new pages were only reachable by clicking through, and a shared link showed no image.
+- **Undo:** revert the commit, or delete `app/sitemap.ts` / `app/robots.ts` on their own.
