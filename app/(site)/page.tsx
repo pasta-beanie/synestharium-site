@@ -35,7 +35,7 @@ const siteJsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     { "@type": "Organization", "@id": siteUrl + "/#org", name: "Synestharium", url: siteUrl,
-      sameAs: [instagramProfile] },
+      logo: siteUrl + "/apple-icon.png", sameAs: [instagramProfile] },
     { "@type": "WebSite", "@id": siteUrl + "/#site", name: "Synestharium", url: siteUrl, publisher: { "@id": siteUrl + "/#org" } },
   ],
 };

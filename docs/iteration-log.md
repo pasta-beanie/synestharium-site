@@ -408,7 +408,7 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 ## 60. Site identity for search engines
 
-- **What:** the homepage carries a small JSON-LD block naming Synestharium as an organisation and website, linked to the Instagram account (`sameAs`), so search engines connect the site and the channel. No logo is given, because the site has no square icon yet. File: `app/(site)/page.tsx`.
+- **What:** the homepage carries a small JSON-LD block naming Synestharium as an organisation and website, linked to the Instagram account (`sameAs`), so search engines connect the site and the channel. Its logo is the square home-screen icon added in change 62. File: `app/(site)/page.tsx`.
 - **Undo:** revert the commit.
 - **Commit:** `aeb03ec`
 
@@ -423,3 +423,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** `app/apple-icon.png` (180×180, opaque) is the same seed mark, full-bleed on black, for when someone saves the site to an iPhone home screen. Next.js links it automatically.
 - **Undo:** delete `app/apple-icon.png`, or revert the commit.
 - **Commit:** `98b0cd6`
+
+## 63. Organisation record names its logo
+
+- **What:** with a square icon now in place (change 62), the homepage's organisation record points to it as the logo. File: `app/(site)/page.tsx`.
+- **Undo:** revert the commit.
