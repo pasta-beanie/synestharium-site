@@ -127,3 +127,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** `/feed.xml`, an RSS 2.0 feed of all transmissions, newest first, each with its synopsis and notes. Built once per deploy. Every page advertises it to feed readers (`alternates` in `app/layout.tsx`), and the foot of `/transmissions` links to it. New file `app/feed.xml/route.ts`.
 - **Why:** a way to follow new transmissions without Instagram.
 - **Undo:** revert the commit.
+- **Commit:** `7b3fb8d`
