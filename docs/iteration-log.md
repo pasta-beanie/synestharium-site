@@ -331,3 +331,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** while a search is typed on `/transmissions`, each theme chip's count shows how many of the matches fall under that theme ("All 3", "The Mind 2", "Reality 0"), and chips with none are dimmed. With no search the counts are the totals, as before. Files: `app/_ui/transmission-browser.tsx`; one rule in `app/style.css`.
 - **Undo:** revert the commit.
 - **Commit:** `dafd8de`
+
+## 49. Fix: room for the "/" hint on desktop
+
+- **What:** change 46's desktop-only padding rule sat above the main search-box rule in the stylesheet and lost to it, so on desktop typed text could run under the "/" hint. The rule is now more specific (`.search-row .search-input`). File: `app/style.css`.
+- **Undo:** revert the commit.
