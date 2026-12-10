@@ -82,6 +82,12 @@ transmissions.forEach((entry) => reelCode(entry.instagram));
 
 export const findTransmission = (slug: string) => transmissions.find((entry) => entry.slug === slug);
 
+/** The transmissions either side of this one in publication order, for walking the archive. */
+export function adjacentTransmissions(slug: string) {
+  const index = transmissions.findIndex((entry) => entry.slug === slug);
+  return { newer: index > 0 ? transmissions[index - 1] : undefined, older: index >= 0 ? transmissions[index + 1] : undefined };
+}
+
 
 // Studio works: the free films and the interactive experiment. Member-only films stay in the workspace.
 const studioWorks = works.filter((work) => work.kind === "experience" || (work.access === "free" && work.media.type === "public"));

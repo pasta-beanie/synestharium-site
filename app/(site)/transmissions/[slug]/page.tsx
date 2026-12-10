@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { EntryCard, ThemeList } from "@/app/_ui/archive-ui";
 import { Reel } from "@/app/_ui/reel";
 import {
-  findTransmission, formatDate, reelEmbedSrc, reelPageHref, registerLabel, relatedEntries, transmissions,
+  adjacentTransmissions, findTransmission, formatDate, reelEmbedSrc, reelPageHref, registerLabel, relatedEntries, transmissions,
 } from "@/lib/archive";
 import { editionForSample, editionMonth } from "@/lib/editions";
 
@@ -28,6 +28,7 @@ export default async function TransmissionPage({ params }: { params: Promise<{ s
   const entry = findTransmission((await params).slug);
   if (!entry) notFound();
   const related = relatedEntries(entry.slug, entry.related);
+  const { newer, older } = adjacentTransmissions(entry.slug);
   const edition = editionForSample(entry.slug);
 
   return <article className="wrap page transmission">
@@ -81,5 +82,14 @@ export default async function TransmissionPage({ params }: { params: Promise<{ s
       <h2 id="related-title" className="label mono">Related</h2>
       <div className="entry-grid">{related.map((item) => <EntryCard key={item.slug} entry={item} />)}</div>
     </section>}
+
+    {(newer || older) && <nav className="walk" aria-label="More transmissions">
+      {newer ? <Link className="walk-link" href={"/transmissions/" + newer.slug} rel="prev">
+        <span className="mono">← Newer</span><span className="walk-title">{newer.title}</span>
+      </Link> : <span />}
+      {older && <Link className="walk-link walk-older" href={"/transmissions/" + older.slug} rel="next">
+        <span className="mono">Older →</span><span className="walk-title">{older.title}</span>
+      </Link>}
+    </nav>}
   </article>;
 }

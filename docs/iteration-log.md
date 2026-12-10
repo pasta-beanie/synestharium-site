@@ -81,3 +81,9 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** the figure SVG now fills and crops (`preserveAspectRatio="xMidYMid slice"` in `app/_ui/slug-figure.tsx`) instead of fitting inside. In tall card boxes nothing changes; in the wide rows of the archive and theme lists the figure stays full size instead of shrinking to a speck.
 - **Undo:** revert the commit.
 - **Commit:** `4fba835`
+
+## 10. Newer / Older links on every reel page
+
+- **What:** a two-way link at the foot of each reel page to the next newer and next older transmission, by publish date. `adjacentTransmissions` in `lib/archive.ts`, the `walk` nav in `app/(site)/transmissions/[slug]/page.tsx`, `.walk*` rules in `app/style.css`.
+- **Why:** with 125 reels, going back to the list after each one is tedious.
+- **Undo:** revert the commit.
