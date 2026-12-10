@@ -1,6 +1,6 @@
 "use client";
 
-import { useDeferredValue, useEffect, useId, useState } from "react";
+import { useDeferredValue, useEffect, useId, useRef, useState } from "react";
 import { fold } from "@/lib/text";
 
 export type SearchItem = { slug: string; month: string; themes: string[]; text: string };
@@ -18,6 +18,20 @@ export function TransmissionSearch({ items, themes }: { items: SearchItem[]; the
   const [theme, setTheme] = useState("");
   const deferred = useDeferredValue(query);
   const inputId = useId();
+  const input = useRef<HTMLInputElement>(null);
+
+  // "/" jumps to the search box from anywhere on the page, unless the visitor is already typing somewhere.
+  useEffect(() => {
+    function onKey(event: KeyboardEvent) {
+      if (event.key !== "/" || event.metaKey || event.ctrlKey || event.altKey) return;
+      const target = event.target as HTMLElement | null;
+      if (target && (target.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName))) return;
+      event.preventDefault();
+      input.current?.focus();
+    }
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
 
   // Read the address once on arrival; the page itself is static.
   useEffect(() => {
@@ -63,8 +77,10 @@ export function TransmissionSearch({ items, themes }: { items: SearchItem[]; the
     </div>
     <div className="search-row">
       <label htmlFor={inputId} className="visually-hidden">Search transmissions</label>
-      <input id={inputId} className="search-input" type="search" placeholder="Search by title, idea, person or theme"
-        value={query} onChange={(event) => setQuery(event.target.value)} autoComplete="off" spellCheck={false} />
+      <input ref={input} id={inputId} className="search-input" type="search" placeholder="Search by title, idea, person or theme"
+        value={query} onChange={(event) => setQuery(event.target.value)} autoComplete="off" spellCheck={false}
+        aria-keyshortcuts="/" onKeyDown={(event) => { if (event.key === "Escape" && query) { event.preventDefault(); setQuery(""); } }} />
+      <kbd className="search-key" aria-hidden="true">/</kbd>
     </div>
     {themeLine && <p className="theme-line">{themeLine}</p>}
     <p className="count-line mono" role="status">
