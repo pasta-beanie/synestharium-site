@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { EntryList, ThemeFilter } from "@/app/_ui/archive-ui";
 import { archive, byMonth, instagramProfile } from "@/lib/archive";
+import { alternates } from "@/lib/alternates";
 
 export const metadata: Metadata = {
-  alternates: { canonical: "/archive" },
+  alternates: alternates("/archive"),
   title: "Archive",
   description: "Every Synestharium transmission, study and experiment, filed by the questions they explore.",
 };

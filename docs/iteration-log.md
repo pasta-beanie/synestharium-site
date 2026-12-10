@@ -435,3 +435,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** `app/manifest.ts` gives phones a name, the seed-mark icons and black colours when the site is saved to the home screen; it opens on `/transmissions`. Next.js links it on every page.
 - **Undo:** delete `app/manifest.ts`, or revert the commit.
 - **Commit:** `2e2a47a`
+
+## 65. Feed link restored (fixes a side effect of change 53)
+
+- **What:** the canonical tags from change 53 replaced the site-wide `alternates` setting, which also held the RSS auto-discovery link, so feed readers given a page address could no longer find the feed. `lib/alternates.ts` now returns both together, and every page that sets a canonical uses it. Files: `lib/alternates.ts` plus the seven pages from change 53.
+- **Undo:** revert the commit (this brings the bug back; reverting 53 as well removes both).

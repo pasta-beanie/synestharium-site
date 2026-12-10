@@ -4,9 +4,10 @@ import { TransmissionSearch } from "@/app/_ui/transmission-browser";
 import { activeThemes, byMonth, featuredTransmissions, findTransmission, instagramProfile, monthKey, transmissions } from "@/lib/archive";
 import { fold } from "@/lib/text";
 import { findTheme } from "@/lib/themes";
+import { alternates } from "@/lib/alternates";
 
 export const metadata: Metadata = {
-  alternates: { canonical: "/transmissions" },
+  alternates: alternates("/transmissions"),
   title: "Transmissions",
   description: "Short audiovisual pieces on consciousness, the mind and the nature of reality, pairing narration with original generative film.",
 };

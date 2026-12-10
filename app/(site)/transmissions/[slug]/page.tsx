@@ -8,6 +8,7 @@ import {
   activeThemes, adjacentTransmissions, findTransmission, formatDate, notesBeyondSynopsis, reelEmbedSrc, reelPageHref, registerLabel, relatedEntries, transmissions,
 } from "@/lib/archive";
 import { editionForSample, editionMonth } from "@/lib/editions";
+import { alternates } from "@/lib/alternates";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => transmissions.map(({ slug }) => ({ slug }));
@@ -20,7 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     : [{ url: "/art/og.jpg", width: 1200, height: 630, alt: "Synestharium" }];
   return {
     title: entry.title, description: entry.synopsis,
-    alternates: { canonical: "/transmissions/" + entry.slug },
+    alternates: alternates("/transmissions/" + entry.slug),
     openGraph: { type: "video.other", siteName: "Synestharium", title: entry.title, description: entry.synopsis, url: "/transmissions/" + entry.slug, images },
     twitter: { card: "summary_large_image", title: entry.title, description: entry.synopsis },
   };

@@ -10,9 +10,10 @@ import { guidelines } from "@/lib/collective";
 import { EditionParts } from "@/app/_ui/edition";
 import { currentEdition, editionMonth, editionSample } from "@/lib/editions";
 import { themes } from "@/lib/themes";
+import { alternates } from "@/lib/alternates";
 
 export const metadata: Metadata = {
-  alternates: { canonical: "/" },
+  alternates: alternates("/"),
   title: { absolute: "Synestharium: consciousness and the nature of reality" },
   description: "An audiovisual exploration of consciousness and the nature of reality. Where neuroscience meets philosophy, ancient wisdom and generative art.",
 };

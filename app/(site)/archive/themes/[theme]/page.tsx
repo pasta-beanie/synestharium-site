@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { EntryList, ThemeFilter } from "@/app/_ui/archive-ui";
 import { activeThemes, byMonth, entriesForTheme } from "@/lib/archive";
+import { alternates } from "@/lib/alternates";
 
 // Only themes with published work get a page.
 export const dynamicParams = false;
@@ -10,7 +11,7 @@ export const generateStaticParams = () => activeThemes.map(({ id }) => ({ theme:
 export async function generateMetadata({ params }: { params: Promise<{ theme: string }> }): Promise<Metadata> {
   const { theme: id } = await params;
   const theme = activeThemes.find((entry) => entry.id === id);
-  return theme ? { title: theme.title + " · Archive", description: theme.line, alternates: { canonical: "/archive/themes/" + theme.id } } : {};
+  return theme ? { title: theme.title + " · Archive", description: theme.line, alternates: alternates("/archive/themes/" + theme.id) } : {};
 }
 
 export default async function ThemePage({ params }: { params: Promise<{ theme: string }> }) {

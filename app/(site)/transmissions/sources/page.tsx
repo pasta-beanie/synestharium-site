@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { transmissions, type Source } from "@/lib/archive";
+import { alternates } from "@/lib/alternates";
 
 export const metadata: Metadata = {
   title: "Sources",
   description: "Every study, book and essay the transmissions draw on, with the piece each one informs.",
-  alternates: { canonical: "/transmissions/sources" },
+  alternates: alternates("/transmissions/sources"),
 };
 
 type Cited = { source: Source; reels: { slug: string; title: string }[] };
