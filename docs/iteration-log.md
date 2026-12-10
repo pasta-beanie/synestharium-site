@@ -87,3 +87,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** a two-way link at the foot of each reel page to the next newer and next older transmission, by publish date. `adjacentTransmissions` in `lib/archive.ts`, the `walk` nav in `app/(site)/transmissions/[slug]/page.tsx`, `.walk*` rules in `app/style.css`.
 - **Why:** with 125 reels, going back to the list after each one is tedious.
 - **Undo:** revert the commit.
+- **Commit:** `a668423`
