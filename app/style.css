@@ -171,14 +171,15 @@ input[type=email], input[type=text], .account-panel input { display: block; widt
 .entry-list .entry { grid-template-columns: minmax(120px, 240px) minmax(0, 1fr); gap: clamp(16px, 3vw, 36px); padding-block: 28px; border-bottom: 1px solid var(--line); }
 .entry-list .entry-vertical .entry-art { aspect-ratio: 16 / 9; }
 .theme-filter { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
-.theme-filter a { padding: 6px 14px; border: 1px solid var(--line-strong); border-radius: 999px; font-size: 13px; color: var(--muted); }
-.theme-filter a:hover { color: var(--text); border-color: var(--muted); }
-.theme-filter a[aria-current="page"] { color: var(--accent-ink); background: var(--text); border-color: var(--text); }
+.theme-filter a, .theme-filter button { padding: 6px 14px; border: 1px solid var(--line-strong); border-radius: 999px; font-size: 13px; color: var(--muted); }
+.theme-filter a:hover, .theme-filter button:hover { color: var(--text); border-color: var(--muted); }
+.theme-filter a[aria-current="page"], .theme-filter button[aria-pressed="true"] { color: var(--accent-ink); background: var(--text); border-color: var(--text); }
 .search-row { margin: -8px 0 20px; }
 .search-input { width: min(100%, 420px); padding: 10px 14px; border: 1px solid var(--line-strong); border-radius: 8px; background: var(--panel); color: var(--text); font: inherit; font-size: 16px; }
 .search-input::placeholder { color: var(--muted); }
 .search-input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-color: transparent; }
 .search-empty { color: var(--muted); padding-block: 24px; }
+.theme-filter button { background: none; font: inherit; font-size: 13px; cursor: pointer; }
 
 /* Homepage */
 .hero { position: relative; min-height: calc(100svh - 64px); display: grid; align-items: center; overflow: hidden; isolation: isolate; }

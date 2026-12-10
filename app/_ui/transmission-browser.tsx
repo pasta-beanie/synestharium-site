@@ -1,41 +1,74 @@
 "use client";
 
-import { useDeferredValue, useId, useState } from "react";
+import { useDeferredValue, useEffect, useId, useState } from "react";
 import { fold } from "@/lib/text";
 
-export type SearchItem = { slug: string; month: string; text: string };
+export type SearchItem = { slug: string; month: string; themes: string[]; text: string };
+export type ThemeOption = { id: string; title: string };
 
 const safe = (value: string) => value.replace(/[^a-z0-9-]/gi, "");
 
 /**
- * Search for the server-rendered transmission grid. The cards stay in the HTML; this only writes a
- * style rule hiding the ones that don't match, so the page ships a small index instead of every card.
+ * Theme chips and search for the server-rendered transmission grid. The cards stay in the HTML; this only
+ * writes a style rule hiding the ones that don't match, so the page ships a small index instead of every card.
+ * The current theme and query live in the address (?theme=mind&q=memory), so a filtered view can be shared.
  */
-export function TransmissionSearch({ items }: { items: SearchItem[] }) {
+export function TransmissionSearch({ items, themes }: { items: SearchItem[]; themes: ThemeOption[] }) {
   const [query, setQuery] = useState("");
+  const [theme, setTheme] = useState("");
   const deferred = useDeferredValue(query);
   const inputId = useId();
+
+  // Read the address once on arrival; the page itself is static.
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const fromUrl = params.get("theme") ?? "";
+    if (themes.some((option) => option.id === fromUrl)) setTheme(fromUrl);
+    setQuery(params.get("q") ?? "");
+  }, [themes]);
+
+  // Keep the address in step without adding history entries for every keystroke.
+  useEffect(() => {
+    const params = new URLSearchParams();
+    if (theme) params.set("theme", theme);
+    if (deferred.trim()) params.set("q", deferred.trim());
+    const search = params.toString();
+    const next = window.location.pathname + (search ? "?" + search : "");
+    if (next !== window.location.pathname + window.location.search) window.history.replaceState(null, "", next);
+  }, [theme, deferred]);
+
   const words = fold(deferred).split(/\s+/).filter(Boolean);
+  const filtering = words.length > 0 || theme !== "";
   const total = items.length;
-  const matches = words.length === 0 ? items : items.filter((item) => words.every((word) => item.text.includes(word)));
+  const matches = items.filter((item) => (!theme || item.themes.includes(theme)) && words.every((word) => item.text.includes(word)));
   const matched = new Set(matches.map((item) => item.slug));
   const liveMonths = new Set(matches.map((item) => item.month));
-  const hidden = words.length === 0 ? "" : [
+  const hidden = !filtering ? [] : [
     ...items.filter((item) => !matched.has(item.slug)).map((item) => `[data-slug="${safe(item.slug)}"]`),
     ...[...new Set(items.map((item) => item.month))].filter((month) => !liveMonths.has(month)).map((month) => `[data-month="${safe(month)}"]`),
-  ].join(",");
+    ".month-label span",
+  ];
+  const themeTitle = themes.find((option) => option.id === theme)?.title;
 
   return <>
-    {words.length > 0 && <style>{(hidden ? hidden + "," : "") + ".month-label span{display:none}"}</style>}
+    {hidden.length > 0 && <style>{hidden.join(",") + "{display:none}"}</style>}
+    <div className="theme-filter" role="group" aria-label="Filter by theme">
+      <button type="button" aria-pressed={!theme} onClick={() => setTheme("")}>All</button>
+      {themes.map((option) => <button key={option.id} type="button" aria-pressed={theme === option.id}
+        onClick={() => setTheme(theme === option.id ? "" : option.id)}>{option.title}</button>)}
+    </div>
     <div className="search-row">
       <label htmlFor={inputId} className="visually-hidden">Search transmissions</label>
       <input id={inputId} className="search-input" type="search" placeholder="Search by title, idea, person or theme"
         value={query} onChange={(event) => setQuery(event.target.value)} autoComplete="off" spellCheck={false} />
     </div>
     <p className="count-line mono" role="status">
-      {words.length === 0 ? `${total} ${total === 1 ? "transmission" : "transmissions"}` : `${matches.length} of ${total}`}
+      {!filtering ? `${total} ${total === 1 ? "transmission" : "transmissions"}`
+        : `${matches.length} of ${total}${themeTitle ? " · " + themeTitle : ""}`}
     </p>
-    {words.length > 0 && matches.length === 0 &&
-      <p className="search-empty">Nothing matches “{deferred.trim()}”. Try a single word, such as memory or time.</p>}
+    {filtering && matches.length === 0 && <p className="search-empty">
+      Nothing matches{deferred.trim() ? ` “${deferred.trim()}”` : ""}{themeTitle ? ` in ${themeTitle}` : ""}.
+      {" "}<button type="button" className="text-button" onClick={() => { setQuery(""); setTheme(""); }}>Show everything</button>
+    </p>}
   </>;
 }

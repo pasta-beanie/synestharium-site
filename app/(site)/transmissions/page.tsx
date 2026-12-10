@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import { EntryCard, ThemeFilter } from "@/app/_ui/archive-ui";
+import { EntryCard } from "@/app/_ui/archive-ui";
 import { TransmissionSearch } from "@/app/_ui/transmission-browser";
-import { featuredTransmissions, findTransmission, instagramProfile, transmissions, type ArchiveEntry } from "@/lib/archive";
+import { activeThemes, featuredTransmissions, findTransmission, instagramProfile, transmissions, type ArchiveEntry } from "@/lib/archive";
 import { fold } from "@/lib/text";
 import { findTheme } from "@/lib/themes";
 
@@ -32,6 +32,7 @@ export default function Transmissions() {
   const index = entries.map((entry) => ({
     slug: entry.slug,
     month: monthKey(entry),
+    themes: entry.themes,
     // Notes are included so a search for an idea finds reels that only name it in their notes.
     text: fold([entry.title, entry.synopsis, ...entry.themes.map((id) => findTheme(id)?.title ?? id),
       ...(findTransmission(entry.slug)?.notes ?? [])].join(" ")),
@@ -45,8 +46,7 @@ export default function Transmissions() {
         alongside the piece.</p>
     </header>
     {entries.length > 0 ? <>
-      <ThemeFilter base="/transmissions" />
-      <TransmissionSearch items={index} />
+      <TransmissionSearch items={index} themes={activeThemes.map(({ id, title }) => ({ id, title }))} />
       {months.map((month) => <section key={month.key} className="month-group" data-month={month.key}
         aria-labelledby={"month-" + month.key}>
         <h2 id={"month-" + month.key} className="month-label mono">

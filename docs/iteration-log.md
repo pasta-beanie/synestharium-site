@@ -159,3 +159,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** the not-found page's main button is now "Browse transmissions" (with the count and a mention of search), then "Synestharium home". The members-only "This month's edition" link moved to a small line for members, since it sent visitors to a sign-in wall. File: `app/not-found.tsx`.
 - **Undo:** revert the commit.
 - **Commit:** `03d2202`
+
+## 22. Theme chips filter the transmissions grid in place, and filters are shareable
+
+- **What:** on `/transmissions` the theme chips are now toggle buttons that filter the grid on the page, combined with the search (for example The Mind + "memory"), instead of linking away to the archive theme pages. The theme and the search are kept in the address (`/transmissions?theme=mind&q=memory`), so a filtered view can be bookmarked or shared, and the page restores it on arrival. With no matches there's a "Show everything" reset. Files: `app/_ui/transmission-browser.tsx`, `app/(site)/transmissions/page.tsx`, `.theme-filter button` rules in `app/style.css`. The archive theme pages are unchanged.
+- **Undo:** revert the commit.
