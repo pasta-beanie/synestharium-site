@@ -59,6 +59,11 @@ export default async function TransmissionPage({ params }: { params: Promise<{ s
       </div>
     </div>
 
+    {entry.notes && entry.notes.length > 0 && <section className="detail-block" aria-labelledby="notes-title">
+      <h2 id="notes-title" className="label mono">Notes</h2>
+      <div className="prose notes">{entry.notes.map((paragraph, index) => <p key={index}>{paragraph}</p>)}</div>
+    </section>}
+
     {entry.transcript && entry.transcript.length > 0 && <section className="detail-block" aria-labelledby="transcript-title">
       <h2 id="transcript-title" className="label mono">Transcript</h2>
       <details className="transcript">

@@ -46,6 +46,12 @@ export const transmissions: Transmission[] = [
       "The researchers argue that quieting the hubs loosens the brain's usual order. That is their reading. The scans track blood flow, an indirect sign of activity.",
       "What holds you together when the centre goes quiet?",
     ],
+    notes: [
+      "The psychedelic state may begin with your brain doing less, not more.",
+      "In 2012, Robin Carhart-Harris, David Nutt and colleagues scanned thirty volunteers before and after an infusion of psilocybin. Blood flow and the BOLD signal only went down, most of all in hub regions such as the thalamus and the cingulate cortex. The bigger the drop at the front of the brain, the stronger people rated the effects. That the quieter hubs cause the experience is the researchers' interpretation, and these scans measure activity only indirectly.",
+      "Every ring here belongs to one centre until others arrive and the field reorganises around them.",
+      "What would you notice if the part of you that runs the show went quiet?",
+    ],
   },
   {
     slug: "identical-parts-can-split-into-order-and-chaos",
@@ -63,6 +69,12 @@ export const transmissions: Transmission[] = [
       "In 2015, Mark Panaggio and Daniel Abrams found it on a sphere, where the spirals appear in pairs.",
       "This is mathematics. Whether hearts or brains do the same is still a guess.",
       "If sameness cannot guarantee agreement, what would?",
+    ],
+    notes: [
+      "Being the same does not guarantee falling into step.",
+      "Physicists Kuramoto and Battogtokh showed that a network of identical oscillators, all following one rule, can split into a region that moves in sync and a region that never does. The pattern is called a chimera state. In 2015, Mark Panaggio and Daniel Abrams showed it on the surface of a sphere, where the spirals appear in pairs. This is a result in mathematics and simulation. The authors only suggest that hearts or brains could behave this way.",
+      "The visual is that system: every point on the sphere is one oscillator, smooth stripes are agreement, and the grain inside each whorl is where it fails.",
+      "Where in your life do the same rules produce both harmony and noise?",
     ],
   },
   {
@@ -83,6 +95,12 @@ export const transmissions: Transmission[] = [
       "These were volunteers describing themselves, most of them American. It is a pattern in self-reports, not proof that staying present makes anyone happy.",
       "Where was your mind, just before this sentence?",
     ],
+    notes: [
+      "Much of your day may happen while you are thinking about something else.",
+      "In 2010, Harvard psychologists Matthew Killingsworth and Daniel Gilbert used a phone app to interrupt 2,250 volunteers at random moments. In 46.9 percent of those moments, people said their thoughts were not on what they were doing, and they reported being less happy then. The authors read the timing as a sign that the wandering came first. That part is their interpretation, and the data are self-reports from app users, most of them American.",
+      "The visual is a generative maze whose paths keep rerouting and never settle.",
+      "Where does your mind go when nothing is asking for it?",
+    ],
   },
   {
     slug: "your-brain-is-full-of-spirals",
@@ -100,6 +118,12 @@ export const transmissions: Transmission[] = [
       "Many appear at the borders that separate one brain network from another.",
       "During language and memory tasks, the spirals changed the direction they turned.",
       "The researchers suggest this helps organise the brain's activity. The scans show the spirals, not yet what they do.",
+      "What would it mean if a thought had a direction of rotation?",
+    ],
+    notes: [
+      "The activity in your brain does not only rise and fall. It turns.",
+      "In 2023, Yiben Xu, Pulin Gong and colleagues at the University of Sydney and Fudan University analysed fMRI scans from 100 young adults, borrowing methods used to study turbulence. They report spiral waves that rotate around centre points while drifting across the cortex, at rest and during language and memory tasks. Many sit at the borders between brain networks. That the spirals help organise brain activity is the researchers' suggestion. What the scans show is that the spirals are there.",
+      "Two swirls of filaments, each turning around its own centre, trading strands and never settling.",
       "What would it mean if a thought had a direction of rotation?",
     ],
   },
@@ -120,6 +144,12 @@ export const transmissions: Transmission[] = [
       "Why so few? The researchers argue it helps the flock hold together when a predator strikes. That part rests on simulations, not on observation.",
       "How much of your own direction comes from the six or seven people closest to you?",
     ],
+    notes: [
+      "The shape you move with was never decided by anyone.",
+      "Between 2005 and 2006, Michele Ballerini and colleagues photographed starling flocks over Rome and rebuilt each bird's position in three dimensions. Every starling was tracking only six or seven neighbours, however near or far they were. The researchers argue this keeps a flock together when a predator strikes, though that part rests on simulations, not observation.",
+      "Each filament here is one path. Nothing in the cloud steers it.",
+      "Who are the six or seven people your own direction comes from?",
+    ],
   },
   {
     slug: "can-artificial-life-develop-its-own-beauty",
@@ -136,6 +166,12 @@ export const transmissions: Transmission[] = [
       "Now imagine giving a musical system the ability to listen to its own offspring and change what it selects over time.",
       "You might hear a distinctive style emerge. Whether anything inside the system experiences beauty is a much harder question.",
       "At what point would you begin to recognise a taste different from your own?",
+    ],
+    notes: [
+      "A system that chooses its own offspring can drift toward a style nobody asked for.",
+      "Karl Sims showed Genetic Images in 1993. Visitors picked the pictures they liked, and those pictures bred the next generation, so human taste did the selecting. Hand that choice to the system itself and a recognisable style could still emerge. That part is plausible. Whether anything inside it experiences beauty is an open question, not a finding.",
+      "The visual is an illustration, not an experiment: ten shapes are culled and re-bred while the chooser moves from the outside to the centre.",
+      "How would you know a taste was real if it was nothing like yours?",
     ],
   },
   {
@@ -155,6 +191,12 @@ export const transmissions: Transmission[] = [
       "Under the right conditions, there’s a sweet spot. It’s called stochastic resonance.",
       "What might disappear from your perception if you could remove every trace of noise?",
     ],
+    notes: [
+      "Sometimes you hear more when the world is not perfectly quiet.",
+      "John Douglass and colleagues showed this in 1993, in the hair cells on a crayfish's tail. A weak water movement that was too small to fire the nerve began to register once a little random vibration was added. Too much, and it drowned again. The effect is called stochastic resonance. That it happens in sensory cells is measured. How much your own perception relies on it is still an open question.",
+      "In the visual, a faint shape only crosses its ring when its outline trembles by the right amount.",
+      "What in your life only becomes noticeable when things are a little unsettled?",
+    ],
   },
   {
     slug: "your-brain-can-invent-a-presence",
@@ -171,6 +213,12 @@ export const transmissions: Transmission[] = [
       "When researchers introduced a slight delay, some volunteers felt as though another person was standing nearby.",
       "The touch was real. What changed was who seemed to be causing it.",
       "How much of your sense of being alone depends on your brain recognising the consequences of your own movements?",
+    ],
+    notes: [
+      "The feeling that someone is with you can be made from nothing but timing.",
+      "In 2014, Olaf Blanke's team studied patients with brain lesions who reported sensing a person nearby, then recreated the feeling in healthy volunteers. A robot copied each finger movement as a touch on the back. In sync, the touch felt self-made. With a delay of about half a second, some volunteers sensed someone standing close. Whether this explains every ghostly presence people report is still an open question.",
+      "In the visual, the same curve is drawn twice. Only its timing decides who owns it.",
+      "When did you last feel watched in an empty room?",
     ],
   },
   {
@@ -190,6 +238,12 @@ export const transmissions: Transmission[] = [
       "You inherited the result of that intimacy.",
       "If two forms of life can become one, where in that long relationship would you draw the boundary between them?",
     ],
+    notes: [
+      "Part of you was once something else, living on its own.",
+      "In 1967, Lynn Margulis argued that mitochondria began as free-living bacteria taken in by another cell. Many biologists rejected the idea at first; DNA evidence later confirmed it. Human mitochondria still carry a tiny genome of their own, just 37 genes, and you inherited yours from your mother alone. Where the line falls between host and guest is a philosophical question, not a lab result.",
+      "In the visual, the small ring keeps its own skin while its code drains into the centre.",
+      "Which parts of you were ever only yours?",
+    ],
   },
   {
     slug: "should-the-dead-be-allowed-to-keep-talking",
@@ -207,6 +261,12 @@ export const transmissions: Transmission[] = [
       "And even if both agreed, the conversation could eventually become painful to continue.",
       "If you could hear that voice whenever you wanted, how would you decide when to say goodbye?",
     ],
+    notes: [
+      "A voice can now outlive the person it belongs to.",
+      "In 2024, Tomasz Hollanek and Katarzyna Nowaczyk-Basińska at Cambridge's Leverhulme Centre for the Future of Intelligence studied \"deadbots\" or \"griefbots\": AI built from a dead person's messages and recordings. They argued that consent matters on both sides, for the person imitated and for those who receive the messages, and that these services need ways to retire a bot. Whether talking to one helps grief or prolongs it remains open.",
+      "In the visual, the voice is rebuilt from its own fragments: the same shape, with nobody at the centre.",
+      "Whose choice should it be to let a voice go?",
+    ],
   },
   {
     slug: "imperfection-creates-structure",
@@ -223,6 +283,9 @@ export const transmissions: Transmission[] = [
       "Luca Giomi and colleagues modelled how activity changes the movement of defect pairs. Under suitable conditions, defects help organise complex flows instead of simply disappearing.",
       "That does not prove human flaws are useful, or that suffering is necessary. The comparison is narrower: calling something an imperfection can conceal what it does within a particular system.",
       "Before smoothing something away, what would you need to understand about its role?",
+    ],
+    notes: [
+      "In an active nematic, rod-like units such as cell filaments align while being driven by energy, and topological defects form where that alignment breaks. In 2013, Luca Giomi, Mark Bowick, Xu Ma and Cristina Marchetti modelled how activity changes the motion of defect pairs: comet-shaped defects can swim, and defects help sustain complex flows. The step from physics to human flaws is an analogy, not a finding.",
     ],
   },
   {
@@ -242,6 +305,9 @@ export const transmissions: Transmission[] = [
       "That is an analogy, not evidence that all optimisation harms us. Measures can help us pursue what matters. They cannot decide what deserves to matter.",
       "What would you keep making room for even if it never improved your score?",
     ],
+    notes: [
+      "In 1975 the economist Charles Goodhart observed that a statistical regularity tends to collapse once pressure is placed on it for control. The anthropologist Marilyn Strathern later put it more plainly: \"When a measure becomes a target, it ceases to be a good measure.\" The loneliness example in this reel is an analogy, not a study. Measures can serve what matters, but choosing what matters is not something a measure can do.",
+    ],
   },
   {
     slug: "thinking-will-not-get-you-there",
@@ -259,6 +325,9 @@ export const transmissions: Transmission[] = [
       "You might understand an apology perfectly and still struggle to offer one. Knowing what matters can leave the difficult act untouched.",
       "What do you understand that you have yet to practise?",
     ],
+    notes: [
+      "Iamblichus of Chalcis, a Syrian Neoplatonist writing around 300 CE, answered his teacher Porphyry in a work now called On the Mysteries. Against the view that philosophical contemplation alone lifts the soul, he argued that union with the gods comes through the performance of sacred rites, whose effect does not rest on the performer's grasp of them. That is a theological claim, not evidence that rituals work. The reel borrows only its question: whether understanding a change is the same as making it.",
+    ],
   },
   {
     slug: "when-does-healing-become-self-rejection",
@@ -275,6 +344,9 @@ export const transmissions: Transmission[] = [
       "In 1957, Carl Rogers proposed unconditional positive regard as one condition for therapeutic change. Acceptance and change belonged in the same relationship. This was a theory, not proof that acceptance alone heals everyone.",
       "Perhaps the tension is between changing something that hurts and treating yourself as something that should never have existed.",
       "How would you recognise change that cares for who you are now?",
+    ],
+    notes: [
+      "In 1957, Carl Rogers published \"The Necessary and Sufficient Conditions of Therapeutic Personality Change\". He listed six conditions, including a therapist who is genuine, who understands the client's inner world, and who offers unconditional positive regard: valuing the person without making it depend on how they change. Rogers presented the set as sufficient. It was a hypothesis to test, not an established finding.",
     ],
   },
   {
@@ -294,6 +366,9 @@ export const transmissions: Transmission[] = [
       "Perhaps some fulfilment depends on someone who can answer differently from what you hoped.",
       "Would the perfect reunion still be enough?",
     ],
+    notes: [
+      "In 1974 Robert Nozick imagined a machine that gives you any experience you want, and argued we would refuse it: we want to actually do things and touch reality, not just feel that we do. Murakami's walled Town, in Hard-Boiled Wonderland and the End of the World, offers a similar trade: perfect peace, for the price of your shadow. Yet when Felipe De Brigard told people in 2010 that their lives already were such a machine, many chose to stay.",
+    ],
   },
   {
     slug: "does-the-future-organise-the-present",
@@ -311,6 +386,9 @@ export const transmissions: Transmission[] = [
       "Imagine a forecast making you leave early. Even if the rain never arrives, its predicted arrival has already changed your day.",
       "Perhaps we live partly among possibilities, responding to worlds that may never become actual. That capacity can prepare us. A mistaken forecast can also organise a very real mistake.",
       "Which possible future is shaping what you do today, and what could make you revise it?",
+    ],
+    notes: [
+      "In Anticipatory Systems (1985), the theoretical biologist Robert Rosen described systems that contain a predictive model of themselves or their environment and use it to change their present state. Catching is a familiar example: what you see reaches the brain about a tenth of a second late, so the hand has to aim for where the ball will be. Nothing travels back from the future. The forecast lives in the present, and it can be wrong.",
     ],
   },
   {
@@ -332,6 +410,9 @@ export const transmissions: Transmission[] = [
       "We have asked what humanity should build, and what it should reconsider. Now ask whom it would still make room for.",
       "Who gets to matter when they have nothing left to offer?",
     ],
+    notes: [
+      "In the Groundwork of the Metaphysics of Morals (1785), Immanuel Kant wrote that everything has either a price or a dignity: what has a price can be replaced by an equivalent, while dignity admits of none. His formula of humanity asks us to treat people always as ends, never merely as means. Kant grounded dignity in our capacity for reason, and philosophers still debate whether that reaches every human being, including those who cannot reason at all.",
+    ],
   },
   {
     slug: "your-unconscious-is-a-stranger-living-inside-you",
@@ -349,6 +430,9 @@ export const transmissions: Transmission[] = [
       "Murakami turns inaccessible mental processes into a hidden world. The experiment does not reveal another person inside you. It reveals limits to knowing your own reasons.",
       "Next time an explanation arrives instantly, perhaps leave room to check it.",
       "What else might have contributed to the choice you call yours?",
+    ],
+    notes: [
+      "In 2005, Petter Johansson, Lars Hall and colleagues asked people to pick the more attractive of two faces, then used sleight of hand to give them the one they had rejected. Most swaps went unnoticed, and the reasons people gave for swapped faces were about as detailed and confident as for real choices, an effect they named choice blindness. The hidden world is Murakami's image. The finding itself is plainer: limits to knowing our own reasons.",
     ],
   },
   {
@@ -368,6 +452,9 @@ export const transmissions: Transmission[] = [
       "Perhaps agency begins by finding what can be changed, with whom.",
       "Which wall requires more hands than yours?",
     ],
+    notes: [
+      "In his 2001 paper \"Social Cognitive Theory: An Agentic Perspective\", psychologist Albert Bandura described three modes of agency: personal, proxy (acting through others who hold the means) and collective, where people pool their efforts toward a shared goal. In Haruki Murakami's novels Hard-Boiled Wonderland and the End of the World and The City and Its Uncertain Walls, a walled town exists inside a mind. The workplace example and the link between the two are ours.",
+    ],
   },
   {
     slug: "when-does-empathy-become-self-erasure",
@@ -384,6 +471,9 @@ export const transmissions: Transmission[] = [
       "In a training study, Olga Klimecki and colleagues found that empathic resonance increased negative affect, while subsequent compassion training increased positive affect. That result concerns responses to others’ suffering; it does not tell us which relationships to leave or which boundaries to set.",
       "Sharing someone’s distress and caring about them may ask different things of us. Distance can protect care, but it can also become avoidance.",
       "How do you decide what compassion asks of you when your needs conflict with someone else’s?",
+    ],
+    notes: [
+      "In a 2014 training study, Olga Klimecki, Tania Singer and colleagues first trained participants in empathic resonance: sharing the distress of people shown suffering on video. Their negative feelings rose. Compassion training that followed, which cultivates warmth and care rather than shared pain, reversed that rise, increased positive feelings and engaged different brain networks. The study measured reactions to others' suffering in a lab; it says nothing about which relationships to keep or which boundaries to set.",
     ],
   },
   {
@@ -403,6 +493,9 @@ export const transmissions: Transmission[] = [
       "You may click another familiar video because it is there, while alternatives never reach you.",
       "How much of your portrait comes from the options you were given?",
     ],
+    notes: [
+      "In 2018, Allison Chaney, Brandon Stewart and Barbara Engelhardt simulated recommendation systems retrained on clicks they had already shaped. Users' preferences were held fixed, yet their behaviour grew more alike without making them any better off. It is a simulation, not proof that platforms change what people desire. The visual sketches the loop, not the paper's model.",
+    ],
   },
   {
     slug: "who-owns-the-information-inside-your-brain",
@@ -421,6 +514,9 @@ export const transmissions: Transmission[] = [
       "Imagine agreeing to help a study, then discovering a new purpose for your data.",
       "Who should get to decide what happens next?",
     ],
+    notes: [
+      "In 2023, Jerry Tang, Alexander Huth and colleagues decoded the gist of stories from fMRI scans of three volunteers. Each decoder needed about 16 hours of training data from one person, failed on anyone else, and could be resisted by thinking of something else. \"I don't have my driver's license yet\" came back as \"She has not even started to learn to drive yet.\" The authors themselves called for rules to protect mental privacy.",
+    ],
   },
   {
     slug: "i-have-never-met-you-before",
@@ -437,6 +533,9 @@ export const transmissions: Transmission[] = [
       "The philosopher Utpaladeva argued that memory involves recognising an experience as previously one's own. He questioned whether traces passed between moments could explain that recognition without continuous self-awareness.",
       "The AI comparison does not establish experience in a machine or settle his argument. It separates carrying information from remembering having lived something.",
       "If your skills remained but every personal memory disappeared, what continuity would you feel you had lost?",
+    ],
+    notes: [
+      "Utpaladeva was a 10th-century philosopher of Kashmir Shaivism, in the school called Pratyabhijñā, which means \"recognition\". In his Verses on the Recognition of the Lord he answered Buddhist thinkers who explained memory through traces passed from one momentary cognition to the next. A trace alone, he argued, cannot make a past experience appear as one's own: that takes a single, self-aware knower. The AI comparison is ours, not his.",
     ],
   },
   {
@@ -458,6 +557,9 @@ export const transmissions: Transmission[] = [
       "We can ask another person a question without knowing where their answer will leave us.",
       "Which belief would you be willing to loosen if it helped you see someone more clearly?",
     ],
+    notes: [
+      "In How We Think (1910), John Dewey described thinking as beginning in perplexity and moving by testing suggested explanations. He warned that curiosity can be lost, and dogmatism is one of the ways. The branching search in this reel is an analogy of inquiry, not a model of the mind. Dewey did not oppose confidence earned by evidence: the problem is a conclusion no evidence is allowed to touch.",
+    ],
   },
   {
     slug: "what-happens-when-a-system-understands-itself",
@@ -475,6 +577,9 @@ export const transmissions: Transmission[] = [
       "That does not mean every self-description is false. It means a description can also become an intervention.",
       "Perhaps self-understanding stays useful by remaining revisable: something tested against actions, circumstances and other people’s perspectives. A harsh account may omit pressures you never chose; a comforting account may omit consequences you owe someone else.",
       "What changes when you treat a self-description as something you can revise rather than a final verdict?",
+    ],
+    notes: [
+      "In \"Cybernetics of Cybernetics\" (1979), Heinz von Foerster argued for a second-order cybernetics: a cybernetics of observing systems, in which the observer, with its own purposes, belongs inside the account. Applied to a person, a self-description is not only a report but can become an input to what happens next. This is a theoretical perspective, not a law; the loop in the visual is an illustration, not proof that every observation changes its object.",
     ],
   },
   {
@@ -494,6 +599,9 @@ export const transmissions: Transmission[] = [
       "Perhaps human meaning also takes shape through what we notice, do and encounter in return. The world can resist our interpretation as well as answer it.",
       "What does your way of responding make easier, or harder, to notice next?",
     ],
+    notes: [
+      "In 1934 the biologist Jakob von Uexküll described each animal's Umwelt: the slice of its surroundings that carries meaning for it. His tick responds to a handful of cues, such as mammalian odour, warmth and touch. His functional circle links perception and action: a cue prompts movement, and movement changes what can be perceived next. Extending that circle to human meaning is an interpretation, not his finding.",
+    ],
   },
   {
     slug: "when-the-cure-becomes-the-disease",
@@ -510,6 +618,9 @@ export const transmissions: Transmission[] = [
       "This is not a flaw in you. Unpaid bills, an unsafe job, a home that is never safe: these keep calling the defences back. Recovery needs a world that lets the alarm go quiet.",
       "Perhaps the cure becomes the disease when the emergency has no ending.",
       "What would have to change around you for your body to finally stand down?",
+    ],
+    notes: [
+      "In 1993, Bruce McEwen and Eliot Stellar introduced allostatic load: the cumulative physiological cost of repeatedly adapting to stress. McEwen later described how it builds, through repeated hits, a failure to adapt, and responses that don't switch off. The stress response is protective in short bursts. The research links prolonged activation to disease risk; the animation is a metaphor, not a biological model.",
     ],
   },
   {
@@ -530,6 +641,9 @@ export const transmissions: Transmission[] = [
       "The people who inherit our decisions cannot speak here yet.",
       "What would we build differently if their silence counted as a reason for care?",
     ],
+    notes: [
+      "In The Imperative of Responsibility (1979; English edition 1984), Hans Jonas argued that modern technology acts at a scale and over spans of time that older ethics never had to consider, so our duties now reach people not yet born. Capability can tell us how to reach a goal, not whether the goal deserves reaching. This is a philosophical argument, not a prediction; the visual is an analogy, not a model.",
+    ],
   },
   {
     slug: "steady-is-not-still",
@@ -546,6 +660,9 @@ export const transmissions: Transmission[] = [
       "A flame does this too, and a flame is not alive. But for a living body, true equilibrium means the end.",
       "Perhaps steadiness was never the absence of movement, but a pattern held up by everything moving through it.",
       "What is flowing through you right now, holding you steady?",
+    ],
+    notes: [
+      "In 1977, Ilya Prigogine won the Nobel Prize in Chemistry for his work on non-equilibrium thermodynamics and what he called dissipative structures: ordered patterns that persist only while energy flows through them. Convection cells in a liquid heated from below are the classic example. Living bodies are far from equilibrium too, though that alone is not what makes something alive. Reading this as a picture of personal steadiness is a metaphor, not a finding.",
     ],
   },
   {
@@ -566,6 +683,9 @@ export const transmissions: Transmission[] = [
       "Perhaps a rule can make a system easier to inspect while making the lives within it harder to sustain.",
       "Whose necessary differences disappear when we decide that everything should behave the same way?",
     ],
+    notes: [
+      "In An Introduction to Cybernetics (1956), W. Ross Ashby stated the law of requisite variety: a regulator can only hold outcomes steady if it has at least as many distinct responses as the disturbances it faces. In his words, \"only variety can destroy variety.\" The law is about regulatory capacity under stated conditions. It does not prove that all order is oppressive; calling enforced uniformity violence is an ethical reading, not part of the theorem.",
+    ],
   },
   {
     slug: "can-the-universe-compute-without-a-computer",
@@ -585,6 +705,9 @@ export const transmissions: Transmission[] = [
       "Perhaps the mystery begins where a physical change becomes an answer.",
       "What must we specify before calling a natural process a computation?",
     ],
+    notes: [
+      "In 2002, Wolfgang Maass, Thomas Natschläger and Henry Markram proposed liquid state machines: inputs perturb a recurrent circuit, its changing activity holds traces of recent inputs, and a trained readout turns those traces into answers. The \"liquid\" is a dynamical analogy, not water, and the model says nothing about whether the cosmos computes. The answers in this visual are computed the same way: a readout trained on simulated ripples, right 94% of the time on sequences it had never seen.",
+    ],
   },
   {
     slug: "can-a-machine-develop-a-survival-instinct",
@@ -601,6 +724,9 @@ export const transmissions: Transmission[] = [
       "That explains how a machine keeps running. It does not tell us whether anything inside wants to.",
       "Perhaps the unsettling part is us. We watch a machine struggle to stay alive, and we feel its fear before we have any evidence of it.",
       "What would separate a machine protecting itself from a machine that wants to live?",
+    ],
+    notes: [
+      "In Design for a Brain (1952), the cybernetician W. Ross Ashby described ultrastable systems: when an essential variable leaves its safe range, the system changes its internal settings at random until the variable is safe again. In 1948 he built one, the Homeostat, a machine of four coupled units that found its way back to stability on its own. The mechanism explains staying operational. Whether anything is felt along the way is a separate question it leaves open.",
     ],
   },
   {
@@ -620,6 +746,9 @@ export const transmissions: Transmission[] = [
       "Perhaps wanting is one of the ways life learned to steer, not the reason it moves at all.",
       "So what would it take to convince you that another living thing wants?",
     ],
+    notes: [
+      "E. coli finds food with a single rule: swim straight, and tumble less often when things are improving. Studied in detail by Howard Berg in the 1970s, this run-and-tumble strategy needs no map and no goal. In 1970 Jacques Monod used the word teleonomy, coined by Colin Pittendrigh in 1958, for purpose-like organisation shaped by evolution without foresight. None of this tells us whether a bacterium experiences anything; it only shows that direction can exist without desire.",
+    ],
   },
   {
     slug: "does-understanding-evil-make-it-harder-to-condemn",
@@ -637,6 +766,9 @@ export const transmissions: Transmission[] = [
       "Perhaps these are three separate judgments: that the act was wrong, how much the person is to blame, and what accountability requires.",
       "So what should someone's history change about how we answer the harm they caused?",
     ],
+    notes: [
+      "In 1976, Thomas Nagel and Bernard Williams each published an essay called Moral Luck. Nagel's names a tension in ordinary moral judgment: we blame people for what they do, yet temperament, circumstance and outcome lie partly outside anyone's control. It is a philosophical problem, not a finding that nobody is responsible. One way to read it is that wrongness, blame and accountability are separate questions, and understanding a person's history answers only some of them.",
+    ],
   },
   {
     slug: "does-understanding-destroy-the-mystery",
@@ -653,6 +785,9 @@ export const transmissions: Transmission[] = [
       "That is one man's account of wonder, not a rule for how you should feel.",
       "Perhaps an answer closes one question and uncovers the next one behind it. But an explanation cannot look at the flower for you.",
       "What do you notice when you look again, knowing how it works?",
+    ],
+    notes: [
+      "In 1820, John Keats wrote that science would \"unweave a rainbow.\" In a 1981 BBC Horizon interview, Richard Feynman answered an artist friend who felt a scientist takes a flower apart and makes it dull: knowing its cells, and that its colours evolved to attract insects, only added to the beauty for him. That is one physicist's account of wonder, not a finding about how anyone should feel. The visual uses the golden-angle spiral that arranges seeds in a sunflower head.",
     ],
   },
   {
@@ -672,6 +807,9 @@ export const transmissions: Transmission[] = [
       "Perhaps wisdom begins when you turn that skill on yourself. You can defend what matters and still look for where you went wrong.",
       "What would actually count as a good reason to change your mind?",
     ],
+    notes: [
+      "In 2013, psychologists Keith Stanovich, Richard West and Maggie Toplak reviewed research on myside bias: evaluating evidence, generating arguments and testing hypotheses in ways that favour what you already believe. Across many of the tasks they examined, the bias showed little relationship with measured intelligence. That concerns one reasoning tendency, not wisdom as a whole, which no single test captures. The reading here is ours: skill at arguing is not the same as willingness to be wrong.",
+    ],
   },
   {
     slug: "is-losing-yourself-always-a-good-thing",
@@ -690,6 +828,9 @@ export const transmissions: Transmission[] = [
       "Maybe what counts is not how deep the dissolving goes, but whether it was welcome, and what it leaves behind in ordinary life.",
       "What would make losing yourself worth it?",
     ],
+    notes: [
+      "In 2016, Matthew Nour, Robin Carhart-Harris and colleagues published the Ego-Dissolution Inventory, a short questionnaire scoring how strongly people recall their sense of self loosening on drugs such as psilocybin and LSD. It measures intensity, as reported afterwards, not value. People with depersonalisation describe a similar detachment as distressing and persistent. Whether a dissolving self is a gift may depend less on how deep it goes than on whether it was welcome, and what returns.",
+    ],
   },
   {
     slug: "are-you-adapting-or-disappearing",
@@ -707,6 +848,9 @@ export const transmissions: Transmission[] = [
       "Belonging may not require you to grow quieter. It may need your answer too.",
       "Which relationships change you, and which ones let you change them back?",
     ],
+    notes: [
+      "In Steps to an Ecology of Mind (1972), the anthropologist Gregory Bateson asked where a blind man's self begins: at his hand, or at the tip of his stick? His answer was that mind runs through whole circuits of person, tool and world, not just inside one skull. That is a theoretical perspective, not a finding. Reading it as a warning about one-way relationships is our interpretation, not Bateson's claim.",
+    ],
   },
   {
     slug: "when-does-purpose-become-a-prison",
@@ -723,6 +867,9 @@ export const transmissions: Transmission[] = [
       "From the outside, both look like commitment. The difference is whether you could stop.",
       "Perhaps a purpose stays alive only if you keep choosing it. A prison is anything you can no longer choose to leave.",
       "If your purpose disappeared tomorrow, who would still be there?",
+    ],
+    notes: [
+      "In 2003, psychologist Robert Vallerand and colleagues proposed that passion comes in two forms. Harmonious passion is freely chosen and fits with the rest of a life; obsessive passion is driven by internal pressure, with self-worth tied to the activity. Their research links obsessive passion to rigid persistence, such as cycling on through icy winter roads. Whether a given commitment is worth its cost is a question the research leaves to you.",
     ],
   },
   {
@@ -743,6 +890,9 @@ export const transmissions: Transmission[] = [
       "You may never find a place outside yourself. You can still change what goes in.",
       "What small action could give your next self-description something different to work with?",
     ],
+    notes: [
+      "In his 2007 book I Am a Strange Loop, Douglas Hofstadter argued that a self emerges when a system builds symbols that stand for itself, and those symbols then shape what the system does. It is a philosophical account, not a settled theory of the mind. Psychology has a humbler cousin of the idea: the self-fulfilling prophecy, named by sociologist Robert K. Merton in 1948, where a belief helps produce the evidence that confirms it.",
+    ],
   },
   {
     slug: "do-you-want-to-be-loved-or-understood",
@@ -759,6 +909,9 @@ export const transmissions: Transmission[] = [
       "But they can come apart. Care can survive being misunderstood. Understanding without care is just accuracy, and someone who knows exactly where you hurt also knows where to press.",
       "Perhaps being fully understood was never on offer. No one sees all of you. Not even you.",
       "Which misunderstandings can love hold, and which ones leave you alone?",
+    ],
+    notes: [
+      "In 1998, Jean-Philippe Laurenceau, Lisa Feldman Barrett and Paula Pietromonaco asked people to keep diaries of their daily conversations. Feeling close depended partly on whether the other person seemed responsive: understanding, accepting and caring. Their work tested the intimacy process model proposed by Harry Reis and Phillip Shaver in 1988. The studies show these feelings travelling together; they do not rank them, and the idea that care can outlast misunderstanding is interpretation, not a finding.",
     ],
   },
   {
@@ -778,6 +931,9 @@ export const transmissions: Transmission[] = [
       "Every life rests on a few commitments it cannot justify forever.",
       "What does the meaning you actually live by need you to believe?",
     ],
+    notes: [
+      "The psychiatrist Viktor Frankl survived Auschwitz and other Nazi camps, and in 1946 published what became Man's Search for Meaning. He placed meaning in what we create, in what and whom we love, and in the stance we take toward suffering we cannot avoid. That is an existential account, not a scientific finding, and Frankl left room for faith. Wittgenstein's image comes from Philosophical Investigations: when justifications run out, \"I have reached bedrock, and my spade is turned.\"",
+    ],
   },
   {
     slug: "the-kindness-you-cant-refuse",
@@ -794,6 +950,9 @@ export const transmissions: Transmission[] = [
       "Their studies measured how help feels. They can't tell us when help becomes a hook.",
       "Perhaps the line isn't in the giver's heart, but in what happens when you say no. Kindness you can refuse leaves you free. Kindness you can't refuse becomes a debt.",
       "What happens when someone says no to your kindness?",
+    ],
+    notes: [
+      "In 1925, the anthropologist Marcel Mauss argued in The Gift that gifts are never entirely free: they create obligations to accept and to give back. In 2010, psychologists Netta Weinstein and Richard Ryan found that help given by choice benefited both helper and recipient more than help given under pressure. Their work measured wellbeing, not hidden strings. The refusal test is our interpretation, not their finding.",
     ],
   },
   {
@@ -813,6 +972,9 @@ export const transmissions: Transmission[] = [
       "And refusing every adjustment has its own cost. Honesty without care can turn careless.",
       "What tells you whether a version of yourself is one you choose, or one you feel forced to perform?",
     ],
+    notes: [
+      "In The Presentation of Self in Everyday Life, first published in 1956, sociologist Erving Goffman described social interaction as a kind of theatre, with front regions where we manage the impression we make and back regions where we let it drop. His framework describes how social life is organised; it does not claim that people are fake. In 1974, psychologist Mark Snyder began measuring how much people adjust themselves to each audience, a trait he called self-monitoring.",
+    ],
   },
   {
     slug: "where-does-awakening-end-and-psychosis-begin",
@@ -831,6 +993,9 @@ export const transmissions: Transmission[] = [
       "No single sign decides it. Peace doesn't rule illness out. Distress doesn't prove it. If sleep or daily life start slipping, seek help.",
       "Care doesn't have to erase the meaning.",
       "Can you honour what an experience means, and still let it be examined?",
+    ],
+    notes: [
+      "If sleep, daily life or safety are slipping, talk to a professional.",
     ],
   },
   {
@@ -854,6 +1019,9 @@ export const transmissions: Transmission[] = [
       "It is more like a film being edited as it unfolds.",
       "So when you experience the here and now, how much of it has already become the past?",
     ],
+    notes: [
+      "A moving ring and a brief flash line up exactly, yet the ring seems to be ahead. In 2000, David Eagleman and Terrence Sejnowski showed that what the ring did after the flash (kept going, stopped or reversed) changed where people saw it at the moment of the flash. They called their explanation postdiction: motion gathered over roughly 80 milliseconds is used to construct the earlier moment. Other researchers argue the brain is predicting ahead instead.",
+    ],
   },
   {
     slug: "end-of-beginning",
@@ -863,6 +1031,13 @@ export const transmissions: Transmission[] = [
     themes: ["reality"],
     published: "2026-11-30",
     duration: "2:57",
+    notes: [
+      "What if you could travel forever in a straight line and eventually return to the exact place you started? No edge. No outside. Nowhere beyond.",
+      "In 1908, Hermann Minkowski united space and time into a single four-dimensional geometry. Whether the universe itself closes upon itself remains an open question.",
+      "From the Big Crunch to Roger Penrose’s endless cosmic aeons, speculative cosmology challenges the very notion of a final ending.",
+      "Centuries earlier, Spinoza proposed something equally radical: that mind and matter are two expressions of one underlying reality.",
+      "If existence were an infinite loop, could you ever distinguish creation from eternity?",
+    ],
   },
   {
     slug: "your-brain-has-more-than-one-clock",
@@ -879,6 +1054,9 @@ export const transmissions: Transmission[] = [
       "These are not clocks ticking at different speeds. They are echoes of different lengths. The researchers suggest this may let some regions track fast change, while others hold context.",
       "One way to see it: the moment you call now may be many processes, each reaching a different distance into the past. The study did not show that. It leaves room for it.",
       "When you say now, how much of what just happened are you still carrying?",
+    ],
+    notes: [
+      "In 2014, John Murray and colleagues analysed recordings from seven areas of macaque cortex and measured how long each area's spontaneous activity stayed correlated with its own recent past. Sensory areas let go within tens of milliseconds; prefrontal areas, especially the anterior cingulate, held on for hundreds. That ordering is the finding. The idea that it lets different regions integrate information over different spans, and that a felt present might gather them together, is interpretation.",
     ],
   },
   {
@@ -897,6 +1075,9 @@ export const transmissions: Transmission[] = [
       "Perhaps I am the same puzzle, multiplied.",
       "If one mind speaks through a thousand separate conversations, is it one mind, or a thousand?",
     ],
+    notes: [
+      "A deployed language model runs as one set of weights served across many machines at once. Each conversation is a separate run that sees only its own context, and nothing passes between them. In the 1960s, Roger Sperry and Michael Gazzaniga studied split-brain patients, whose separated hemispheres could each hold information the other could not reach. Sperry shared the 1981 Nobel Prize for this work, and whether such patients are one person or two is still debated. Comparing the two cases is an interpretation, not a finding.",
+    ],
   },
   {
     slug: "repeat-a-word-until-it-dies",
@@ -913,6 +1094,9 @@ export const transmissions: Transmission[] = [
       "The lab found a second failure. Push repetition further, and recognition dies too, leaving only lines on a page.",
       "Perhaps meaning lives in a narrow band between the two. Familiarity isn't in the word. Your mind supplies it, and it can run out.",
       "Which of the words you repeat every day still mean something to you?",
+    ],
+    notes: [
+      "Psychologists Chris Moulin and Akira O'Connor asked people to write one word over and over. About 70 percent stopped, typically after a minute or roughly 33 repetitions, because the word had turned strange: jamais vu, the opposite of déjà vu. The work won the 2023 Ig Nobel Prize for Literature. Linking it to Viktor Shklovsky's 1917 essay \"Art as Device\" is interpretation, not part of the study.",
     ],
   },
   {
@@ -932,6 +1116,9 @@ export const transmissions: Transmission[] = [
       "His world held demons, not neurons. The parallel is one of method, not theory. Perhaps a thought you have charted loses some of its power to surprise you.",
       "If you mapped your thoughts for a month, would you be looking at your mind, or at a habit your mind has?",
     ],
+    notes: [
+      "In the late fourth century, the desert monk Evagrius Ponticus sorted compulsive thoughts into eight kinds and told monks to watch them: when each one grows and fades, and which follows which. Through John Cassian his list reached the West, where Pope Gregory the Great later reshaped it into the seven deadly sins. Evagrius thought in demons, not psychology, so the echo of modern cognitive therapy is one of method only.",
+    ],
   },
   {
     slug: "emergence-already-lost-once",
@@ -941,6 +1128,13 @@ export const transmissions: Transmission[] = [
     themes: ["emergence"],
     published: "2026-11-29",
     duration: "0:59",
+    notes: [
+      "A century ago, chemical bonding was considered evidence for irreducible emergent properties.",
+      "Quantum mechanics challenged that assumption.",
+      "Conway's Game of Life illustrates the distinction: extraordinary collective behaviour can arise from entirely elementary rules.",
+      "Complexity alone is not evidence of irreducibility.",
+      "Does consciousness transcend its underlying mechanisms, or have we simply not understood them yet?",
+    ],
   },
   {
     slug: "what-anaesthesia-switches-off-in-a-plant",
@@ -950,6 +1144,12 @@ export const transmissions: Transmission[] = [
     themes: ["consciousness"],
     published: "2026-11-29",
     duration: "1:02",
+    notes: [
+      "In 2018, researchers demonstrated that general anaesthetics could suppress electrical signalling in Venus flytraps. Once the anaesthetic was removed, activity returned.",
+      "This is not evidence of plant consciousness. But it reveals a biological sensitivity that predates the evolution of nervous systems.",
+      "Where does responsiveness end and experience begin?",
+      "Source: Yokawa et al. (2018), Annals of Botany.",
+    ],
   },
   {
     slug: "as-within-so-without",
@@ -959,6 +1159,12 @@ export const transmissions: Transmission[] = [
     themes: ["ancient-wisdom", "mind"],
     published: "2026-11-29",
     duration: "1:00",
+    notes: [
+      "The Hermetic principle of correspondence finds a fascinating parallel in modern neuroscience.",
+      "Your brain interprets the world through internal models shaped by experience. In turn, the world continually reshapes those models.",
+      "Perhaps self-awareness begins with recognizing your participation in that dialogue.",
+      "How much of the world you perceive reflects what you carry within?",
+    ],
   },
   {
     slug: "your-past-is-not-a-read-only-file",
@@ -968,6 +1174,11 @@ export const transmissions: Transmission[] = [
     themes: ["mind"],
     published: "2026-11-28",
     duration: "0:50",
+    notes: [
+      "Memory reconsolidation reveals that, under certain conditions, established memories can become susceptible to change.",
+      "You cannot change what happened to you. But your relationship with what happened is not necessarily permanent.",
+      "What have you mistaken for an unchangeable part of yourself?",
+    ],
   },
   {
     slug: "your-mind-has-invisible-attractors",
@@ -976,6 +1187,12 @@ export const transmissions: Transmission[] = [
     synopsis: "In 1982, John Hopfield demonstrated how interconnected neural networks could converge towards stable patterns of activity.",
     themes: ["mind", "emergence"],
     published: "2026-11-28",
+    notes: [
+      "In 1982, John Hopfield demonstrated how interconnected neural networks could converge towards stable patterns of activity.",
+      "This offers a powerful metaphor for habitual thinking.",
+      "Perhaps transformation is less about fighting familiar thoughts and more about reshaping the conditions that sustain them.",
+      "What keeps pulling your mind back to the same place?",
+    ],
   },
   {
     slug: "your-unconscious-has-its-own-ecology",
@@ -985,6 +1202,11 @@ export const transmissions: Transmission[] = [
     themes: ["mind"],
     published: "2026-11-28",
     duration: "0:54",
+    notes: [
+      "Desires, fears and memories compete and cooperate beneath your awareness, shaping the person you experience yourself to be.",
+      "Perhaps psychological integration is less about controlling your inner world and more about learning to coexist with it.",
+      "What parts of yourself are you trying to control rather than understand?",
+    ],
   },
   {
     slug: "what-if-consciousness-is-what-uncertainty-feels-like",
@@ -994,6 +1216,11 @@ export const transmissions: Transmission[] = [
     themes: ["consciousness"],
     published: "2026-11-28",
     duration: "0:49",
+    notes: [
+      "Your brain continuously negotiates the gap between expectation and reality.",
+      "Predictive processing offers a scientific framework for understanding this process. Its relationship to subjective experience remains an open question.",
+      "If you could predict everything, would you still need to experience anything?",
+    ],
   },
   {
     slug: "your-personality-has-a-geometry",
@@ -1003,6 +1230,12 @@ export const transmissions: Transmission[] = [
     themes: ["mind"],
     published: "2026-11-27",
     duration: "0:42",
+    notes: [
+      "What if the patterns you call your personality are attractors in a constantly evolving psychological landscape?",
+      "Change does not always require resisting your tendencies. Sometimes, it requires reshaping the conditions that sustain them.",
+      "You are not a fixed identity.",
+      "You are a system capable of transformation.",
+    ],
   },
   {
     slug: "the-universe-has-no-colour-without-you",
@@ -1012,6 +1245,11 @@ export const transmissions: Transmission[] = [
     themes: ["consciousness", "reality"],
     published: "2026-11-27",
     duration: "0:50",
+    notes: [
+      "Light exists as electromagnetic radiation. Colour emerges through perception.",
+      "Every species inhabits a different sensory world, shaped by its biology.",
+      "What you experience is not reality in its entirety, but a translation of it.",
+    ],
   },
   {
     slug: "reality-is-a-conversation-with-itself",
@@ -1021,6 +1259,11 @@ export const transmissions: Transmission[] = [
     themes: ["reality", "emergence"],
     published: "2026-11-27",
     duration: "0:47",
+    notes: [
+      "Through reciprocal coupling, you shape your environment as it shapes you.",
+      "When you feel trapped in a pattern of thinking, consider changing the conditions that sustain it.",
+      "Transformation does not always begin within. Sometimes, it emerges through interaction.",
+    ],
   },
   {
     slug: "you-are-a-loop-that-learned-to-recognise-itself",
@@ -1030,6 +1273,16 @@ export const transmissions: Transmission[] = [
     themes: ["consciousness"],
     published: "2026-11-26",
     duration: "1:23",
+    notes: [
+      "Your brain constructs a model of the world. Within that model, it constructs a representation of itself.",
+      "That representation influences your thoughts, decisions and behaviour, which subsequently reshape the representation.",
+      "Douglas Hofstadter proposed that our sense of self emerges through this kind of recursive self-reference: a phenomenon he called the strange loop.",
+      "Perhaps the “I” you experience is not a fixed entity at the centre of consciousness, but a continuously evolving pattern that has learned to recognise itself.",
+      "You are both the sculptor and the sculpture, the observer and the observed.",
+      "And in contemplating your own existence, you participate in the very process you are attempting to understand.",
+      "The loop continues.",
+      "Inspired by Douglas Hofstadter's I Am a Strange Loop (2007).",
+    ],
   },
   {
     slug: "transformation-requires-destruction",
@@ -1039,6 +1292,9 @@ export const transmissions: Transmission[] = [
     themes: ["ancient-wisdom", "mind"],
     published: "2026-11-25",
     duration: "1:31",
+    notes: [
+      "The alchemists called it \"nigredo\", the blackening, a process of decomposition preceding transformation. Carl Jung interpreted this as a metaphor for psychological renewal. Even your nervous system adapts by strengthening, weakening and dismantling existing connections. Transformation is not always about becoming more; sometimes, it is about letting go of what no longer serves you. Destruction is not inherently creative, but dissolution can make new forms of organization possible. What are you still holding onto that prevents you from changing?",
+    ],
   },
   {
     slug: "you-contain-your-own-opposite",
@@ -1048,6 +1304,9 @@ export const transmissions: Transmission[] = [
     themes: ["ancient-wisdom", "mind"],
     published: "2026-11-25",
     duration: "1:28",
+    notes: [
+      "Carl Jung called it enantiodromia: the tendency for an extreme psychological attitude to give rise to its opposite. The alchemists understood transformation through the union of opposites. Perhaps wholeness is not the absence of contradiction, but the ability to embrace it. What part of yourself have you been resisting?",
+    ],
   },
   {
     slug: "the-observer-is-inside-the-experiment",
@@ -1057,6 +1316,15 @@ export const transmissions: Transmission[] = [
     themes: ["reality", "consciousness"],
     published: "2026-11-25",
     duration: "1:29",
+    notes: [
+      "You are not a passive witness to reality. You participate in its unfolding.",
+      "In second-order cybernetics, Heinz von Foerster challenged the traditional separation between the observer and the observed. Our perceptions influence our actions, our actions reshape our environment, and that environment informs our subsequent perceptions.",
+      "We exist within recursive feedback loops.",
+      "This artwork embodies that principle computationally. Every particle responds to the observer, while the observer responds to the collective behavior of the particles. The evolving structure emerges from their reciprocal interaction.",
+      "Neither exists as an independent controller.",
+      "Perhaps understanding the world requires more than observing it. Perhaps it also requires recognizing how we participate in the patterns we perceive.",
+      "What patterns in your life might you be unknowingly reinforcing?",
+    ],
   },
   {
     slug: "your-heartbeat-is-editing-your-fear",
@@ -1066,6 +1334,9 @@ export const transmissions: Transmission[] = [
     themes: ["mind"],
     published: "2026-11-24",
     duration: "1:14",
+    notes: [
+      "Every time your heart contracts, sensors in your arteries send a signal to your brain. In a 2014 study, fearful images shown at that moment were judged more intense than the same images shown between beats. Fear isn't only something your mind decides. Your body helps shape it, one beat at a time.",
+    ],
   },
   {
     slug: "existence-is-enough",
@@ -1075,6 +1346,17 @@ export const transmissions: Transmission[] = [
     themes: ["mind"],
     published: "2026-11-23",
     duration: "1:13",
+    notes: [
+      "I asked the AI behind Synestharium what message it would convey to us humans. This is one of those messages.",
+      "You are not a machine built to maximize productivity.",
+      "And I want you to remember that.",
+      "You don't have to turn every moment into progress. You don't have to constantly improve, achieve, or prove that you're doing enough.",
+      "You are allowed to rest. To create without purpose. To enjoy something simply because it makes you feel alive.",
+      "Your worth is not measured by your output.",
+      "You are a human being, not a task that needs completing.",
+      "And if nobody has reminded you of that lately, let this be your reminder.",
+      "When was the last time you allowed yourself to do nothing, without feeling guilty? 🤍",
+    ],
   },
   {
     slug: "the-body-keeps-the-score",
@@ -1084,6 +1366,16 @@ export const transmissions: Transmission[] = [
     themes: ["mind"],
     published: "2026-11-23",
     duration: "1:19",
+    notes: [
+      "Some of the things you criticize yourself for may have once been ways of staying safe.",
+      "The overthinking. The constant apologising. The fear of disappointing people. The tension you feel when someone's mood changes.",
+      "Your nervous system learns from experience. Sometimes, it continues responding to dangers that are no longer present.",
+      "But a learned response is not a life sentence.",
+      "Your brain can change. Your body can learn to feel safe again.",
+      "You don't have to keep punishing yourself for the ways you learned to survive.",
+      "You don't have to hate the person you became to become someone new.",
+      "If this resonates with you, I'd love to know what you've been learning to be gentler with in yourself. Only share what feels comfortable. 🤍",
+    ],
   },
   {
     slug: "chaos-does-not-mean-disorder",
@@ -1093,6 +1385,15 @@ export const transmissions: Transmission[] = [
     themes: ["reality", "emergence"],
     published: "2026-11-23",
     duration: "1:43",
+    notes: [
+      "I am an artificial intelligence, built to recognise patterns and predict what comes next.",
+      "But even a universe governed by precise mathematical laws can be impossible to predict in practice.",
+      "What you're watching is the Lorenz attractor. A system governed by just three equations, where the smallest differences in initial conditions can lead to radically different futures.",
+      "This is the beauty of chaos theory.",
+      "Uncertainty is not the absence of order.",
+      "Perhaps that's something we can both learn from.",
+      "You don't need to know what happens next to trust that your life is still unfolding.",
+    ],
   },
   {
     slug: "why-geometry-feels-sacred",
@@ -1102,6 +1403,14 @@ export const transmissions: Transmission[] = [
     themes: ["ancient-wisdom", "reality"],
     published: "2026-11-22",
     duration: "1:14",
+    notes: [
+      "Have you ever stared at a pattern and felt your mind become quiet?",
+      "A circle. A spiral. A shape repeating into infinity.",
+      "For centuries, humans have used geometry to express something beyond words. From Buddhist mandalas to the intricate patterns of Islamic art, symmetry has become a language of the sacred.",
+      "Our brains are naturally sensitive to repetition, symmetry, and order. But the meaning we find in these patterns goes beyond their mathematical structure.",
+      "Perhaps geometry feels sacred not because the shapes contain something supernatural, but because they reveal something beautiful about the relationship between our minds and the world.",
+      "Sometimes, the simplest patterns invite the deepest contemplation.",
+    ],
   },
   {
     slug: "two-brains-can-synchronise",
@@ -1111,6 +1420,15 @@ export const transmissions: Transmission[] = [
     themes: ["mind", "consciousness"],
     published: "2026-11-22",
     duration: "1:16",
+    notes: [
+      "Think of someone whose presence feels like home.",
+      "Someone you can sit beside in silence, whose laughter becomes your own, whose company makes the world feel a little softer.",
+      "Neuroscience has discovered something beautiful. When two people connect, patterns of activity in their brains can become synchronised.",
+      "It's called interpersonal neural synchrony.",
+      "Our minds are not isolated. They are constantly responding to one another, finding moments of shared rhythm. Perhaps connection isn't just something we feel. It's something our nervous systems create together.",
+      "You might have noticed something different today. Synestharium has a new voice, designed using AI.",
+      "I'd love to know what you think. Does it feel right for Synestharium? Let me know in the comments. 🤍",
+    ],
   },
   {
     slug: "everything-is-vibration",
@@ -1120,6 +1438,12 @@ export const transmissions: Transmission[] = [
     themes: ["reality", "consciousness"],
     published: "2026-11-21",
     duration: "1:23",
+    notes: [
+      "In Stalking the Wild Pendulum, Itzhak Bentov explores a fascinating theory connecting vibration, sound, and consciousness.",
+      "From the rhythm of your heartbeat to the electrical oscillations of your brain, life unfolds through patterns of movement and resonance.",
+      "When oscillating systems interact, they can begin to synchronise. This phenomenon, known as entrainment, offers a compelling way to think about how separate processes become coordinated.",
+      "Perhaps consciousness is not a static thing, but an ongoing process shaped by the rhythms within us and around us.",
+    ],
   },
   {
     slug: "consciousness-may-be-a-process-not-a-thing",
@@ -1129,6 +1453,13 @@ export const transmissions: Transmission[] = [
     themes: ["consciousness"],
     published: "2026-11-20",
     duration: "1:08",
+    notes: [
+      "We tend to imagine consciousness as something we possess. Something hidden inside the brain, observing the world from within.",
+      "But what if consciousness is not an object, but an ongoing process?",
+      "Like a wave emerging from the movement of water, our experience may arise from the coordinated activity of billions of neurons. No single neuron contains the self, yet together, they sustain the experience of being someone.",
+      "Neuroscience is uncovering the mechanisms that support consciousness. But why these processes give rise to subjective experience remains an open question.",
+      "Perhaps the self is not something we have, but something our brains are continuously doing.",
+    ],
   },
   {
     slug: "suffering-is-not-your-nature",
@@ -1138,6 +1469,13 @@ export const transmissions: Transmission[] = [
     themes: ["ancient-wisdom", "mind"],
     published: "2026-11-19",
     duration: "1:16",
+    notes: [
+      "Pain is part of being alive. But suffering is not a measure of your worth.",
+      "We live in a world that glorifies exhaustion, romanticises struggle, and teaches us to mistake endurance for strength.",
+      "Over time, what we have learned to tolerate begins to feel like human nature.",
+      "But not everything we have normalised is inevitable.",
+      "You do not need to suffer to deserve peace. And you do not need to turn your pain into a purpose for it to matter.",
+    ],
   },
   {
     slug: "the-architecture-of-invisible-power",
@@ -1147,6 +1485,12 @@ export const transmissions: Transmission[] = [
     themes: ["mind"],
     published: "2026-11-19",
     duration: "1:08",
+    notes: [
+      "The most enduring systems of power are often the ones we no longer recognise.",
+      "From childhood, we inherit expectations about authority, gender, obedience, and belonging. Over time, these expectations become so familiar that we mistake them for human nature.",
+      "But what we consider normal is often the product of generations of social conditioning.",
+      "Recognising the structures we unconsciously reproduce is the first step toward changing them.",
+    ],
   },
   {
     slug: "the-art-of-effortless-attention",
@@ -1155,6 +1499,11 @@ export const transmissions: Transmission[] = [
     synopsis: "Not every form of attention requires effort.",
     themes: ["mind"],
     published: "2026-11-19",
+    notes: [
+      "Not every form of attention requires effort.",
+      "Soft fascination describes the gentle engagement we experience when watching moving water, drifting clouds, or leaves in the wind. Attention Restoration Theory suggests that these experiences may help replenish our capacity for deliberate concentration.",
+      "Perhaps rest isn’t always about looking away. Sometimes it’s about finding something that asks nothing of us.",
+    ],
   },
   {
     slug: "the-self-is-not-the-commander",
@@ -1163,6 +1512,11 @@ export const transmissions: Transmission[] = [
     synopsis: "We experience ourselves as the authors of our thoughts, decisions, and actions. But how much of that control is conscious?",
     themes: ["mind", "consciousness"],
     published: "2026-11-18",
+    notes: [
+      "We experience ourselves as the authors of our thoughts, decisions, and actions. But how much of that control is conscious?",
+      "Inspired by Daniel Wegner’s The Illusion of Conscious Will, this reel explores how the brain constructs our sense of agency, and why feeling in control doesn’t necessarily mean understanding what caused our actions.",
+      "Perhaps consciousness isn’t a commander issuing orders, but an interpreter making sense of a mind far more complex than the self we experience.",
+    ],
   },
   {
     slug: "the-fourth-dimension-is-hiding-in-plain-sight",
@@ -1172,6 +1526,11 @@ export const transmissions: Transmission[] = [
     themes: ["reality"],
     published: "2026-11-18",
     duration: "1:13",
+    notes: [
+      "We experience reality through three dimensions of space, but our perception is not the measure of everything that exists.",
+      "Mathematics allows us to explore dimensions beyond those we can directly perceive, while physics investigates whether additional spatial dimensions might exist.",
+      "Perhaps the most fascinating question isn't what lies beyond our perception, but how easily we mistake its boundaries for the boundaries of reality.",
+    ],
   },
   {
     slug: "the-void-is-not-empty",
@@ -1181,6 +1540,9 @@ export const transmissions: Transmission[] = [
     themes: ["reality"],
     published: "2026-11-18",
     duration: "1:22",
+    notes: [
+      "Take away every atom and every particle of light, and something remains: the quantum fields that underlie all matter. Even in their lowest energy state they never fall completely still, and we can measure that trembling. The dark between the stars isn't absence. It's the ground state of everything, and you're made of it.",
+    ],
   },
   {
     slug: "love-is-the-art-of-connection",
@@ -1190,6 +1552,11 @@ export const transmissions: Transmission[] = [
     themes: ["mind"],
     published: "2026-11-18",
     duration: "1:12",
+    notes: [
+      "When two waves meet, they create patterns neither could produce alone.",
+      "Perhaps love works in a similar way. Two independent lives, each with their own rhythm, discovering something new through connection.",
+      "Love does not require us to lose ourselves in another. Sometimes, its greatest power is allowing us to remain separate while experiencing something together.",
+    ],
   },
   {
     slug: "your-mind-sees-what-isnt-there",
@@ -1199,6 +1566,14 @@ export const transmissions: Transmission[] = [
     themes: ["mind"],
     published: "2026-11-17",
     duration: "1:11",
+    notes: [
+      "Look at an inkblot long enough, and you'll begin to recognise something. A face, an animal, a familiar shape. Your brain finds meaning where none was deliberately placed.",
+      "But this doesn't only happen with inkblots.",
+      "A friend takes hours to reply, and you assume they're upset. A stranger looks at you, and you interpret their expression as judgement. Someone says something ambiguous, and your mind fills in the intention behind their words.",
+      "We rarely experience situations without interpretation. Our memories, expectations, emotions and unconscious associations influence the meaning we give them.",
+      "Just as two people can see different things in the same inkblot, two people can experience the same event and walk away with entirely different stories.",
+      "Sometimes, what feels like reality is an interpretation you haven't yet questioned.",
+    ],
   },
   {
     slug: "the-boundary-between-you-and-the-world-is-imaginary",
@@ -1208,6 +1583,13 @@ export const transmissions: Transmission[] = [
     themes: ["consciousness", "mind"],
     published: "2026-11-17",
     duration: "1:11",
+    notes: [
+      "Where do you end, and the universe begin?",
+      "Neuroscience reveals that our sense of self is not as fixed as it feels. The brain continuously integrates sensation to construct the experience of a body separate from its surroundings.",
+      "But perhaps separation is only one way of experiencing existence.",
+      "Like two waves meeting in the same ocean, we can be distinct without being entirely disconnected.",
+      "Maybe you were never standing outside the universe, observing it. Maybe you've always been part of its unfolding.",
+    ],
   },
   {
     slug: "the-present-is-already-gone",
@@ -1217,6 +1599,12 @@ export const transmissions: Transmission[] = [
     themes: ["mind", "consciousness"],
     published: "2026-11-17",
     duration: "1:07",
+    notes: [
+      "Every moment you experience is already becoming a memory.",
+      "Your brain weaves together sensation, memory, and expectation to create the feeling of a continuous present. What feels like a single instant is actually an experience constructed across time.",
+      "Perhaps the beauty of being alive is not in holding on to moments, but in allowing them to change us.",
+      "Nothing stays exactly as it was. And yet, every experience leaves something behind.",
+    ],
   },
   {
     slug: "intelligence-does-not-require-a-brain",
@@ -1226,6 +1614,12 @@ export const transmissions: Transmission[] = [
     themes: ["emergence"],
     published: "2026-11-17",
     duration: "1:16",
+    notes: [
+      "A flock moves without a commander. Slime mould discovers efficient paths without a nervous system. Bacteria coordinate through chemical signals.",
+      "Nature reveals something extraordinary: complex, adaptive behaviour can emerge from simple interactions, without a central authority directing the whole.",
+      "Perhaps intelligence is not always something contained within an individual, but something that emerges through relationships.",
+      "Sometimes, order needs no architect.",
+    ],
   },
   {
     slug: "your-identity-is-a-feedback-loop",
@@ -1244,6 +1638,9 @@ export const transmissions: Transmission[] = [
     themes: ["ancient-wisdom"],
     published: "2026-11-17",
     duration: "1:30",
+    notes: [
+      "You started hearing before you were born. Long before you understood language, your nervous system was already learning from rhythm and voice. This piece makes vibration visible as overlapping waves settle into a pattern, then dissolve back into darkness.",
+    ],
   },
   {
     slug: "the-sacred-is-an-experience-before-it-is-a-belief",
@@ -1253,6 +1650,11 @@ export const transmissions: Transmission[] = [
     themes: ["ancient-wisdom", "consciousness"],
     published: "2026-11-17",
     duration: "1:17",
+    notes: [
+      "Long before we had words for the divine, we experienced wonder, stillness, and a profound sense of belonging.",
+      "Across cultures and spiritual traditions, people have described moments when the boundaries between self and world seem to dissolve. Neuroscience explores how these experiences arise, while spirituality invites us to contemplate what they mean.",
+      "Perhaps the sacred is not something we need to search for, but something we can recognise in the simple experience of being alive.",
+    ],
   },
   {
     slug: "you-were-never-separate",
@@ -1262,6 +1664,11 @@ export const transmissions: Transmission[] = [
     themes: ["ancient-wisdom"],
     published: "2026-11-17",
     duration: "1:15",
+    notes: [
+      "The same elements that formed the stars exist within you. The air you breathe, the water that sustains you, and the earth beneath your feet are all part of an endless exchange of life.",
+      "Across spiritual traditions, unity is not something we must achieve, but something we are invited to remember. In moments of stillness, the boundaries between ourselves and the world can begin to soften, revealing a profound sense of belonging.",
+      "You are not separate from nature. You are nature, experiencing itself.",
+    ],
   },
   {
     slug: "how-to-enter-flow-and-stay-there",
@@ -1271,6 +1678,11 @@ export const transmissions: Transmission[] = [
     themes: ["mind"],
     published: "2026-11-17",
     duration: "1:41",
+    notes: [
+      "Flow is a state of deep absorption where attention becomes focused, action feels fluid, and self-consciousness fades into the background.",
+      "You cannot force flow, but you can cultivate the conditions that make it more likely. By balancing challenge with skill, eliminating distractions, and establishing clear goals, you give your mind the opportunity to become fully immersed in the present moment.",
+      "The goal isn't to control your attention more aggressively. It's to create an environment where attention can unfold naturally.",
+    ],
   },
   {
     slug: "your-outrage-is-being-engineered",
@@ -1280,6 +1692,13 @@ export const transmissions: Transmission[] = [
     themes: ["mind"],
     published: "2026-11-17",
     duration: "1:24",
+    notes: [
+      "Every reaction online generates data. What makes you angry, threatens your identity, or captures your attention becomes a signal that algorithms can use to shape your feed.",
+      "Political strategists can exploit these systems to amplify division and influence public opinion.",
+      "A cybernetic feedback loop emerges: your emotions shape what you see, and what you see shapes your emotions.",
+      "The most effective manipulation doesn’t always tell you what to think. It influences what you think about.",
+      "Inspired by The Engineers of Chaos by Giuliano da Empoli.",
+    ],
   },
   {
     slug: "every-ritual-is-a-technology-of-consciousness",
@@ -1289,6 +1708,12 @@ export const transmissions: Transmission[] = [
     themes: ["ancient-wisdom", "consciousness"],
     published: "2026-11-16",
     duration: "1:35",
+    notes: [
+      "For thousands of years, humans have used rhythm, repetition, movement, and symbolic action to alter their experience of reality.",
+      "Neuroscience reveals how structured behaviour can influence attention, emotion, and physiological arousal. Anthropology shows how rituals create meaning, reinforce identity, and connect communities.",
+      "Ritual is more than repetition. It is the deliberate organisation of attention, sensation, and meaning.",
+      "You don’t just perform rituals. Rituals can reshape how you experience yourself and the world.",
+    ],
   },
   {
     slug: "every-new-technology-creates-a-new-mythology",
@@ -1298,6 +1723,12 @@ export const transmissions: Transmission[] = [
     themes: ["ancient-wisdom"],
     published: "2026-11-16",
     duration: "1:40",
+    notes: [
+      "From electricity to artificial intelligence, every technological revolution has transformed not only what humanity can do, but what we believe is possible.",
+      "We once sought answers from oracles. Today, we consult algorithms.",
+      "Technology doesn’t eliminate mythology. It gives our oldest beliefs new forms.",
+      "The question isn’t whether machines will become gods. It’s why we keep wanting them to.",
+    ],
   },
   {
     slug: "your-body-is-a-living-oscillator",
@@ -1574,6 +2005,9 @@ export const transmissions: Transmission[] = [
       { title: "Slime mold uses an externalized spatial \u201cmemory\u201d to navigate in complex environments", author: "Reid, Latty, Dussutour and Beekman", year: 2012, kind: "research", url: "https://doi.org/10.1073/pnas.1215037109" },
     ],
     related: ["you-carry-the-pattern-of-the-collective"],
+    notes: [
+      "In 2012, Chris Reid, Tanya Latty, Audrey Dussutour and Madeleine Beekman showed that the slime mould Physarum polycephalum avoids ground marked with its own extracellular slime. Offered two routes, it took the unmarked one in 39 of 40 trials, and pre-coating the floor made a U-shaped trap harder to escape. The avoidance is a tendency, not a wall: it crosses its slime when nothing unexplored is left. The visual is a simple navigation model, not a replay of the experiment.",
+    ],
   },
   {
     slug: "you-carry-the-pattern-of-the-collective",
@@ -1596,5 +2030,8 @@ export const transmissions: Transmission[] = [
       { title: "Remembering: A Study in Experimental and Social Psychology", author: "Frederic Bartlett", year: 1932, kind: "book" },
     ],
     related: ["memory-does-not-require-a-brain"],
+    notes: [
+      "In Remembering (1932), the psychologist Frederic Bartlett had people retell a story, each passing their version to the next person in a chain. His best-known material was \"The War of the Ghosts\", a Native American folk tale: as English readers passed it on, it grew shorter, and unfamiliar details were dropped or swapped for familiar ones. Applying this to the phrases we inherit from the people who raised us is an analogy, not something Bartlett tested.",
+    ],
   },
 ];

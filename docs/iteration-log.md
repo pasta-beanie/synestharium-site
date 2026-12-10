@@ -101,3 +101,9 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** a search box under the theme chips on `/transmissions`. It matches every word typed against titles, synopses and theme names, ignoring case and accents, and shows "N of 125". Empty months disappear while searching. The cards stay server-rendered; the search ships only a small index and hides non-matching cards with a style rule, so the page doesn't load every reel's text into the browser. Files: new `app/_ui/transmission-browser.tsx` and `lib/text.ts`; `app/(site)/transmissions/page.tsx` (each card wrapped in a `data-slug` div, months carry `data-month`); `.search-*` rules in `app/style.css`.
 - **Undo:** revert the commit.
 - **Commit:** `2c00fba`
+
+## 13. Notes from the post on 93 reel pages
+
+- **What:** each reel's published post text (the study behind it, its context, and where it says what is metaphor and what is finding) now shows under a "Notes" heading on its page, above the transcript. Hashtags and the channel's "trying a new visual style" asides are left out; em dashes become commas. Skipped when the post had nothing beyond the synopsis. New optional `notes` field on `Transmission` in `lib/archive.ts`; data in `content/transmissions.ts`; section in `app/(site)/transmissions/[slug]/page.tsx`.
+- **Why:** the post text is the clearest evidence-versus-interpretation note each reel has, and the site showed only its first sentence.
+- **Undo:** revert the commit. To drop notes from one reel, delete its `notes:` block.

@@ -28,6 +28,8 @@ export type Transmission = {
   /** An exported still in /public, used before the reel is loaded. */
   poster?: string;
   register?: Register[];
+  /** The post's own notes on the piece (context, the study behind it, what is metaphor), one string per paragraph. */
+  notes?: string[];
   /** Narration, one string per paragraph. */
   transcript?: string[];
   sources?: Source[];
