@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { EntryCard, ThemeList } from "@/app/_ui/archive-ui";
 import { Reel } from "@/app/_ui/reel";
+import { ShareButton } from "@/app/_ui/share-button";
 import {
   adjacentTransmissions, findTransmission, formatDate, reelEmbedSrc, reelPageHref, registerLabel, relatedEntries, transmissions,
 } from "@/lib/archive";
@@ -69,7 +70,10 @@ export default async function TransmissionPage({ params }: { params: Promise<{ s
             notes and sources behind it, an experiment you can run, and one question to talk through together.</p>
           <Link className="button primary small" href="/collective">Preview the first edition</Link>
         </aside>}
-        <ThemeList ids={entry.themes} href={(id) => "/transmissions?theme=" + id} />
+        <div className="info-row">
+          <ThemeList ids={entry.themes} href={(id) => "/transmissions?theme=" + id} />
+          <ShareButton title={entry.title} />
+        </div>
         {entry.register && entry.register.length > 0 && <section className="register-note" aria-labelledby="register-title">
           <h2 id="register-title" className="label mono">Kinds of claim in this piece</h2>
           <dl className="registers compact">{entry.register.map((id) => <div key={id} className={"register register-" + id}>

@@ -197,3 +197,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** choosing a theme on `/transmissions` shows its one-line description under the chips ("The nature of subjective experience."). The theme tags on a reel's own page now open the transmissions grid filtered to that theme (`/transmissions?theme=…`) instead of the archive theme page, so viewers stay in Watch. Cards elsewhere still link to the archive theme pages. Files: `app/_ui/archive-ui.tsx` (`ThemeList` takes an optional `href`), `app/_ui/transmission-browser.tsx`, `app/(site)/transmissions/page.tsx`, `app/(site)/transmissions/[slug]/page.tsx`, `.theme-line` in `app/style.css`.
 - **Undo:** revert the commit.
 - **Commit:** `d28b50f`
+
+## 28. Share button on reel pages
+
+- **What:** a small "Share" pill beside the theme tags on each reel page. On phones it opens the system share sheet; elsewhere it copies the page link and says "Link copied". New file `app/_ui/share-button.tsx`; used in `app/(site)/transmissions/[slug]/page.tsx`; `.info-row` and `.share-button` rules in `app/style.css`.
+- **Undo:** revert the commit.
