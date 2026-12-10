@@ -393,3 +393,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** under the archive's intro, "Looking for one piece? Search the transmissions →" links to `/transmissions`, where the search is. File: `app/(site)/archive/page.tsx`.
 - **Undo:** revert the commit.
 - **Commit:** `7e9d960`
+
+## 58. Sources page grouped into periods
+
+- **What:** the Sources list gets headings in the month-heading style: Before 1950, 1950 to 1979, 1980 to 1999, 2000 to 2009, 2010 onward, each with its count. Decades were tried first, but eight of twelve held only one or two sources. File: `app/(site)/transmissions/sources/page.tsx`.
+- **Undo:** revert the commit.
