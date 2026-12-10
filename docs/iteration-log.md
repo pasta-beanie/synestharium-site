@@ -275,3 +275,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** each feed item's description now ends with its sources, one line each ("Source: title, authors, year, link"). File: `app/feed.xml/route.ts`.
 - **Undo:** revert the commit.
+- **Commit:** `4a1bd04`
