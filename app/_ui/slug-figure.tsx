@@ -104,9 +104,13 @@ export function SlugFigure({ slug, vertical = true }: { slug: string; vertical?:
   } else {
     // Spokes and a lissajous-like loop.
     const fx = 1 + Math.floor(rand() * 3), fy = fx + 1 + Math.floor(rand() * 2);
+    // At some phases the curve folds back on itself and reads as plain arches. These phases (degrees, found by
+    // measuring how much ground each curve covers) keep every frequency pair an open loop; a few degrees of jitter vary it.
+    const openPhase: Record<string, number> = { "1,2": 25, "1,3": 9, "2,3": 55, "2,4": 25, "3,4": 4, "3,5": 8 };
+    const phase = ((openPhase[fx + "," + fy] ?? 20) + ((turn * 20) % 8) - 4) * (Math.PI / 180);
     const pts = Array.from({ length: 121 }, (_, i) => {
       const t = (i / 120) * Math.PI * 2;
-      return r2(cx + R * Math.sin(fx * t + turn)) + "," + r2(cy + R * Math.sin(fy * t));
+      return r2(cx + R * Math.sin(fx * t + phase)) + "," + r2(cy + R * Math.sin(fy * t));
     }).join(" ");
     parts.push(<polyline key="l" points={pts} />);
     for (let i = 0; i < n; i++) {

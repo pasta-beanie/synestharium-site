@@ -319,3 +319,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** change 36 reserved room on the right of the search box for the "/" hint, which phones don't show, so the placeholder was cut off at 375px ("…person or ther"). The room is now reserved only on devices with a mouse. File: `app/style.css`.
 - **Undo:** revert the commit.
 - **Commit:** `808a59c`
+
+## 47. Loop figures no longer collapse into arches
+
+- **What:** the loop (Lissajous) figure took a random phase, and at some phases the curve folds back on itself and draws as a plain arch. The phase now comes from a small table of values that keep each frequency pair an open loop (found by measuring how much of the frame each curve covers), with a few degrees of jitter per slug. Only cards with this kind of figure change. File: `app/_ui/slug-figure.tsx`.
+- **Undo:** revert the commit.
