@@ -404,3 +404,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** `scripts/content-gaps.py` writes `docs/content-gaps.md`, a table of every transmission and what it still lacks (real synopsis, still, notes, transcript, sources, duration), most gaps first, linked to the live page. Today: 23 of 125 complete; 93 without a still, 86 without sources, 32 with stand-in synopses. Re-run with `python3 scripts/content-gaps.py` after adding content. Nothing on the site changes.
 - **Undo:** delete the two files, or revert the commit.
+- **Commit:** `ef34a95`
