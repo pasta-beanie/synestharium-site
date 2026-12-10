@@ -190,3 +190,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** the homepage reel row and the Related row stay at four columns down to 600px wide (they dropped to two at 820px, making each card about 340×600 px on a tablet). Between 600 and 820px the cards show title and date only, without synopsis and theme tags. Below 600px it's two columns and four cards, as before. Media queries for `.reel-row` in `app/style.css`.
 - **Undo:** revert the commit.
+- **Commit:** `232b6a6`
