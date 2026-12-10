@@ -313,3 +313,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** where a browser blocks the clipboard API (some in-app browsers, and the test browser here, which showed "Couldn't copy"), the Share button now tries the older copy command, and if that fails too it shows the page link in a small selected field to copy by hand, instead of a dead-end message. Files: `app/_ui/share-button.tsx`; `.share`, `.share-field` in `app/style.css`.
 - **Undo:** revert the commit.
 - **Commit:** `dc821a9`
+
+## 46. Search placeholder no longer cut off on phones
+
+- **What:** change 36 reserved room on the right of the search box for the "/" hint, which phones don't show, so the placeholder was cut off at 375px ("…person or ther"). The room is now reserved only on devices with a mouse. File: `app/style.css`.
+- **Undo:** revert the commit.
