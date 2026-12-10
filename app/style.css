@@ -152,6 +152,7 @@ input[type=email], input[type=text], .account-panel input { display: block; widt
 .entry-title { font-size: 1.25rem !important; font-weight: 400 !important; letter-spacing: -.01em; }
 .entry-title a:hover { color: var(--accent); }
 .entry-synopsis { color: var(--muted); font-size: 15px; }
+.entry-grid .entry-synopsis { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
 .theme-list { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; }
 .theme-list li::before { content: "◦ "; color: var(--accent); }
 .theme-list a { color: var(--silver); }

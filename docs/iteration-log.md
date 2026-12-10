@@ -42,3 +42,11 @@ Commit hashes are listed under each change. A change made of several commits lis
   - "Related" ranks works by how many themes they share, then by how close their dates are (`relatedEntries` in `lib/archive.ts`). Before, every reel pointed at the three newest pieces.
 - **Undo:** revert the commit. To keep only one part, revert and re-apply the others by hand from the diff.
 - **Commit:** `ada338f`
+
+## 5. Three synopses fixed, long synopses clamped on cards
+
+- **What:**
+  - "Where Does Awakening End and Psychosis Begin?" showed only the post's safety note; it now uses the narration's opening paragraph, word for word.
+  - "Existence Is Enough" and "Chaos Does Not Mean Disorder" opened with framing about the AI behind the channel; each now uses the next line of its own post text.
+  - Synopses in card grids stop after four lines (`.entry-grid .entry-synopsis` in `app/style.css`). The full text still shows on the reel's page.
+- **Undo:** revert the commit.
