@@ -120,3 +120,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** the transmissions search index now includes each reel's post notes, so searching a person or idea (Prigogine, memory, slime) finds reels that only name it there. The placeholder says "title, idea, person or theme". Adds about 45 KB to the page before compression. In `app/(site)/transmissions/page.tsx` and `app/_ui/transmission-browser.tsx`.
 - **Why:** checked live: "memory" found only 3 reels.
 - **Undo:** revert the commit.
+- **Commit:** `40d551f`
