@@ -374,3 +374,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** on `/transmissions` the first four cards are on screen when the page opens, but their posters waited for the lazy loader. They now load immediately; every other card stays lazy. `EntryCard` takes an optional `eager` flag. Files: `app/_ui/archive-ui.tsx`, `app/(site)/transmissions/page.tsx`.
 - **Undo:** revert the commit.
+- **Commit:** `f1bfeaa`
