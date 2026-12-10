@@ -51,32 +51,63 @@ export const canAccess = (access: Access, viewer: Viewer | null) => access === "
 export async function requireViewer() {
   const viewer = await getViewer();
   if (viewer) return viewer;
-  const path = (await headers()).get("x-synestharium-path") ?? "/dashboard";
+  const path = (await headers()).get("x-synestharium-path") ?? "/edition";
   redirect("/signin?next=" + encodeURIComponent(path));
 }
 
-let priceMemo: { label: string | null; at: number } | null = null;
+export type Offer = {
+  /** e.g. "£5 / month" */
+  label: string;
+  currency: string;
+  interval: string;
+  /** The Stripe product's name, so a mismatch with "The Collective" can be flagged. */
+  productName: string | null;
+};
 
-/** The configured Stripe price, formatted for the plan page. Falls back to Checkout showing it. */
-export async function membershipPrice() {
+let offerMemo: { offer: Offer | null; at: number } | null = null;
+
+/** The configured Stripe price, read (never changed) for the offer and plan pages. Null when billing isn't configured. */
+export async function membershipOffer(): Promise<Offer | null> {
   if (!billingReady()) return null;
-  if (priceMemo && Date.now() - priceMemo.at < 10 * 60_000) return priceMemo.label;
-  let label: string | null = null;
+  if (offerMemo && Date.now() - offerMemo.at < 10 * 60_000) return offerMemo.offer;
+  let offer: Offer | null = null;
   try {
-    const price = await stripeClient().prices.retrieve(process.env.STRIPE_PRICE_ID!);
+    const price = await stripeClient().prices.retrieve(process.env.STRIPE_PRICE_ID!, { expand: ["product"] });
     if (price.unit_amount !== null) {
       const amount = new Intl.NumberFormat("en-GB", {
         style: "currency", currency: price.currency.toUpperCase(),
         minimumFractionDigits: price.unit_amount % 100 ? 2 : 0,
       }).format(price.unit_amount / 100);
       const recurring = price.recurring;
-      label = recurring
-        ? amount + " / " + (recurring.interval_count > 1 ? recurring.interval_count + " " + recurring.interval + "s" : recurring.interval)
-        : amount;
+      const interval = recurring
+        ? (recurring.interval_count > 1 ? recurring.interval_count + " " + recurring.interval + "s" : recurring.interval)
+        : "one-off";
+      const product = typeof price.product === "object" && price.product && !("deleted" in price.product && price.product.deleted)
+        ? (price.product as { name: string }).name : null;
+      offer = { label: recurring ? amount + " / " + interval : amount, currency: price.currency.toUpperCase(), interval, productName: product };
     }
   } catch {
     console.error("Unable to read membership price");
   }
-  priceMemo = { label, at: Date.now() };
-  return label;
+  offerMemo = { offer, at: Date.now() };
+  return offer;
+}
+
+/** The configured Stripe price, formatted for the plan page. Falls back to Checkout showing it. */
+export async function membershipPrice() {
+  return (await membershipOffer())?.label ?? null;
+}
+
+/**
+ * Whether The Collective can take payment. All three must hold:
+ * the edition is complete, a monthly Stripe price is configured, and Ben has switched sales on
+ * with COLLECTIVE_SALES=open. Otherwise the public page is a preview with a free sign-up.
+ * Under `next dev` only, COLLECTIVE_SALES=test opens checkout for an unfinished edition so the
+ * path can be tested with Stripe test keys; pages then say so.
+ */
+export function salesState(ready: boolean, offer: Offer | null): "open" | "test" | "closed" {
+  const flag = process.env.COLLECTIVE_SALES;
+  if (!offer || offer.interval !== "month") return "closed";
+  if (flag === "test" && process.env.NODE_ENV === "development") return "test";
+  return flag === "open" && ready ? "open" : "closed";
 }

@@ -6,7 +6,9 @@ import SeedField from "@/app/_ui/seed-field";
 import {
   archive, entriesForTheme, featuredTransmissions, instagramProfile, registerLabel, type Register,
 } from "@/lib/archive";
-import { guidelines, rooms } from "@/lib/collective";
+import { guidelines } from "@/lib/collective";
+import { EditionParts } from "@/app/_ui/edition";
+import { currentEdition, editionMonth, editionSample } from "@/lib/editions";
 import { themes } from "@/lib/themes";
 
 export const metadata: Metadata = {
@@ -31,6 +33,8 @@ export default function Home() {
   const studio = archive.filter((entry) => entry.format !== "transmission");
   const registers = Object.entries(registerLabel) as [Register, { title: string; line: string }][];
   const collectiveRule = guidelines[1];
+  const edition = currentEdition();
+  const sample = editionSample(edition);
 
   return <div className="home">
     <ScrollStory />
@@ -44,8 +48,8 @@ export default function Home() {
         <p className="hero-line">Where neuroscience meets philosophy, ancient wisdom, and generative art.</p>
         <p className="hero-sub">Audiovisual transmissions exploring the mind, the universe, and the invisible patterns connecting them.</p>
         <div className="actions">
-          <Link className="button primary" href="/transmissions">Explore Transmissions</Link>
-          <Link className="button ghost" href="#philosophy">About the Project</Link>
+          <Link className="button primary" href={"/transmissions/" + sample.slug}>Watch the free sample</Link>
+          <Link className="button ghost" href="/collective">The Collective</Link>
         </div>
       </div>
     </section>
@@ -99,33 +103,30 @@ export default function Home() {
         science. They are a second way into the same question.</p>
     </Section>
 
-    <Section id="collective" number="04" label="The Collective" title="A place to think out loud">
+    <Section id="collective" number="04" label="The Collective" title="A monthly edition from the studio">
       <div className="collective-intro">
         <div className="prose">
-          <p>The Collective is the members’ space for conversation about the ideas behind the work. Bring what a transmission
-            got right, what it left out, and what you would ask next.</p>
+          <p>Each month, one question followed through a piece of work, the notes and sources behind it, a small experiment,
+            and one focused conversation that can shape what gets made next.</p>
+          <p><strong>Edition {edition.number}, {editionMonth(edition)}: {edition.title}</strong> {edition.premise}</p>
           <blockquote className="rule">
-            <p>“{collectiveRule}”</p>
-            <footer className="mono">From the Collective’s guidelines</footer>
+            <p>&ldquo;{collectiveRule}&rdquo;</p>
+            <footer className="mono">From the Collective&rsquo;s guidelines</footer>
           </blockquote>
         </div>
-        <ul className="room-index">{rooms.map((room, index) => <li key={room.id}>
-          <span className="mono">{String(index + 1).padStart(2, "0")}</span>
-          <div><strong>{room.name}</strong><p>{room.description}</p></div>
-        </li>)}</ul>
+        <EditionParts edition={edition} />
       </div>
       <div className="actions">
-        <Link className="button secondary" href="/community">Enter the Collective</Link>
-        <span className="fineprint">Open to Synestharium+ members.</span>
+        <Link className="button primary" href={"/transmissions/" + sample.slug}>Watch the free sample</Link>
+        <Link className="button secondary" href="/collective">See this month&rsquo;s edition</Link>
       </div>
     </Section>
 
     <section className="support wrap" aria-labelledby="support-title" data-reveal>
       <h2 id="support-title">Support the work</h2>
-      <p>Synestharium is independent. Synestharium+ membership helps keep it that way, and opens
-        the Collective.</p>
+      <p>Synestharium is independent. Joining The Collective helps keep it that way.</p>
       <div className="actions">
-        <Link className="text-link" href="/plans">Membership →</Link>
+        <Link className="text-link" href="/collective">The Collective →</Link>
         <Link className="text-link muted-link" href="/signin">Sign in</Link>
       </div>
     </section>

@@ -33,13 +33,13 @@ export default async function Account({ searchParams }: { searchParams: Promise<
 
     <section className="panel" aria-labelledby="plan-title">
       <h2 id="plan-title" className="tile-label mono">Current plan</h2>
-      <p className="tile-big">{viewer.member ? "Synestharium+" : "Free account"}</p>
+      <p className="tile-big">{viewer.member ? "The Collective" : "Free account"}</p>
       <p className="muted">{viewer.statusUnavailable ? "Membership status is temporarily unavailable."
         : viewer.member ? (until ? "Active. Access through " + until + "." : "Active.")
-          : "The Library and progress tracking."}</p>
+          : "Free account. You can preview each edition and watch every published reel."}</p>
       <div className="actions">
-        <Link className="button primary small" href="/account/plan">{viewer.member ? "View plan" : "Upgrade to Synestharium+"}</Link>
-        {viewer.hasCustomer && billingReady() && <form action={openPortal}><button className="button secondary small">Billing and invoices</button></form>}
+        <Link className="button primary small" href="/account/plan">{viewer.member ? "View plan" : "Join The Collective"}</Link>
+        {viewer.hasCustomer && billingReady() && <form action={openPortal}><button className="button secondary small">Billing and cancellation</button></form>}
       </div>
       <p className="fineprint">Cancel, update payment details or download invoices through the secure Stripe billing portal.</p>
     </section>

@@ -4,13 +4,10 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useId, useState } from "react";
 
-// Collective and About point at their homepage sections until their own pages exist.
+// One path for visitors: watch, then The Collective, then sign in. Archive and About stay in the footer.
 const primary = [
-  { href: "/", label: "Home" },
-  { href: "/transmissions", label: "Transmissions" },
-  { href: "/archive", label: "Archive" },
-  { href: "/#collective", label: "Collective" },
-  { href: "/#philosophy", label: "About" },
+  { href: "/transmissions", label: "Watch" },
+  { href: "/collective", label: "The Collective" },
 ];
 
 const isCurrent = (path: string, href: string) =>
@@ -55,8 +52,8 @@ export function SiteNav() {
           aria-current={isCurrent(path, href) ? "page" : undefined}>{label}</Link>)}
       </nav>
       <nav aria-label="Account" className="account-nav">
-        <Link href="/plans" aria-current={path === "/plans" ? "page" : undefined}>Membership</Link>
-        {signedIn ? <Link href="/dashboard">Workspace</Link> : <Link href="/signin">Sign in</Link>}
+        {signedIn ? <Link href="/edition">Your edition</Link>
+          : <Link href="/signin" aria-current={path === "/signin" ? "page" : undefined}>Sign in</Link>}
       </nav>
     </div>
   </>;

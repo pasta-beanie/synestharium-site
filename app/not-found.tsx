@@ -7,7 +7,7 @@ export default function NotFound() {
     <p className="intro">That page doesn’t exist or has moved.</p>
     <div className="actions">
       <Link className="button primary" href="/">Synestharium home</Link>
-      <Link className="button secondary" href="/dashboard">Your workspace</Link>
+      <Link className="button secondary" href="/edition">This month&rsquo;s edition</Link>
     </div>
   </main>;
 }

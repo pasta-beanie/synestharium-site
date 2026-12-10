@@ -35,7 +35,7 @@ export default async function SeriesPage({ params }: { params: Promise<{ slug: s
         {nextOpen
           ? <Link className="button primary" href={playHref(next)}><Icon name="play" size={14} />
             {state.finished ? "Watch again" : state.begun ? "Continue: part " + nextNumber : "Start the series"}</Link>
-          : <Link className="button primary" href={upgradeHref(workHref(next))}>Unlock part {nextNumber} with Synestharium+</Link>}
+          : <Link className="button primary" href={upgradeHref(workHref(next))}>Unlock part {nextNumber} with The Collective</Link>}
       </div>
     </header>
 

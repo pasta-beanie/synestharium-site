@@ -34,8 +34,8 @@ export default async function SignIn({ searchParams }: {
       <p className="eyebrow mono">{register ? "Create account" : "Welcome back"}</p>
       <h1>{register ? "Create your Synestharium account" : "Sign in to Synestharium"}</h1>
       <p className="intro">{register
-        ? "Enter your email and we’ll send a link that creates your free account and signs you in. You can upgrade to Synestharium+ at any time."
-        : "We use passwordless sign-in. Enter your email and we’ll send you a secure link."}</p>
+        ? "Enter your email and we’ll send a link that creates your free account and signs you in. You can join The Collective at any time."
+        : "No password needed. Enter your email and we’ll send you a secure link."}</p>
     </div>
     <div className="panel">
       <div className="tabs" role="tablist" aria-label="Account">
@@ -58,7 +58,7 @@ export default async function SignIn({ searchParams }: {
         <ul>
           <li>Links expire after a short time and work once. If yours has expired, request a new one above.</li>
           <li>Check spam or promotions folders for an email from Synestharium.</li>
-          <li>You can open the link on any device. You’ll be taken to your workspace there.</li>
+          <li>Open the link in the same browser if you can. On another device or browser you’ll still be signed in, and you’ll land on this month’s edition.</li>
           <li>There’s no password to reset. Access always comes from the email address on your account.</li>
         </ul>
       </details>

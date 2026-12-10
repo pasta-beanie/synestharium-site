@@ -47,10 +47,10 @@ export default async function StudioWork({ params }: { params: Promise<{ slug: s
     </div>
 
     {experiment && <div className="callout">
-      <p>The experiment runs in your browser, full-frame, with optional sound. It is part of Synestharium+ membership.</p>
+      <p>The experiment runs in your browser, full-frame, with optional sound. It is part of The Collective.</p>
       <div className="actions">
         <Link className="button primary" href={"/spaces/" + work.slug}>Open the experiment</Link>
-        <Link className="text-link" href="/plans">About membership</Link>
+        <Link className="text-link" href="/collective">About The Collective</Link>
       </div>
     </div>}
 

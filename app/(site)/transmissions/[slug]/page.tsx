@@ -6,6 +6,7 @@ import { Reel } from "@/app/_ui/reel";
 import {
   findTransmission, formatDate, reelEmbedSrc, reelPageHref, registerLabel, relatedEntries, transmissions,
 } from "@/lib/archive";
+import { editionForSample, editionMonth } from "@/lib/editions";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => transmissions.map(({ slug }) => ({ slug }));
@@ -19,6 +20,7 @@ export default async function TransmissionPage({ params }: { params: Promise<{ s
   const entry = findTransmission((await params).slug);
   if (!entry) notFound();
   const related = relatedEntries(entry.slug, entry.related);
+  const edition = editionForSample(entry.slug);
 
   return <article className="wrap page transmission">
     <Link className="back" href="/transmissions">← Transmissions</Link>
@@ -32,6 +34,12 @@ export default async function TransmissionPage({ params }: { params: Promise<{ s
         </p>
         <h1>{entry.title}</h1>
         <p className="lede">{entry.synopsis}</p>
+        {edition && <aside className="sample-note" aria-labelledby="sample-title">
+          <p className="label mono" id="sample-title">Free sample · The Collective</p>
+          <p>This reel opens <strong>{edition.title}</strong>, the founding edition for {editionMonth(edition)}. Members get the
+            notes and sources behind it, an experiment you can run, and one question to talk through together.</p>
+          <Link className="button primary small" href="/collective">Preview the first edition</Link>
+        </aside>}
         <ThemeList ids={entry.themes} />
         {entry.register && entry.register.length > 0 && <section className="register-note" aria-labelledby="register-title">
           <h2 id="register-title" className="label mono">Kinds of claim in this piece</h2>
