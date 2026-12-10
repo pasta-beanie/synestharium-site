@@ -20,3 +20,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **Why:** the archive showed 123 identical blank tiles. Older reels' folders have been pruned, so only 29 had a local video to take a frame from.
 - **Commit:** `ba05fa8`
 - **Undo:** revert the commit, or delete one image and its `poster:` line to drop a single poster.
+
+## 2. Transmissions page: theme filter, count and month groups
+
+- **What:** `/transmissions` now opens with the theme filter chips (the same ones as the archive) and a count, and lists reels under month headings, newest first. Files: `app/(site)/transmissions/page.tsx`, three `.month-*` rules in `app/style.css`.
+- **Why:** 125 reels in one unbroken grid gave no way in.

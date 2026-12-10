@@ -1,14 +1,30 @@
 import type { Metadata } from "next";
-import { EntryCard } from "@/app/_ui/archive-ui";
-import { featuredTransmissions, instagramProfile, transmissions } from "@/lib/archive";
+import { EntryCard, ThemeFilter } from "@/app/_ui/archive-ui";
+import { featuredTransmissions, instagramProfile, transmissions, type ArchiveEntry } from "@/lib/archive";
 
 export const metadata: Metadata = {
   title: "Transmissions",
   description: "Short audiovisual pieces on consciousness, the mind and the nature of reality, pairing narration with original generative film.",
 };
 
+/** Newest month first; entries without a date go last, under "Undated". */
+function byMonth(entries: ArchiveEntry[]) {
+  const groups = new Map<string, ArchiveEntry[]>();
+  for (const entry of [...entries].sort((a, b) => (b.published ?? "").localeCompare(a.published ?? ""))) {
+    const key = entry.published ? entry.published.slice(0, 7) : "undated";
+    groups.set(key, [...(groups.get(key) ?? []), entry]);
+  }
+  return [...groups].map(([key, items]) => ({
+    key,
+    label: key === "undated" ? "Undated"
+      : new Date(key + "-01T00:00:00Z").toLocaleDateString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" }),
+    items,
+  }));
+}
+
 export default function Transmissions() {
   const entries = featuredTransmissions(transmissions.length);
+  const months = byMonth(entries);
   return <div className="wrap page">
     <header className="page-head">
       <p className="section-label mono">Transmissions</p>
@@ -17,12 +33,20 @@ export default function Transmissions() {
         than usual. Each pairs narration with an original generative film. Where they exist, the transcript and sources sit
         alongside the piece.</p>
     </header>
-    {entries.length > 0
-      ? <div className="entry-grid entry-grid-vertical">{entries.map((entry) => <EntryCard key={entry.slug} entry={entry} headingLevel={2} />)}</div>
-      : <div className="callout">
-        <p>Transmissions are published on Instagram first and gathered here with their transcripts and sources as they are added.</p>
-        <a className="button secondary" href={instagramProfile} rel="noopener">Watch on Instagram · @synestharium</a>
-      </div>}
+    {entries.length > 0 ? <>
+      <ThemeFilter base="/transmissions" />
+      <p className="count-line mono" role="status">{entries.length} {entries.length === 1 ? "transmission" : "transmissions"}</p>
+      {months.map((month) => <section key={month.key} className="month-group" aria-labelledby={"month-" + month.key}>
+        <h2 id={"month-" + month.key} className="month-label mono">
+          {month.label} <span>{month.items.length}</span>
+        </h2>
+        <div className="entry-grid entry-grid-vertical">{month.items.map((entry) =>
+          <EntryCard key={entry.slug} entry={entry} headingLevel={3} />)}</div>
+      </section>)}
+    </> : <div className="callout">
+      <p>Transmissions are published on Instagram first and gathered here with their transcripts and sources as they are added.</p>
+      <a className="button secondary" href={instagramProfile} rel="noopener">Watch on Instagram · @synestharium</a>
+    </div>}
     <p className="page-foot">Every transmission is free to watch. <a href={instagramProfile} rel="noopener">Follow @synestharium</a> for new ones.</p>
   </div>;
 }

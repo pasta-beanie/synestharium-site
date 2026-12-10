@@ -123,6 +123,9 @@ input[type=email], input[type=text], .account-panel input { display: block; widt
 .page-foot { margin-top: 40px; color: var(--muted); font-size: 14px; }
 .page-foot a, .reel-note a { color: var(--text); text-decoration: underline; text-decoration-color: #ffffff44; text-underline-offset: 3px; }
 .count-line { color: var(--muted); margin-bottom: 8px; }
+.month-group + .month-group { margin-top: clamp(32px, 5vw, 56px); }
+.month-group .month-label { display: flex; gap: 12px; align-items: baseline; padding-block: 18px 22px; margin-bottom: 4px; border-top: 1px solid var(--line); color: var(--silver); font-size: 12px; font-weight: 400; text-transform: uppercase; letter-spacing: .16em; }
+.month-group .month-label span { color: var(--muted); }
 .muted-link { color: var(--muted); }
 .back { margin-bottom: 28px; }
 .prose { display: grid; gap: 1em; max-width: 64ch; color: var(--silver); font-size: 17px; line-height: 1.7; }
