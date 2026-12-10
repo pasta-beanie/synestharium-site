@@ -153,3 +153,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** a 1200×630 preview image (`public/art/og.jpg`: the seed mark from `public/art/seed.jpg`, centred on black) is now the default Open Graph and Twitter image for every page, with the site name. Reel pages with a poster still use the poster; reel pages without one now get this image instead of none. Files: `app/layout.tsx`, `app/(site)/transmissions/[slug]/page.tsx`.
 - **Undo:** revert the commit.
 - **Commit:** `74bf478`
+
+## 21. 404 page points to the transmissions
+
+- **What:** the not-found page's main button is now "Browse transmissions" (with the count and a mention of search), then "Synestharium home". The members-only "This month's edition" link moved to a small line for members, since it sent visitors to a sign-in wall. File: `app/not-found.tsx`.
+- **Undo:** revert the commit.
