@@ -50,3 +50,4 @@ Commit hashes are listed under each change. A change made of several commits lis
   - "Existence Is Enough" and "Chaos Does Not Mean Disorder" opened with framing about the AI behind the channel; each now uses the next line of its own post text.
   - Synopses in card grids stop after four lines (`.entry-grid .entry-synopsis` in `app/style.css`). The full text still shows on the reel's page.
 - **Undo:** revert the commit.
+- **Commit:** `940ada9`
