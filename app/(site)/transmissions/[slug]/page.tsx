@@ -5,7 +5,7 @@ import { EntryCard, ThemeList } from "@/app/_ui/archive-ui";
 import { Reel } from "@/app/_ui/reel";
 import { ShareButton } from "@/app/_ui/share-button";
 import {
-  adjacentTransmissions, findTransmission, formatDate, notesBeyondSynopsis, reelEmbedSrc, reelPageHref, registerLabel, relatedEntries, transmissions,
+  activeThemes, adjacentTransmissions, findTransmission, formatDate, notesBeyondSynopsis, reelEmbedSrc, reelPageHref, registerLabel, relatedEntries, transmissions,
 } from "@/lib/archive";
 import { editionForSample, editionMonth } from "@/lib/editions";
 
@@ -31,6 +31,8 @@ export default async function TransmissionPage({ params }: { params: Promise<{ s
   if (!entry) notFound();
   const related = relatedEntries(entry.slug, entry.related, 4);
   const { newer, older } = adjacentTransmissions(entry.slug);
+  // The reel's lead theme, for a link to everything else filed under it.
+  const leadTheme = activeThemes.find((theme) => theme.id === entry.themes[0]) ?? activeThemes.find((theme) => entry.themes.includes(theme.id));
   // The synopsis already sits under the title, so the notes leave out any paragraph or opening sentence that repeats it.
   const notes = notesBeyondSynopsis(entry);
   // Structured data for search engines. Google needs a thumbnail for a video, so only reels with a poster carry it.
@@ -109,7 +111,8 @@ export default async function TransmissionPage({ params }: { params: Promise<{ s
     </section>}
 
     {related.length > 0 && <section className="detail-block" aria-labelledby="related-title">
-      <h2 id="related-title" className="label mono">Related</h2>
+      <h2 id="related-title" className="label mono">Related{leadTheme && <Link className="label-link" href={"/transmissions?theme=" + leadTheme.id}>
+        More in {leadTheme.title} →</Link>}</h2>
       <div className="entry-grid entry-grid-vertical reel-row">{related.map((item) => <EntryCard key={item.slug} entry={item} />)}</div>
     </section>}
 
