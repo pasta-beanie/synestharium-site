@@ -343,3 +343,16 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** under the tags and Share button, reel pages with at least two of Notes, Transcript and Sources show a quiet row of jump links to them ("NOTES  TRANSCRIPT  SOURCES"). The headings they jump to stop clear of the sticky site header. Files: `app/(site)/transmissions/[slug]/page.tsx`; `.jump-row` and a `scroll-margin-top` rule in `app/style.css`.
 - **Undo:** revert the commit.
 - **Commit:** `5c7a987`
+
+## 51. Sources for three more reels
+
+- **What:**
+  - Imperfection Creates Structure: Giomi, Bowick, Ma and Marchetti 2013, matched on PubMed, DOI link.
+  - Repeat a Word Until It Dies: Moulin, O'Connor and colleagues 2021, the jamais vu paper, matched on PubMed, DOI link, noted as the 2023 Ig Nobel winner.
+  - Does Understanding Evil Make It Harder to Condemn?: Nagel's and Williams's essays, both called "Moral Luck", 1976.
+  - Because two sources now share a title, sources are told apart by title and author, both on reel pages and on the Sources page.
+  - 39 of 125 reels now have sources.
+  - Files: `content/transmissions.ts`, `app/(site)/transmissions/[slug]/page.tsx`, `app/(site)/transmissions/sources/page.tsx`.
+- **For Ben to check:** the Repeat a Word narration says "about seventy percent" stopped; the paper's abstract says about two-thirds of participants reported the strange feeling. Left as written.
+- **Not added:** Stanovich, West and Toplak 2013 (not on PubMed, so not matched).
+- **Undo:** revert the commit.

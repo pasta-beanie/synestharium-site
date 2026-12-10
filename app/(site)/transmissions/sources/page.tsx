@@ -10,14 +10,15 @@ export const metadata: Metadata = {
 
 type Cited = { source: Source; reels: { slug: string; title: string }[] };
 
-/** One row per source (matched by title), oldest work first, each listing the transmissions that cite it. */
+/** One row per source (matched by title and author), oldest work first, each listing the transmissions that cite it. */
 function collect(): Cited[] {
   const byTitle = new Map<string, Cited>();
   for (const entry of transmissions) {
     for (const source of entry.sources ?? []) {
-      const row = byTitle.get(source.title) ?? { source, reels: [] };
+      const key = source.title + "|" + (source.author ?? "");
+      const row = byTitle.get(key) ?? { source, reels: [] };
       row.reels.push({ slug: entry.slug, title: entry.title });
-      byTitle.set(source.title, row);
+      byTitle.set(key, row);
     }
   }
   return [...byTitle.values()].sort((a, b) => (a.source.year ?? 9999) - (b.source.year ?? 9999)
@@ -33,7 +34,7 @@ export default function Sources() {
       <p className="lede">The research, books and essays behind the transmissions, oldest first. Each links to the piece it informs.
         Where a source was read through a report or an abstract rather than in full, that is noted.</p>
     </header>
-    {rows.length > 0 ? <ul className="sources sources-index">{rows.map(({ source, reels }) => <li key={source.title}>
+    {rows.length > 0 ? <ul className="sources sources-index">{rows.map(({ source, reels }) => <li key={source.title + "|" + (source.author ?? "")}>
       <span className="mono source-kind">{source.year ?? source.kind}</span>
       <span>
         {source.url ? <a href={source.url} rel="noopener">{source.title}</a> : <cite>{source.title}</cite>}

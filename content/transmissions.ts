@@ -311,6 +311,9 @@ export const transmissions: Transmission[] = [
     notes: [
       "In an active nematic, rod-like units such as cell filaments align while being driven by energy, and topological defects form where that alignment breaks. In 2013, Luca Giomi, Mark Bowick, Xu Ma and Cristina Marchetti modelled how activity changes the motion of defect pairs: comet-shaped defects can swim, and defects help sustain complex flows. The step from physics to human flaws is an analogy, not a finding.",
     ],
+    sources: [
+      { title: "Defect annihilation and proliferation in active nematics", author: "Giomi, Bowick, Ma and Marchetti", year: 2013, kind: "research", url: "https://doi.org/10.1103/PhysRevLett.110.228101" },
+    ],
   },
   {
     slug: "you-cannot-optimise-your-way-into-meaning",
@@ -832,6 +835,10 @@ export const transmissions: Transmission[] = [
     notes: [
       "In 1976, Thomas Nagel and Bernard Williams each published an essay called Moral Luck. Nagel's names a tension in ordinary moral judgment: we blame people for what they do, yet temperament, circumstance and outcome lie partly outside anyone's control. It is a philosophical problem, not a finding that nobody is responsible. One way to read it is that wrongness, blame and accountability are separate questions, and understanding a person's history answers only some of them.",
     ],
+    sources: [
+      { title: "Moral Luck", author: "Thomas Nagel", year: 1976, kind: "essay" },
+      { title: "Moral Luck", author: "Bernard Williams", year: 1976, kind: "essay" },
+    ],
   },
   {
     slug: "does-understanding-destroy-the-mystery",
@@ -1191,6 +1198,9 @@ export const transmissions: Transmission[] = [
     ],
     notes: [
       "Psychologists Chris Moulin and Akira O'Connor asked people to write one word over and over. About 70 percent stopped, typically after a minute or roughly 33 repetitions, because the word had turned strange: jamais vu, the opposite of déjà vu. The work won the 2023 Ig Nobel Prize for Literature. Linking it to Viktor Shklovsky's 1917 essay \"Art as Device\" is interpretation, not part of the study.",
+    ],
+    sources: [
+      { title: "The the the the induction of jamais vu in the laboratory: word alienation and semantic satiation", author: "Moulin, Bell, Turunen, Baharin and O'Connor", year: 2021, kind: "research", url: "https://doi.org/10.1080/09658211.2020.1727519", note: "Published online in 2020; awarded the 2023 Ig Nobel Prize for Literature." },
     ],
   },
   {
