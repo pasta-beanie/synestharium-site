@@ -29,9 +29,26 @@ export default async function TransmissionPage({ params }: { params: Promise<{ s
   if (!entry) notFound();
   const related = relatedEntries(entry.slug, entry.related);
   const { newer, older } = adjacentTransmissions(entry.slug);
+  // Structured data for search engines. Google needs a thumbnail for a video, so only reels with a poster carry it.
+  const site = new URL(process.env.SITE_URL || "https://synestharium.com").origin;
+  const [minutes, seconds] = (entry.duration ?? "").split(":").map(Number);
+  const jsonLd = entry.poster && entry.published ? {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    name: entry.title,
+    description: entry.synopsis,
+    thumbnailUrl: site + entry.poster,
+    uploadDate: entry.published,
+    embedUrl: reelEmbedSrc(entry.instagram),
+    url: site + "/transmissions/" + entry.slug,
+    ...(Number.isFinite(minutes) && Number.isFinite(seconds) ? { duration: `PT${minutes}M${seconds}S` } : {}),
+    ...(entry.transcript ? { transcript: entry.transcript.join("\n\n") } : {}),
+  } : null;
   const edition = editionForSample(entry.slug);
 
   return <article className="wrap page transmission">
+    {jsonLd && <script type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />}
     <Link className="back" href="/transmissions">← Transmissions</Link>
     <div className="transmission-layout">
       <Reel embedSrc={reelEmbedSrc(entry.instagram)} pageHref={reelPageHref(entry.instagram)} title={entry.title} poster={entry.poster} figure={entry.slug} />
