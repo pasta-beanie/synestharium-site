@@ -447,3 +447,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** the not-found page's tab read just "Synestharium"; it now reads "Page not found · Synestharium". File: `app/not-found.tsx`.
 - **Undo:** revert the commit.
 - **Commit:** `2db936b`
+
+## 67. "Did you mean" link looks like a link
+
+- **What:** checked live, the suggested reel title in change 55 blended into the grey intro text. It now uses the site's standard `text-link` style. File: `app/_ui/closest-transmission.tsx`.
+- **Undo:** revert the commit.
