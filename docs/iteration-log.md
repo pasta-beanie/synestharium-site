@@ -362,3 +362,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** the site footer's links gain "Sources" (after Archive) and "RSS" (after Instagram). File: `app/(site)/layout.tsx`.
 - **Undo:** revert the commit.
+- **Commit:** `1c9f063`
