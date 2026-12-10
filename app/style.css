@@ -184,6 +184,7 @@ input[type=email], input[type=text], .account-panel input { display: block; widt
 .search-empty { color: var(--muted); padding-block: 24px; }
 .theme-filter button { background: none; font: inherit; font-size: 13px; cursor: pointer; }
 .chip-count { margin-left: 4px; opacity: .6; font-variant-numeric: tabular-nums; }
+.theme-line { margin: -4px 0 10px; color: var(--silver); font-size: 15px; }
 
 /* Homepage */
 .hero { position: relative; min-height: calc(100svh - 64px); display: grid; align-items: center; overflow: hidden; isolation: isolate; }

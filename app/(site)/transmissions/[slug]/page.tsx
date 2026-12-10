@@ -69,7 +69,7 @@ export default async function TransmissionPage({ params }: { params: Promise<{ s
             notes and sources behind it, an experiment you can run, and one question to talk through together.</p>
           <Link className="button primary small" href="/collective">Preview the first edition</Link>
         </aside>}
-        <ThemeList ids={entry.themes} />
+        <ThemeList ids={entry.themes} href={(id) => "/transmissions?theme=" + id} />
         {entry.register && entry.register.length > 0 && <section className="register-note" aria-labelledby="register-title">
           <h2 id="register-title" className="label mono">Kinds of claim in this piece</h2>
           <dl className="registers compact">{entry.register.map((id) => <div key={id} className={"register register-" + id}>

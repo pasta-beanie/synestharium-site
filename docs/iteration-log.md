@@ -191,3 +191,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** the homepage reel row and the Related row stay at four columns down to 600px wide (they dropped to two at 820px, making each card about 340×600 px on a tablet). Between 600 and 820px the cards show title and date only, without synopsis and theme tags. Below 600px it's two columns and four cards, as before. Media queries for `.reel-row` in `app/style.css`.
 - **Undo:** revert the commit.
 - **Commit:** `232b6a6`
+
+## 27. Theme description on the filtered grid; reel page tags open it
+
+- **What:** choosing a theme on `/transmissions` shows its one-line description under the chips ("The nature of subjective experience."). The theme tags on a reel's own page now open the transmissions grid filtered to that theme (`/transmissions?theme=…`) instead of the archive theme page, so viewers stay in Watch. Cards elsewhere still link to the archive theme pages. Files: `app/_ui/archive-ui.tsx` (`ThemeList` takes an optional `href`), `app/_ui/transmission-browser.tsx`, `app/(site)/transmissions/page.tsx`, `app/(site)/transmissions/[slug]/page.tsx`, `.theme-line` in `app/style.css`.
+- **Undo:** revert the commit.

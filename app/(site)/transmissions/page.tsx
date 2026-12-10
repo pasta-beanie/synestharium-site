@@ -46,7 +46,7 @@ export default function Transmissions() {
         alongside the piece.</p>
     </header>
     {entries.length > 0 ? <>
-      <TransmissionSearch items={index} themes={activeThemes.map(({ id, title }) => ({ id, title }))} />
+      <TransmissionSearch items={index} themes={activeThemes.map(({ id, title, line }) => ({ id, title, line }))} />
       {months.map((month) => <section key={month.key} className="month-group" data-month={month.key}
         aria-labelledby={"month-" + month.key}>
         <h2 id={"month-" + month.key} className="month-label mono">

@@ -4,7 +4,7 @@ import { useDeferredValue, useEffect, useId, useState } from "react";
 import { fold } from "@/lib/text";
 
 export type SearchItem = { slug: string; month: string; themes: string[]; text: string };
-export type ThemeOption = { id: string; title: string };
+export type ThemeOption = { id: string; title: string; line: string };
 
 const safe = (value: string) => value.replace(/[^a-z0-9-]/gi, "");
 
@@ -49,6 +49,7 @@ export function TransmissionSearch({ items, themes }: { items: SearchItem[]; the
     ".month-label span",
   ];
   const themeTitle = themes.find((option) => option.id === theme)?.title;
+  const themeLine = themes.find((option) => option.id === theme)?.line;
   const counts = new Map(themes.map((option) => [option.id, items.filter((item) => item.themes.includes(option.id)).length]));
 
   return <>
@@ -65,6 +66,7 @@ export function TransmissionSearch({ items, themes }: { items: SearchItem[]; the
       <input id={inputId} className="search-input" type="search" placeholder="Search by title, idea, person or theme"
         value={query} onChange={(event) => setQuery(event.target.value)} autoComplete="off" spellCheck={false} />
     </div>
+    {themeLine && <p className="theme-line">{themeLine}</p>}
     <p className="count-line mono" role="status">
       {!filtering ? `${total} ${total === 1 ? "transmission" : "transmissions"}`
         : `${matches.length} of ${total}${themeTitle ? " · " + themeTitle : ""}`}

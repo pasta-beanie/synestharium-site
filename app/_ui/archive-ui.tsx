@@ -4,12 +4,13 @@ import { activeThemes, formatDate, formatLabel, type ArchiveEntry } from "@/lib/
 import { findTheme, type ThemeId } from "@/lib/themes";
 import { SlugFigure } from "./slug-figure";
 
-export function ThemeList({ ids }: { ids: ThemeId[] }) {
+/** `href` picks where each theme links; by default its archive theme page. */
+export function ThemeList({ ids, href = (id) => "/archive/themes/" + id }: { ids: ThemeId[]; href?: (id: ThemeId) => string }) {
   return <ul className="theme-list" aria-label="Themes">{ids.map((id) => {
     const theme = findTheme(id);
     if (!theme) return null;
     const linked = activeThemes.some((entry) => entry.id === id);
-    return <li key={id}>{linked ? <Link href={"/archive/themes/" + id}>{theme.title}</Link> : <span>{theme.title}</span>}</li>;
+    return <li key={id}>{linked ? <Link href={href(id)}>{theme.title}</Link> : <span>{theme.title}</span>}</li>;
   })}</ul>;
 }
 
