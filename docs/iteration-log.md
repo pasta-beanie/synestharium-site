@@ -446,3 +446,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** the not-found page's tab read just "Synestharium"; it now reads "Page not found · Synestharium". File: `app/not-found.tsx`.
 - **Undo:** revert the commit.
+- **Commit:** `2db936b`
