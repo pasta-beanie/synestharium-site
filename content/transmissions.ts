@@ -1137,6 +1137,7 @@ export const transmissions: Transmission[] = [
     themes: ["mind"],
     published: "2026-11-29",
     duration: "1:09",
+    poster: "/art/transmissions/your-brain-has-more-than-one-clock.jpg",
     transcript: [
       "There is no single clock inside your head. Not even a single tempo.",
       "In 2014, John Murray and colleagues compared recordings from seven areas of macaque cortex. They measured how long each area's spontaneous activity kept an echo of its own recent past.",
