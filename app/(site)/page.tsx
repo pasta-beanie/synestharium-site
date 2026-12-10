@@ -58,7 +58,7 @@ export default function Home() {
       <p className="section-lede">Short audiovisual pieces that take one idea from neuroscience, physics or philosophy and follow it
         further than usual. Each pairs narration with an original generative film.</p>
       {reels.length > 0 ? <>
-        <div className="entry-grid entry-grid-vertical home-reels">{reels.map((entry) =>
+        <div className="entry-grid entry-grid-vertical reel-row">{reels.map((entry) =>
           <EntryCard key={entry.slug} entry={entry} />)}</div>
         <Link className="text-link" href="/transmissions">All {transmissions.length} transmissions →</Link>
       </> : <div className="callout">

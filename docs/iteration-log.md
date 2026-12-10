@@ -172,3 +172,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **Why:** checked live on a phone: cropping a tall 9:16 still into 16:9 left a thin black strip where the figure barely showed.
 - **Undo:** revert the commit.
 - **Commit:** `17a05e1`
+
+## 24. "Related" on reel pages: four small cards in a row
+
+- **What:** the Related section shows four reels in a fixed row of four (two per row on phones) using the same grid as the homepage, instead of three very large cards. Checked live: each card was 349×621 px. The homepage class `.home-reels` is renamed `.reel-row` since both now use it. Files: `app/(site)/transmissions/[slug]/page.tsx`, `app/(site)/page.tsx`, `app/style.css`.
+- **Undo:** revert the commit.

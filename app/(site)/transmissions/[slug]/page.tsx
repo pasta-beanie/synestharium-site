@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function TransmissionPage({ params }: { params: Promise<{ slug: string }> }) {
   const entry = findTransmission((await params).slug);
   if (!entry) notFound();
-  const related = relatedEntries(entry.slug, entry.related);
+  const related = relatedEntries(entry.slug, entry.related, 4);
   const { newer, older } = adjacentTransmissions(entry.slug);
   // The synopsis already sits under the title, so a note paragraph that repeats it word for word is skipped.
   const notes = (entry.notes ?? []).filter((paragraph) => paragraph.trim() !== entry.synopsis.trim());
@@ -105,7 +105,7 @@ export default async function TransmissionPage({ params }: { params: Promise<{ s
 
     {related.length > 0 && <section className="detail-block" aria-labelledby="related-title">
       <h2 id="related-title" className="label mono">Related</h2>
-      <div className="entry-grid">{related.map((item) => <EntryCard key={item.slug} entry={item} />)}</div>
+      <div className="entry-grid entry-grid-vertical reel-row">{related.map((item) => <EntryCard key={item.slug} entry={item} />)}</div>
     </section>}
 
     {(newer || older) && <nav className="walk" aria-label="More transmissions">
