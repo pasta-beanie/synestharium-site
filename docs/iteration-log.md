@@ -133,3 +133,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** on reel pages the poster still in the player loads eagerly at high priority (`loading="eager" fetchPriority="high"` on the `Image` in `app/_ui/reel.tsx`). It was lazy-loaded, and on the live site the player showed blank for a moment.
 - **Undo:** revert the commit.
+- **Commit:** `5ea8f37`
