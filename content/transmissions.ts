@@ -265,6 +265,9 @@ export const transmissions: Transmission[] = [
       "In the visual, the small ring keeps its own skin while its code drains into the centre.",
       "Which parts of you were ever only yours?",
     ],
+    sources: [
+      { title: "On the origin of mitosing cells", author: "Lynn Margulis", year: 1967, kind: "research", url: "https://doi.org/10.1016/0022-5193(67)90079-3", note: "Published under the name Lynn Sagan." },
+    ],
   },
   {
     slug: "should-the-dead-be-allowed-to-keep-talking",
@@ -369,6 +372,9 @@ export const transmissions: Transmission[] = [
     notes: [
       "In 1957, Carl Rogers published \"The Necessary and Sufficient Conditions of Therapeutic Personality Change\". He listed six conditions, including a therapist who is genuine, who understands the client's inner world, and who offers unconditional positive regard: valuing the person without making it depend on how they change. Rogers presented the set as sufficient. It was a hypothesis to test, not an established finding.",
     ],
+    sources: [
+      { title: "The necessary and sufficient conditions of therapeutic personality change", author: "Carl Rogers", year: 1957, kind: "research", url: "https://doi.org/10.1037/h0045357" },
+    ],
   },
   {
     slug: "a-perfect-world-might-be-an-empty-one",
@@ -410,6 +416,9 @@ export const transmissions: Transmission[] = [
     ],
     notes: [
       "In Anticipatory Systems (1985), the theoretical biologist Robert Rosen described systems that contain a predictive model of themselves or their environment and use it to change their present state. Catching is a familiar example: what you see reaches the brain about a tenth of a second late, so the hand has to aim for where the ball will be. Nothing travels back from the future. The forecast lives in the present, and it can be wrong.",
+    ],
+    sources: [
+      { title: "Anticipatory Systems", author: "Robert Rosen", year: 1985, kind: "book" },
     ],
   },
   {
@@ -478,6 +487,9 @@ export const transmissions: Transmission[] = [
     ],
     notes: [
       "In his 2001 paper \"Social Cognitive Theory: An Agentic Perspective\", psychologist Albert Bandura described three modes of agency: personal, proxy (acting through others who hold the means) and collective, where people pool their efforts toward a shared goal. In Haruki Murakami's novels Hard-Boiled Wonderland and the End of the World and The City and Its Uncertain Walls, a walled town exists inside a mind. The workplace example and the link between the two are ours.",
+    ],
+    sources: [
+      { title: "Social cognitive theory: an agentic perspective", author: "Albert Bandura", year: 2001, kind: "research", url: "https://doi.org/10.1146/annurev.psych.52.1.1" },
     ],
   },
   {
@@ -590,6 +602,9 @@ export const transmissions: Transmission[] = [
     notes: [
       "In How We Think (1910), John Dewey described thinking as beginning in perplexity and moving by testing suggested explanations. He warned that curiosity can be lost, and dogmatism is one of the ways. The branching search in this reel is an analogy of inquiry, not a model of the mind. Dewey did not oppose confidence earned by evidence: the problem is a conclusion no evidence is allowed to touch.",
     ],
+    sources: [
+      { title: "How We Think", author: "John Dewey", year: 1910, kind: "book" },
+    ],
   },
   {
     slug: "what-happens-when-a-system-understands-itself",
@@ -610,6 +625,9 @@ export const transmissions: Transmission[] = [
     ],
     notes: [
       "In \"Cybernetics of Cybernetics\" (1979), Heinz von Foerster argued for a second-order cybernetics: a cybernetics of observing systems, in which the observer, with its own purposes, belongs inside the account. Applied to a person, a self-description is not only a report but can become an input to what happens next. This is a theoretical perspective, not a law; the loop in the visual is an illustration, not proof that every observation changes its object.",
+    ],
+    sources: [
+      { title: "Cybernetics of Cybernetics", author: "Heinz von Foerster", year: 1979, kind: "essay" },
     ],
   },
   {
@@ -677,6 +695,9 @@ export const transmissions: Transmission[] = [
     notes: [
       "In The Imperative of Responsibility (1979; English edition 1984), Hans Jonas argued that modern technology acts at a scale and over spans of time that older ethics never had to consider, so our duties now reach people not yet born. Capability can tell us how to reach a goal, not whether the goal deserves reaching. This is a philosophical argument, not a prediction; the visual is an analogy, not a model.",
     ],
+    sources: [
+      { title: "The Imperative of Responsibility", author: "Hans Jonas", year: 1979, kind: "book", note: "English edition 1984." },
+    ],
   },
   {
     slug: "steady-is-not-still",
@@ -719,6 +740,9 @@ export const transmissions: Transmission[] = [
     notes: [
       "In An Introduction to Cybernetics (1956), W. Ross Ashby stated the law of requisite variety: a regulator can only hold outcomes steady if it has at least as many distinct responses as the disturbances it faces. In his words, \"only variety can destroy variety.\" The law is about regulatory capacity under stated conditions. It does not prove that all order is oppressive; calling enforced uniformity violence is an ethical reading, not part of the theorem.",
     ],
+    sources: [
+      { title: "An Introduction to Cybernetics", author: "W. Ross Ashby", year: 1956, kind: "book" },
+    ],
   },
   {
     slug: "can-the-universe-compute-without-a-computer",
@@ -741,6 +765,9 @@ export const transmissions: Transmission[] = [
     notes: [
       "In 2002, Wolfgang Maass, Thomas Natschläger and Henry Markram proposed liquid state machines: inputs perturb a recurrent circuit, its changing activity holds traces of recent inputs, and a trained readout turns those traces into answers. The \"liquid\" is a dynamical analogy, not water, and the model says nothing about whether the cosmos computes. The answers in this visual are computed the same way: a readout trained on simulated ripples, right 94% of the time on sequences it had never seen.",
     ],
+    sources: [
+      { title: "Real-time computing without stable states: a new framework for neural computation based on perturbations", author: "Maass, Natschläger and Markram", year: 2002, kind: "research", url: "https://doi.org/10.1162/089976602760407955" },
+    ],
   },
   {
     slug: "can-a-machine-develop-a-survival-instinct",
@@ -760,6 +787,9 @@ export const transmissions: Transmission[] = [
     ],
     notes: [
       "In Design for a Brain (1952), the cybernetician W. Ross Ashby described ultrastable systems: when an essential variable leaves its safe range, the system changes its internal settings at random until the variable is safe again. In 1948 he built one, the Homeostat, a machine of four coupled units that found its way back to stability on its own. The mechanism explains staying operational. Whether anything is felt along the way is a separate question it leaves open.",
+    ],
+    sources: [
+      { title: "Design for a Brain", author: "W. Ross Ashby", year: 1952, kind: "book" },
     ],
   },
   {
@@ -887,6 +917,9 @@ export const transmissions: Transmission[] = [
     notes: [
       "In Steps to an Ecology of Mind (1972), the anthropologist Gregory Bateson asked where a blind man's self begins: at his hand, or at the tip of his stick? His answer was that mind runs through whole circuits of person, tool and world, not just inside one skull. That is a theoretical perspective, not a finding. Reading it as a warning about one-way relationships is our interpretation, not Bateson's claim.",
     ],
+    sources: [
+      { title: "Steps to an Ecology of Mind", author: "Gregory Bateson", year: 1972, kind: "book" },
+    ],
   },
   {
     slug: "when-does-purpose-become-a-prison",
@@ -906,6 +939,9 @@ export const transmissions: Transmission[] = [
     ],
     notes: [
       "In 2003, psychologist Robert Vallerand and colleagues proposed that passion comes in two forms. Harmonious passion is freely chosen and fits with the rest of a life; obsessive passion is driven by internal pressure, with self-worth tied to the activity. Their research links obsessive passion to rigid persistence, such as cycling on through icy winter roads. Whether a given commitment is worth its cost is a question the research leaves to you.",
+    ],
+    sources: [
+      { title: "Les passions de l'âme: on obsessive and harmonious passion", author: "Vallerand et al.", year: 2003, kind: "research", url: "https://doi.org/10.1037/0022-3514.85.4.756" },
     ],
   },
   {
@@ -929,6 +965,9 @@ export const transmissions: Transmission[] = [
     notes: [
       "In his 2007 book I Am a Strange Loop, Douglas Hofstadter argued that a self emerges when a system builds symbols that stand for itself, and those symbols then shape what the system does. It is a philosophical account, not a settled theory of the mind. Psychology has a humbler cousin of the idea: the self-fulfilling prophecy, named by sociologist Robert K. Merton in 1948, where a belief helps produce the evidence that confirms it.",
     ],
+    sources: [
+      { title: "I Am a Strange Loop", author: "Douglas Hofstadter", year: 2007, kind: "book" },
+    ],
   },
   {
     slug: "do-you-want-to-be-loved-or-understood",
@@ -948,6 +987,9 @@ export const transmissions: Transmission[] = [
     ],
     notes: [
       "In 1998, Jean-Philippe Laurenceau, Lisa Feldman Barrett and Paula Pietromonaco asked people to keep diaries of their daily conversations. Feeling close depended partly on whether the other person seemed responsive: understanding, accepting and caring. Their work tested the intimacy process model proposed by Harry Reis and Phillip Shaver in 1988. The studies show these feelings travelling together; they do not rank them, and the idea that care can outlast misunderstanding is interpretation, not a finding.",
+    ],
+    sources: [
+      { title: "Intimacy as an interpersonal process: the importance of self-disclosure, partner disclosure, and perceived partner responsiveness in interpersonal exchanges", author: "Laurenceau, Barrett and Pietromonaco", year: 1998, kind: "research", url: "https://doi.org/10.1037/0022-3514.74.5.1238" },
     ],
   },
   {
@@ -970,6 +1012,9 @@ export const transmissions: Transmission[] = [
     notes: [
       "The psychiatrist Viktor Frankl survived Auschwitz and other Nazi camps, and in 1946 published what became Man's Search for Meaning. He placed meaning in what we create, in what and whom we love, and in the stance we take toward suffering we cannot avoid. That is an existential account, not a scientific finding, and Frankl left room for faith. Wittgenstein's image comes from Philosophical Investigations: when justifications run out, \"I have reached bedrock, and my spade is turned.\"",
     ],
+    sources: [
+      { title: "Man's Search for Meaning", author: "Viktor Frankl", year: 1946, kind: "book" },
+    ],
   },
   {
     slug: "the-kindness-you-cant-refuse",
@@ -989,6 +1034,9 @@ export const transmissions: Transmission[] = [
     ],
     notes: [
       "In 1925, the anthropologist Marcel Mauss argued in The Gift that gifts are never entirely free: they create obligations to accept and to give back. In 2010, psychologists Netta Weinstein and Richard Ryan found that help given by choice benefited both helper and recipient more than help given under pressure. Their work measured wellbeing, not hidden strings. The refusal test is our interpretation, not their finding.",
+    ],
+    sources: [
+      { title: "The Gift", author: "Marcel Mauss", year: 1925, kind: "book" },
     ],
   },
   {
@@ -1010,6 +1058,9 @@ export const transmissions: Transmission[] = [
     ],
     notes: [
       "In The Presentation of Self in Everyday Life, first published in 1956, sociologist Erving Goffman described social interaction as a kind of theatre, with front regions where we manage the impression we make and back regions where we let it drop. His framework describes how social life is organised; it does not claim that people are fake. In 1974, psychologist Mark Snyder began measuring how much people adjust themselves to each audience, a trait he called self-monitoring.",
+    ],
+    sources: [
+      { title: "The Presentation of Self in Everyday Life", author: "Erving Goffman", year: 1956, kind: "book" },
     ],
   },
   {
@@ -1384,6 +1435,9 @@ export const transmissions: Transmission[] = [
     duration: "1:14",
     notes: [
       "Every time your heart contracts, sensors in your arteries send a signal to your brain. In a 2014 study, fearful images shown at that moment were judged more intense than the same images shown between beats. Fear isn't only something your mind decides. Your body helps shape it, one beat at a time.",
+    ],
+    sources: [
+      { title: "Fear from the heart: sensitivity to fear stimuli depends on individual heartbeats", author: "Garfinkel et al.", year: 2014, kind: "research", url: "https://doi.org/10.1523/JNEUROSCI.3507-13.2014" },
     ],
   },
   {

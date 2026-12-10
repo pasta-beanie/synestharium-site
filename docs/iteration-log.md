@@ -223,3 +223,12 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** a new page lists every source the transmissions cite, oldest first, with the year, authors, any reading caveat, and links to the reels each one informs. It is reached from the transmissions page footer and from an "All sources →" link beside each reel's "Sources and further reading" heading; it is in the sitemap. The footer counts how many reels have sources so far. New file `app/(site)/transmissions/sources/page.tsx`; links in `app/(site)/transmissions/page.tsx` and `[slug]/page.tsx`; `app/sitemap.ts`; `.sources-index`, `.source-reels`, `.label-link`, `.section-label a` in `app/style.css`.
 - **Undo:** revert the commit.
 - **Commit:** `2153367`
+
+## 32. Sources for eighteen more reels
+
+- **What:** sources added where a reel's own notes name the work and year.
+  - Seven papers, each matched on PubMed and linked by DOI: Garfinkel et al. 2014 (Your Heartbeat Is Editing Your Fear), Maass, Natschläger and Markram 2002 (Can the Universe Compute Without a Computer?), Laurenceau, Barrett and Pietromonaco 1998 (Do You Want to Be Loved or Understood?), Vallerand et al. 2003 (When Does Purpose Become a Prison?), Rogers 1957 (When Does Healing Become Self-Rejection?), Bandura 2001 (You Are Both the Prisoner and the Architect), Margulis 1967, published as Lynn Sagan (Were You Ever a Separate Organism?).
+  - Eleven books or essays, title, author and year only, no links: Rosen, Dewey, von Foerster, Jonas, Ashby (two), Bateson, Hofstadter, Frankl, Mauss, Goffman.
+  - 36 of 125 reels now list a source. Data only, in `content/transmissions.ts`.
+- **Check:** papers were matched, not read. Reels whose notes mention a work without naming it (Nozick's experience machine, Uexküll's Umwelt, Moral Luck, Keats and Feynman, Goodhart) were left alone.
+- **Undo:** revert the commit.
