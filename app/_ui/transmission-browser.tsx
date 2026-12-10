@@ -49,13 +49,16 @@ export function TransmissionSearch({ items, themes }: { items: SearchItem[]; the
     ".month-label span",
   ];
   const themeTitle = themes.find((option) => option.id === theme)?.title;
+  const counts = new Map(themes.map((option) => [option.id, items.filter((item) => item.themes.includes(option.id)).length]));
 
   return <>
     {hidden.length > 0 && <style>{hidden.join(",") + "{display:none}"}</style>}
     <div className="theme-filter" role="group" aria-label="Filter by theme">
-      <button type="button" aria-pressed={!theme} onClick={() => setTheme("")}>All</button>
+      <button type="button" aria-pressed={!theme} onClick={() => setTheme("")}>All <span className="chip-count">{total}</span></button>
       {themes.map((option) => <button key={option.id} type="button" aria-pressed={theme === option.id}
-        onClick={() => setTheme(theme === option.id ? "" : option.id)}>{option.title}</button>)}
+        onClick={() => setTheme(theme === option.id ? "" : option.id)}>
+        {option.title} <span className="chip-count">{counts.get(option.id) ?? 0}</span>
+      </button>)}
     </div>
     <div className="search-row">
       <label htmlFor={inputId} className="visually-hidden">Search transmissions</label>

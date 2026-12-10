@@ -178,3 +178,9 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** the Related section shows four reels in a fixed row of four (two per row on phones) using the same grid as the homepage, instead of three very large cards. Checked live: each card was 349×621 px. The homepage class `.home-reels` is renamed `.reel-row` since both now use it. Files: `app/(site)/transmissions/[slug]/page.tsx`, `app/(site)/page.tsx`, `app/style.css`.
 - **Undo:** revert the commit.
 - **Commit:** `edb7d3f`
+
+## 25. Theme chips show their counts
+
+- **What:** each chip on `/transmissions` shows how many reels it holds (All 125, The Mind 79, Consciousness 29, Emergence 29, Reality 22, Ancient Wisdom 16). In `app/_ui/transmission-browser.tsx`, `.chip-count` in `app/style.css`.
+- **Worth a look:** The Mind holds 79 of 125, because I tagged most psychology reels with it when adding the archive (change 0). Retagging some would make the chips more useful; it's the `themes:` line on each entry in `content/transmissions.ts`.
+- **Undo:** revert the commit.
