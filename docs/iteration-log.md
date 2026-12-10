@@ -74,3 +74,4 @@ Commit hashes are listed under each change. A change made of several commits lis
   - Each reel page now sets a canonical URL plus Open Graph and Twitter tags, using the poster still as the preview image where there is one (`generateMetadata` in `app/(site)/transmissions/[slug]/page.tsx`).
 - **Why:** 125 new pages were only reachable by clicking through, and a shared link showed no image.
 - **Undo:** revert the commit, or delete `app/sitemap.ts` / `app/robots.ts` on their own.
+- **Commit:** `0b89351`
