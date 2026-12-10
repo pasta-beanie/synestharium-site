@@ -139,3 +139,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** on a reel page, a note paragraph identical to the synopsis under the title is skipped, so the page doesn't say the same line twice. In `app/(site)/transmissions/[slug]/page.tsx`. The data is unchanged.
 - **Undo:** revert the commit.
+- **Commit:** `cb84703`
