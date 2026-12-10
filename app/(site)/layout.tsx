@@ -23,9 +23,11 @@ export default function SiteLayout({ children }: { children: React.ReactNode }) 
           <Link href="/transmissions">Watch</Link>
           <Link href="/collective">The Collective</Link>
           <Link href="/archive">Archive</Link>
+          <Link href="/transmissions/sources">Sources</Link>
           <Link href="/#philosophy">About</Link>
           <Link href="/signin">Sign in</Link>
           <a href={instagramProfile} rel="noopener">Instagram</a>
+          <a href="/feed.xml">RSS</a>
         </nav>
         <p className="footer-legal mono">© {new Date().getFullYear()} Synestharium</p>
       </div>

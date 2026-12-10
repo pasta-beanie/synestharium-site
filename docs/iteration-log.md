@@ -357,3 +357,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **Not added:** Stanovich, West and Toplak 2013 (not on PubMed, so not matched).
 - **Undo:** revert the commit.
 - **Commit:** `bff0c3b`
+
+## 52. Footer links to Sources and the RSS feed
+
+- **What:** the site footer's links gain "Sources" (after Archive) and "RSS" (after Instagram). File: `app/(site)/layout.tsx`.
+- **Undo:** revert the commit.
