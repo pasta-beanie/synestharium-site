@@ -318,3 +318,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** change 36 reserved room on the right of the search box for the "/" hint, which phones don't show, so the placeholder was cut off at 375px ("…person or ther"). The room is now reserved only on devices with a mouse. File: `app/style.css`.
 - **Undo:** revert the commit.
+- **Commit:** `808a59c`
