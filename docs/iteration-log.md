@@ -202,3 +202,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** a small "Share" pill beside the theme tags on each reel page. On phones it opens the system share sheet; elsewhere it copies the page link and says "Link copied". New file `app/_ui/share-button.tsx`; used in `app/(site)/transmissions/[slug]/page.tsx`; `.info-row` and `.share-button` rules in `app/style.css`.
 - **Undo:** revert the commit.
+- **Commit:** `525b6c4`
