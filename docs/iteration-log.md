@@ -177,3 +177,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** the Related section shows four reels in a fixed row of four (two per row on phones) using the same grid as the homepage, instead of three very large cards. Checked live: each card was 349×621 px. The homepage class `.home-reels` is renamed `.reel-row` since both now use it. Files: `app/(site)/transmissions/[slug]/page.tsx`, `app/(site)/page.tsx`, `app/style.css`.
 - **Undo:** revert the commit.
+- **Commit:** `edb7d3f`
