@@ -356,3 +356,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **For Ben to check:** the Repeat a Word narration says "about seventy percent" stopped; the paper's abstract says about two-thirds of participants reported the strange feeling. Left as written.
 - **Not added:** Stanovich, West and Toplak 2013 (not on PubMed, so not matched).
 - **Undo:** revert the commit.
+- **Commit:** `bff0c3b`
