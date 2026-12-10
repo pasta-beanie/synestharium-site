@@ -336,3 +336,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** change 46's desktop-only padding rule sat above the main search-box rule in the stylesheet and lost to it, so on desktop typed text could run under the "/" hint. The rule is now more specific (`.search-row .search-input`). File: `app/style.css`.
 - **Undo:** revert the commit.
+- **Commit:** `53cb477`
