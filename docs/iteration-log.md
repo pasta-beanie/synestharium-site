@@ -324,3 +324,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** the loop (Lissajous) figure took a random phase, and at some phases the curve folds back on itself and draws as a plain arch. The phase now comes from a small table of values that keep each frequency pair an open loop (found by measuring how much of the frame each curve covers), with a few degrees of jitter per slug. Only cards with this kind of figure change. File: `app/_ui/slug-figure.tsx`.
 - **Undo:** revert the commit.
+- **Commit:** `8a040b2`
