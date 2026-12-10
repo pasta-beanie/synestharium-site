@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { EntryCard } from "@/app/_ui/archive-ui";
 import { TransmissionSearch } from "@/app/_ui/transmission-browser";
-import { activeThemes, featuredTransmissions, findTransmission, instagramProfile, transmissions, type ArchiveEntry } from "@/lib/archive";
+import { activeThemes, byMonth, featuredTransmissions, findTransmission, instagramProfile, monthKey, transmissions } from "@/lib/archive";
 import { fold } from "@/lib/text";
 import { findTheme } from "@/lib/themes";
 
@@ -9,22 +9,6 @@ export const metadata: Metadata = {
   title: "Transmissions",
   description: "Short audiovisual pieces on consciousness, the mind and the nature of reality, pairing narration with original generative film.",
 };
-
-const monthKey = (entry: ArchiveEntry) => entry.published ? entry.published.slice(0, 7) : "undated";
-
-/** Newest month first; entries without a date go last, under "Undated". */
-function byMonth(entries: ArchiveEntry[]) {
-  const groups = new Map<string, ArchiveEntry[]>();
-  for (const entry of [...entries].sort((a, b) => (b.published ?? "").localeCompare(a.published ?? ""))) {
-    groups.set(monthKey(entry), [...(groups.get(monthKey(entry)) ?? []), entry]);
-  }
-  return [...groups].map(([key, items]) => ({
-    key,
-    label: key === "undated" ? "Undated"
-      : new Date(key + "-01T00:00:00Z").toLocaleDateString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" }),
-    items,
-  }));
-}
 
 export default function Transmissions() {
   const entries = featuredTransmissions(transmissions.length);

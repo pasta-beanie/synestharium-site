@@ -146,3 +146,19 @@ export const conceptsFor = (work: Work) => work.concepts.map(findConcept).filter
 export function formatDate(iso: string) {
   return new Date(iso + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 }
+
+export const monthKey = (entry: ArchiveEntry) => entry.published ? entry.published.slice(0, 7) : "undated";
+
+/** Newest month first; entries without a date go last, under "Undated". */
+export function byMonth(entries: ArchiveEntry[]) {
+  const groups = new Map<string, ArchiveEntry[]>();
+  for (const entry of [...entries].sort((a, b) => (b.published ?? "").localeCompare(a.published ?? ""))) {
+    groups.set(monthKey(entry), [...(groups.get(monthKey(entry)) ?? []), entry]);
+  }
+  return [...groups].map(([key, items]) => ({
+    key,
+    label: key === "undated" ? "Undated"
+      : new Date(key + "-01T00:00:00Z").toLocaleDateString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" }),
+    items,
+  }));
+}

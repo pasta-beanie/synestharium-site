@@ -46,6 +46,6 @@ export function ThemeFilter({ current, base = "/archive" }: { current?: ThemeId;
   </nav>;
 }
 
-export function EntryList({ entries }: { entries: ArchiveEntry[] }) {
-  return <div className="entry-list">{entries.map((entry) => <EntryCard key={entry.slug} entry={entry} headingLevel={2} />)}</div>;
+export function EntryList({ entries, headingLevel = 2 }: { entries: ArchiveEntry[]; headingLevel?: 2 | 3 }) {
+  return <div className="entry-list">{entries.map((entry) => <EntryCard key={entry.slug} entry={entry} headingLevel={headingLevel} />)}</div>;
 }

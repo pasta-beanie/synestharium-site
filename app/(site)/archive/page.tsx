@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { EntryList, ThemeFilter } from "@/app/_ui/archive-ui";
-import { archive, instagramProfile } from "@/lib/archive";
+import { archive, byMonth, instagramProfile } from "@/lib/archive";
 
 export const metadata: Metadata = {
   title: "Archive",
@@ -17,7 +17,10 @@ export default function Archive() {
     {archive.length > 0 ? <>
       <ThemeFilter />
       <p className="count-line mono" role="status">{archive.length} {archive.length === 1 ? "work" : "works"}</p>
-      <EntryList entries={archive} />
+      {byMonth(archive).map((month) => <section key={month.key} className="month-group" aria-labelledby={"archive-" + month.key}>
+        <h2 id={"archive-" + month.key} className="month-label mono">{month.label} <span>{month.items.length}</span></h2>
+        <EntryList entries={month.items} headingLevel={3} />
+      </section>)}
     </> : <div className="callout">
       <p>The archive is empty for now. Transmissions are published on Instagram first and gathered here with their transcripts and sources.</p>
       <a className="button secondary" href={instagramProfile} rel="noopener">Watch on Instagram · @synestharium</a>

@@ -239,3 +239,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** browser-tab and link-preview titles read "Transmissions · Synestharium" instead of "Transmissions — Synestharium", in line with the no-em-dash rule for published writing. Also the sign-in confirmation page's title. Files: `app/layout.tsx` (title template), `app/auth/confirm/route.ts`.
 - **Undo:** revert the commit.
 - **Commit:** `77fe6e3`
+
+## 34. Archive list grouped by month
+
+- **What:** `/archive` showed all 125 works as one unbroken list. It now has the same month headings as the transmissions grid ("December 2026 · 10"). The grouping helper (`monthKey`, `byMonth`) moved from `app/(site)/transmissions/page.tsx` into `lib/archive.ts` so both pages share it; `EntryList` in `app/_ui/archive-ui.tsx` takes an optional heading level so card titles sit under the month heading. Files: `app/(site)/archive/page.tsx`, `app/(site)/transmissions/page.tsx`, `app/_ui/archive-ui.tsx`, `lib/archive.ts`.
+- **Undo:** revert the commit.
