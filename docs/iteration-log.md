@@ -146,3 +146,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** below 820px wide the homepage reel grid shows the newest four (two full rows) and hides the other four, which still show on wider screens. One rule in the `.home-reels` media query in `app/style.css`.
 - **Why:** eight tall 9:16 cards made a very long scroll before the rest of the homepage.
 - **Undo:** revert the commit.
+- **Commit:** `dd21244`
