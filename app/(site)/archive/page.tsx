@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { EntryList, ThemeFilter } from "@/app/_ui/archive-ui";
 import { archive, byMonth, instagramProfile } from "@/lib/archive";
 
@@ -14,6 +15,7 @@ export default function Archive() {
       <p className="section-label mono">Archive</p>
       <h1>Archive</h1>
       <p className="lede">Every published work, filed by the questions it explores.</p>
+      <p className="muted">Looking for one piece? <Link className="text-link" href="/transmissions">Search the transmissions →</Link></p>
     </header>
     {archive.length > 0 ? <>
       <ThemeFilter />

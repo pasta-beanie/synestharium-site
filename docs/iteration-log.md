@@ -387,3 +387,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** a short line at the foot of `/transmissions` says that cards without a still show a line figure drawn from the piece's address, and that it is a placeholder, not an image from the transmission. In keeping with keeping what's illustrative apart from what's real. Files: `app/(site)/transmissions/page.tsx`; `.page-foot.quiet` in `app/style.css`.
 - **Undo:** revert the commit.
 - **Commit:** `f08f754`
+
+## 57. Archive points to the search
+
+- **What:** under the archive's intro, "Looking for one piece? Search the transmissions →" links to `/transmissions`, where the search is. File: `app/(site)/archive/page.tsx`.
+- **Undo:** revert the commit.
