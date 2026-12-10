@@ -186,6 +186,11 @@ input[type=email], input[type=text], .account-panel input { display: block; widt
 .chip-count { margin-left: 4px; opacity: .6; font-variant-numeric: tabular-nums; }
 .theme-line { margin: -4px 0 10px; color: var(--silver); font-size: 15px; }
 .source-note { display: block; margin-top: 4px; color: var(--muted); font-size: 13px; }
+.sources-index { gap: 22px; }
+.sources-index .source-kind { font-size: 12px; letter-spacing: .06em; }
+.source-reels { display: block; margin-top: 6px; font-size: 14px; color: var(--muted); }
+.source-reels a { color: var(--silver); text-decoration: none; }
+.source-reels a:hover { color: var(--text); }
 .info-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; }
 .share-button { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border: 1px solid var(--line-strong); border-radius: 999px; background: none; color: var(--muted); font: inherit; font-size: 13px; cursor: pointer; }
 .share-button:hover { color: var(--text); border-color: var(--muted); }
@@ -673,3 +678,6 @@ html[data-story] [data-reveal][data-shown] { opacity: 1; transform: none; }
   .edition-part { grid-template-columns: auto 1fr; }
   .edition-part .badge { grid-column: 2; justify-self: start; }
 }
+.label-link { margin-left: 14px; color: var(--muted); text-transform: none; letter-spacing: 0; font-size: 12px; }
+.label-link:hover { color: var(--text); }
+.section-label a { color: inherit; }

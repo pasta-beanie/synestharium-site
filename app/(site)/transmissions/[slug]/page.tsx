@@ -97,7 +97,7 @@ export default async function TransmissionPage({ params }: { params: Promise<{ s
     </section>}
 
     {entry.sources && entry.sources.length > 0 && <section className="detail-block" aria-labelledby="sources-title">
-      <h2 id="sources-title" className="label mono">Sources and further reading</h2>
+      <h2 id="sources-title" className="label mono">Sources and further reading <Link className="label-link" href="/transmissions/sources">All sources →</Link></h2>
       <ul className="sources">{entry.sources.map((source) => <li key={source.title}>
         <span className="mono source-kind">{source.kind}</span>
         <span>

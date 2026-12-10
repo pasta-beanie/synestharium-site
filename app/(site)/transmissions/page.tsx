@@ -61,6 +61,7 @@ export default function Transmissions() {
       <a className="button secondary" href={instagramProfile} rel="noopener">Watch on Instagram · @synestharium</a>
     </div>}
     <p className="page-foot">Every transmission is free to watch. <a href={instagramProfile} rel="noopener">Follow @synestharium</a> or
-      the <a href="/feed.xml">RSS feed</a> for new ones.</p>
+      the <a href="/feed.xml">RSS feed</a> for new ones. The research behind them is gathered on one page:
+      <a href="/transmissions/sources">Sources</a>.</p>
   </div>;
 }
