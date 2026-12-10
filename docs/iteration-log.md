@@ -222,3 +222,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** a new page lists every source the transmissions cite, oldest first, with the year, authors, any reading caveat, and links to the reels each one informs. It is reached from the transmissions page footer and from an "All sources →" link beside each reel's "Sources and further reading" heading; it is in the sitemap. The footer counts how many reels have sources so far. New file `app/(site)/transmissions/sources/page.tsx`; links in `app/(site)/transmissions/page.tsx` and `[slug]/page.tsx`; `app/sitemap.ts`; `.sources-index`, `.source-reels`, `.label-link`, `.section-label a` in `app/style.css`.
 - **Undo:** revert the commit.
+- **Commit:** `2153367`
