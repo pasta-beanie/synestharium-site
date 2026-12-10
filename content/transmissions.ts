@@ -36,6 +36,7 @@ export const transmissions: Transmission[] = [
     synopsis: "The psychedelic state may begin with your brain doing less, not more.",
     themes: ["consciousness", "mind"],
     published: "2026-12-10",
+    poster: "/art/transmissions/psychedelics-turn-your-brain-down-not-up.jpg",
     duration: "0:55",
     transcript: [
       "You would expect a brain on psychedelics to blaze with activity. In one study, it did the opposite.",
@@ -53,6 +54,7 @@ export const transmissions: Transmission[] = [
     synopsis: "Being the same does not guarantee falling into step.",
     themes: ["emergence", "reality"],
     published: "2026-12-10",
+    poster: "/art/transmissions/identical-parts-can-split-into-order-and-chaos.jpg",
     duration: "0:54",
     transcript: [
       "Every point on this sphere is identical. Every point follows the same rule. They still do not agree.",
@@ -70,6 +72,7 @@ export const transmissions: Transmission[] = [
     synopsis: "Much of your day may happen while you are thinking about something else.",
     themes: ["mind"],
     published: "2026-12-09",
+    poster: "/art/transmissions/your-mind-is-somewhere-else-half-the-time.jpg",
     duration: "0:56",
     transcript: [
       "You are here. Your mind may not be.",
@@ -88,6 +91,7 @@ export const transmissions: Transmission[] = [
     synopsis: "The activity in your brain does not only rise and fall. It turns.",
     themes: ["mind", "emergence"],
     published: "2026-12-09",
+    poster: "/art/transmissions/your-brain-is-full-of-spirals.jpg",
     duration: "0:54",
     transcript: [
       "Right now, waves of activity are turning in circles across the surface of your brain.",
@@ -106,6 +110,7 @@ export const transmissions: Transmission[] = [
     synopsis: "The shape you move with was never decided by anyone.",
     themes: ["emergence"],
     published: "2026-12-08",
+    poster: "/art/transmissions/no-one-is-leading-the-flock.jpg",
     duration: "0:51",
     transcript: [
       "Watch a flock of starlings turn, and it looks like one animal changing its mind.",
@@ -123,6 +128,7 @@ export const transmissions: Transmission[] = [
     synopsis: "A system that chooses its own offspring can drift toward a style nobody asked for.",
     themes: ["emergence"],
     published: "2026-12-08",
+    poster: "/art/transmissions/can-artificial-life-develop-its-own-beauty.jpg",
     duration: "0:46",
     transcript: [
       "Imagine a population of sounds that breeds while you sleep. By morning, some voices have vanished. Others have descendants you’ve never heard before.",
@@ -139,6 +145,7 @@ export const transmissions: Transmission[] = [
     synopsis: "Sometimes you hear more when the world is not perfectly quiet.",
     themes: ["reality", "mind"],
     published: "2026-12-08",
+    poster: "/art/transmissions/can-noise-make-a-signal-easier-to-detect.jpg",
     duration: "0:43",
     transcript: [
       "Imagine a whisper so faint that adding noise actually helps you hear it.",
@@ -156,6 +163,7 @@ export const transmissions: Transmission[] = [
     synopsis: "The feeling that someone is with you can be made from nothing but timing.",
     themes: ["mind", "consciousness"],
     published: "2026-12-07",
+    poster: "/art/transmissions/your-brain-can-invent-a-presence.jpg",
     duration: "0:40",
     transcript: [
       "Have you ever felt someone standing behind you, only to turn around and find the room empty?",
@@ -172,6 +180,7 @@ export const transmissions: Transmission[] = [
     synopsis: "Part of you was once something else, living on its own.",
     themes: ["emergence", "mind"],
     published: "2026-12-07",
+    poster: "/art/transmissions/were-you-ever-a-separate-organism.jpg",
     duration: "0:49",
     transcript: [
       "Some of the DNA inside your body traces its ancestry to bacteria that once lived independently.",
@@ -189,6 +198,7 @@ export const transmissions: Transmission[] = [
     synopsis: "A voice can now outlive the person it belongs to.",
     themes: ["mind"],
     published: "2026-12-07",
+    poster: "/art/transmissions/should-the-dead-be-allowed-to-keep-talking.jpg",
     duration: "0:47",
     transcript: [
       "Imagine hearing someone you loved say your name again, years after their funeral. Then they ask how your day went.",
@@ -205,6 +215,7 @@ export const transmissions: Transmission[] = [
     synopsis: "In an active nematic, rod-like units such as cell filaments align while being driven by energy, and topological defects form where that alignment breaks.",
     themes: ["emergence", "reality"],
     published: "2026-12-06",
+    poster: "/art/transmissions/imperfection-creates-structure.jpg",
     duration: "0:54",
     transcript: [
       "A defect can help organise movement.",
@@ -221,6 +232,7 @@ export const transmissions: Transmission[] = [
     synopsis: "In 1975 the economist Charles Goodhart observed that a statistical regularity tends to collapse once pressure is placed on it for control.",
     themes: ["mind"],
     published: "2026-12-06",
+    poster: "/art/transmissions/you-cannot-optimise-your-way-into-meaning.jpg",
     duration: "0:56",
     transcript: [
       "Your numbers improve. Your life feels further away.",
@@ -238,6 +250,7 @@ export const transmissions: Transmission[] = [
     synopsis: "Iamblichus of Chalcis, a Syrian Neoplatonist writing around 300 CE, answered his teacher Porphyry in a work now called On the Mysteries.",
     themes: ["ancient-wisdom"],
     published: "2026-12-06",
+    poster: "/art/transmissions/thinking-will-not-get-you-there.jpg",
     duration: "0:54",
     transcript: [
       "You understand the lesson. Your life stays the same.",
@@ -254,6 +267,7 @@ export const transmissions: Transmission[] = [
     synopsis: "In 1957, Carl Rogers published \"The Necessary and Sufficient Conditions of Therapeutic Personality Change\".",
     themes: ["mind"],
     published: "2026-12-05",
+    poster: "/art/transmissions/when-does-healing-become-self-rejection.jpg",
     duration: "0:55",
     transcript: [
       "You start trying to change one habit. Soon, your whole personality feels like a problem to solve.",
@@ -270,6 +284,7 @@ export const transmissions: Transmission[] = [
     synopsis: "In 1974 Robert Nozick imagined a machine that gives you any experience you want, and argued we would refuse it: we want to actually do things and touch reality, not just feel that we do.",
     themes: ["mind", "reality"],
     published: "2026-12-05",
+    poster: "/art/transmissions/a-perfect-world-might-be-an-empty-one.jpg",
     duration: "0:56",
     transcript: [
       "Imagine a reunion where the other person never came.",
@@ -287,6 +302,7 @@ export const transmissions: Transmission[] = [
     synopsis: "In Anticipatory Systems (1985), the theoretical biologist Robert Rosen described systems that contain a predictive model of themselves or their environment and use it to change their present state.",
     themes: ["emergence", "reality"],
     published: "2026-12-05",
+    poster: "/art/transmissions/does-the-future-organise-the-present.jpg",
     duration: "1:00",
     transcript: [
       "You move your hand toward a ball before the ball reaches you.",
@@ -304,6 +320,7 @@ export const transmissions: Transmission[] = [
     synopsis: "In the Groundwork of the Metaphysics of Morals (1785), Immanuel Kant wrote that everything has either a price or a dignity: what has a price can be replaced by an equivalent, while dignity admits of none.",
     themes: ["mind", "ancient-wisdom"],
     published: "2026-12-04",
+    poster: "/art/transmissions/you-do-not-need-to-justify-your-existence.jpg",
     duration: "0:56",
     transcript: [
       "If you could achieve nothing tomorrow, what would you believe you were owed?",
@@ -323,6 +340,7 @@ export const transmissions: Transmission[] = [
     synopsis: "In 2005, Petter Johansson, Lars Hall and colleagues asked people to pick the more attractive of two faces, then used sleight of hand to give them the one they had rejected.",
     themes: ["mind"],
     published: "2026-12-04",
+    poster: "/art/transmissions/your-unconscious-is-a-stranger-living-inside-you.jpg",
     duration: "0:55",
     transcript: [
       "You can explain a choice you never made.",
@@ -340,6 +358,7 @@ export const transmissions: Transmission[] = [
     synopsis: "In his 2001 paper \"Social Cognitive Theory: An Agentic Perspective\", psychologist Albert Bandura described three modes of agency: personal, proxy (acting through others who hold the means) and collective, where people pool their efforts toward a shared goal.",
     themes: ["mind"],
     published: "2026-12-04",
+    poster: "/art/transmissions/you-are-both-the-prisoner-and-the-architect.jpg",
     duration: "0:57",
     transcript: [
       "You did not build every wall around you.",
@@ -357,6 +376,7 @@ export const transmissions: Transmission[] = [
     synopsis: "In a 2014 training study, Olga Klimecki, Tania Singer and colleagues first trained participants in empathic resonance: sharing the distress of people shown suffering on video. Their negative feelings rose.",
     themes: ["mind"],
     published: "2026-12-04",
+    poster: "/art/transmissions/when-does-empathy-become-self-erasure.jpg",
     duration: "0:58",
     transcript: [
       "You understand why someone hurt you. Now saying no feels almost cruel.",
@@ -373,6 +393,7 @@ export const transmissions: Transmission[] = [
     synopsis: "In 2018, Allison Chaney, Brandon Stewart and Barbara Engelhardt simulated recommendation systems retrained on clicks they had already shaped.",
     themes: ["mind", "emergence"],
     published: "2026-12-04",
+    poster: "/art/transmissions/the-internet-is-learning-what-you-desire.jpg",
     duration: "0:50",
     transcript: [
       "Your feed learns from choices it helped arrange.",
@@ -390,6 +411,7 @@ export const transmissions: Transmission[] = [
     synopsis: "In 2023, Jerry Tang, Alexander Huth and colleagues decoded the gist of stories from fMRI scans of three volunteers.",
     themes: ["mind"],
     published: "2026-12-03",
+    poster: "/art/transmissions/who-owns-the-information-inside-your-brain.jpg",
     duration: "0:56",
     transcript: [
       "Your brain scan can become someone else's sentence.",
@@ -407,6 +429,7 @@ export const transmissions: Transmission[] = [
     synopsis: "Utpaladeva was a 10th-century philosopher of Kashmir Shaivism, in the school called Pratyabhijñā, which means \"recognition\".",
     themes: ["ancient-wisdom", "consciousness"],
     published: "2026-12-03",
+    poster: "/art/transmissions/i-have-never-met-you-before.jpg",
     duration: "0:53",
     transcript: [
       "A record of you is not necessarily a memory.",
@@ -423,6 +446,7 @@ export const transmissions: Transmission[] = [
     synopsis: "In How We Think (1910), John Dewey described thinking as beginning in perplexity and moving by testing suggested explanations. He warned that curiosity can be lost, and dogmatism is one of the ways.",
     themes: ["mind"],
     published: "2026-12-03",
+    poster: "/art/transmissions/certainty-is-the-enemy-of-curiosity.jpg",
     duration: "0:59",
     transcript: [
       "Think of someone you have stopped trying to understand.",
@@ -442,6 +466,7 @@ export const transmissions: Transmission[] = [
     synopsis: "In \"Cybernetics of Cybernetics\" (1979), Heinz von Foerster argued for a second-order cybernetics: a cybernetics of observing systems, in which the observer, with its own purposes, belongs inside the account.",
     themes: ["emergence", "consciousness"],
     published: "2026-12-03",
+    poster: "/art/transmissions/what-happens-when-a-system-understands-itself.jpg",
     duration: "1:05",
     transcript: [
       "A map of a city does not usually move its streets. A description of yourself can change what you do next.",
@@ -459,6 +484,7 @@ export const transmissions: Transmission[] = [
     synopsis: "In 1934 the biologist Jakob von Uexküll described each animal's Umwelt: the slice of its surroundings that carries meaning for it. His tick responds to a handful of cues, such as mammalian odour, warmth and touch.",
     themes: ["emergence", "mind"],
     published: "2026-12-03",
+    poster: "/art/transmissions/what-if-meaning-is-a-feedback-loop.jpg",
     duration: "1:00",
     transcript: [
       "The same patch of grass can be a picnic spot to you and a hunting platform to a tick.",
@@ -493,6 +519,7 @@ export const transmissions: Transmission[] = [
     synopsis: "In The Imperative of Responsibility (1979; English edition 1984), Hans Jonas argued that modern technology acts at a scale and over spans of time that older ethics never had to consider, so our duties now reach people not yet born.",
     themes: ["mind"],
     published: "2026-12-02",
+    poster: "/art/transmissions/intelligence-alone-will-not-save-humanity.jpg",
     duration: "0:57",
     transcript: [
       "We have learned to split atoms. We still struggle to sit beside someone whose world differs from our own.",
@@ -528,6 +555,7 @@ export const transmissions: Transmission[] = [
     synopsis: "In An Introduction to Cybernetics (1956), W. Ross Ashby stated the law of requisite variety: a regulator can only hold outcomes steady if it has at least as many distinct responses as the disturbances it faces.",
     themes: ["emergence"],
     published: "2026-12-02",
+    poster: "/art/transmissions/the-violence-of-perfect-order.jpg",
     duration: "1:05",
     transcript: [
       "A system can look perfectly ordered because you have removed its ability to respond.",
@@ -546,6 +574,7 @@ export const transmissions: Transmission[] = [
     synopsis: "In 2002, Wolfgang Maass, Thomas Natschläger and Henry Markram proposed liquid state machines: inputs perturb a recurrent circuit, its changing activity holds traces of recent inputs, and a trained readout turns those traces into answers.",
     themes: ["emergence", "reality"],
     published: "2026-12-02",
+    poster: "/art/transmissions/can-the-universe-compute-without-a-computer.jpg",
     duration: "1:05",
     transcript: [
       "A river follows fluid dynamics. That does not automatically mean it is solving a problem.",
