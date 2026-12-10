@@ -428,3 +428,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** with a square icon now in place (change 62), the homepage's organisation record points to it as the logo. File: `app/(site)/page.tsx`.
 - **Undo:** revert the commit.
+- **Commit:** `a21dcbb`
