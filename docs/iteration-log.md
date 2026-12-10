@@ -300,3 +300,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** each feed item lists its themes as `<category>` tags ("Consciousness", "The Mind"), so feed readers can group or filter them. File: `app/feed.xml/route.ts`.
 - **Undo:** revert the commit.
+- **Commit:** `4d59899`
