@@ -88,3 +88,9 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **Why:** with 125 reels, going back to the list after each one is tedious.
 - **Undo:** revert the commit.
 - **Commit:** `a668423`
+
+## 11. Clean stand-in synopses for the 32 early reels
+
+- **What:** the 32 early reels whose posts had only hashtags had machine-made synopses that kept the title's capitals mid-sentence, and some were broken ("the idea that the Rooted Subconscious"). Each now has a plain sentence that restates only the title's own claim or question, flagged as an early transmission ("An early transmission that asks whether consciousness can exist between minds."). Nothing is added that the title doesn't say. File: `content/transmissions.ts`.
+- **Better still:** replace any of them with a real line from the reel when you have one.
+- **Undo:** revert the commit.
