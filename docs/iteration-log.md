@@ -107,3 +107,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** each reel's published post text (the study behind it, its context, and where it says what is metaphor and what is finding) now shows under a "Notes" heading on its page, above the transcript. Hashtags and the channel's "trying a new visual style" asides are left out; em dashes become commas. Skipped when the post had nothing beyond the synopsis. New optional `notes` field on `Transmission` in `lib/archive.ts`; data in `content/transmissions.ts`; section in `app/(site)/transmissions/[slug]/page.tsx`.
 - **Why:** the post text is the clearest evidence-versus-interpretation note each reel has, and the site showed only its first sentence.
 - **Undo:** revert the commit. To drop notes from one reel, delete its `notes:` block.
+- **Commit:** `3104091`
