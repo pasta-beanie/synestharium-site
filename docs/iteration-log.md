@@ -399,3 +399,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** the Sources list gets headings in the month-heading style: Before 1950, 1950 to 1979, 1980 to 1999, 2000 to 2009, 2010 onward, each with its count. Decades were tried first, but eight of twelve held only one or two sources. File: `app/(site)/transmissions/sources/page.tsx`.
 - **Undo:** revert the commit.
 - **Commit:** `d6a337a`
+
+## 59. Content gaps report (for Ben, not on the site)
+
+- **What:** `scripts/content-gaps.py` writes `docs/content-gaps.md`, a table of every transmission and what it still lacks (real synopsis, still, notes, transcript, sources, duration), most gaps first, linked to the live page. Today: 23 of 125 complete; 93 without a still, 86 without sources, 32 with stand-in synopses. Re-run with `python3 scripts/content-gaps.py` after adding content. Nothing on the site changes.
+- **Undo:** delete the two files, or revert the commit.
