@@ -10,6 +10,9 @@ export const metadata: Metadata = {
   title: { default: "Synestharium", template: "%s — Synestharium" },
   description: "An audiovisual exploration of consciousness and the nature of reality, where neuroscience meets philosophy, ancient wisdom and generative art.",
   alternates: { types: { "application/rss+xml": [{ url: "/feed.xml", title: "Synestharium · Transmissions" }] } },
+  // Default link preview; reel pages with a poster use their own still.
+  openGraph: { siteName: "Synestharium", type: "website", images: [{ url: "/art/og.jpg", width: 1200, height: 630, alt: "Synestharium" }] },
+  twitter: { card: "summary_large_image" },
 };
 
 export const viewport: Viewport = { themeColor: "#000000", colorScheme: "dark" };

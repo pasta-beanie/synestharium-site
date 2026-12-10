@@ -147,3 +147,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **Why:** eight tall 9:16 cards made a very long scroll before the rest of the homepage.
 - **Undo:** revert the commit.
 - **Commit:** `dd21244`
+
+## 20. Default link preview image for the whole site
+
+- **What:** a 1200×630 preview image (`public/art/og.jpg`: the seed mark from `public/art/seed.jpg`, centred on black) is now the default Open Graph and Twitter image for every page, with the site name. Reel pages with a poster still use the poster; reel pages without one now get this image instead of none. Files: `app/layout.tsx`, `app/(site)/transmissions/[slug]/page.tsx`.
+- **Undo:** revert the commit.

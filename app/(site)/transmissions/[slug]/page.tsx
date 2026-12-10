@@ -15,12 +15,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const entry = findTransmission((await params).slug);
   if (!entry) return {};
   // Link previews use the poster still where there is one.
-  const images = entry.poster ? [{ url: entry.poster, width: 540, height: 960, alt: "" }] : undefined;
+  const images = entry.poster ? [{ url: entry.poster, width: 540, height: 960, alt: "" }]
+    : [{ url: "/art/og.jpg", width: 1200, height: 630, alt: "Synestharium" }];
   return {
     title: entry.title, description: entry.synopsis,
     alternates: { canonical: "/transmissions/" + entry.slug },
     openGraph: { type: "video.other", siteName: "Synestharium", title: entry.title, description: entry.synopsis, url: "/transmissions/" + entry.slug, images },
-    twitter: { card: entry.poster ? "summary_large_image" : "summary", title: entry.title, description: entry.synopsis },
+    twitter: { card: "summary_large_image", title: entry.title, description: entry.synopsis },
   };
 }
 
