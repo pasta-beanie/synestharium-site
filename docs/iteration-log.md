@@ -95,3 +95,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **Better still:** replace any of them with a real line from the reel when you have one.
 - **Undo:** revert the commit.
 - **Commit:** `2a1baef`
+
+## 12. Search on the transmissions page
+
+- **What:** a search box under the theme chips on `/transmissions`. It matches every word typed against titles, synopses and theme names, ignoring case and accents, and shows "N of 125". Empty months disappear while searching. The cards stay server-rendered; the search ships only a small index and hides non-matching cards with a style rule, so the page doesn't load every reel's text into the browser. Files: new `app/_ui/transmission-browser.tsx` and `lib/text.ts`; `app/(site)/transmissions/page.tsx` (each card wrapped in a `data-slug` div, months carry `data-month`); `.search-*` rules in `app/style.css`.
+- **Undo:** revert the commit.
