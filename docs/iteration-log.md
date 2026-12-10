@@ -238,3 +238,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** browser-tab and link-preview titles read "Transmissions · Synestharium" instead of "Transmissions — Synestharium", in line with the no-em-dash rule for published writing. Also the sign-in confirmation page's title. Files: `app/layout.tsx` (title template), `app/auth/confirm/route.ts`.
 - **Undo:** revert the commit.
+- **Commit:** `77fe6e3`
