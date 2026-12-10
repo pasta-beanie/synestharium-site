@@ -60,6 +60,7 @@ export default function Transmissions() {
       <p>Transmissions are published on Instagram first and gathered here with their transcripts and sources as they are added.</p>
       <a className="button secondary" href={instagramProfile} rel="noopener">Watch on Instagram · @synestharium</a>
     </div>}
-    <p className="page-foot">Every transmission is free to watch. <a href={instagramProfile} rel="noopener">Follow @synestharium</a> for new ones.</p>
+    <p className="page-foot">Every transmission is free to watch. <a href={instagramProfile} rel="noopener">Follow @synestharium</a> or
+      the <a href="/feed.xml">RSS feed</a> for new ones.</p>
   </div>;
 }

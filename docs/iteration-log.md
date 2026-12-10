@@ -121,3 +121,9 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **Why:** checked live: "memory" found only 3 reels.
 - **Undo:** revert the commit.
 - **Commit:** `40d551f`
+
+## 16. RSS feed of transmissions
+
+- **What:** `/feed.xml`, an RSS 2.0 feed of all transmissions, newest first, each with its synopsis and notes. Built once per deploy. Every page advertises it to feed readers (`alternates` in `app/layout.tsx`), and the foot of `/transmissions` links to it. New file `app/feed.xml/route.ts`.
+- **Why:** a way to follow new transmissions without Instagram.
+- **Undo:** revert the commit.

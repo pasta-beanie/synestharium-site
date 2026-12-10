@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(process.env.SITE_URL || "https://synestharium.com"),
   title: { default: "Synestharium", template: "%s — Synestharium" },
   description: "An audiovisual exploration of consciousness and the nature of reality, where neuroscience meets philosophy, ancient wisdom and generative art.",
+  alternates: { types: { "application/rss+xml": [{ url: "/feed.xml", title: "Synestharium · Transmissions" }] } },
 };
 
 export const viewport: Viewport = { themeColor: "#000000", colorScheme: "dark" };
