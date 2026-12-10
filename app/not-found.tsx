@@ -1,6 +1,9 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ClosestTransmission } from "@/app/_ui/closest-transmission";
 import { transmissions } from "@/lib/archive";
+
+export const metadata: Metadata = { title: "Page not found" };
 
 export default function NotFound() {
   return <main id="main" className="wrap page">
