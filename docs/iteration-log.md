@@ -232,3 +232,4 @@ Commit hashes are listed under each change. A change made of several commits lis
   - 36 of 125 reels now list a source. Data only, in `content/transmissions.ts`.
 - **Check:** papers were matched, not read. Reels whose notes mention a work without naming it (Nozick's experience machine, Uexküll's Umwelt, Moral Luck, Keats and Feynman, Goodhart) were left alone.
 - **Undo:** revert the commit.
+- **Commit:** `0337166`
