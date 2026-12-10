@@ -398,3 +398,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** the Sources list gets headings in the month-heading style: Before 1950, 1950 to 1979, 1980 to 1999, 2000 to 2009, 2010 onward, each with its count. Decades were tried first, but eight of twelve held only one or two sources. File: `app/(site)/transmissions/sources/page.tsx`.
 - **Undo:** revert the commit.
+- **Commit:** `d6a337a`
