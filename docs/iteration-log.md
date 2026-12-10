@@ -289,3 +289,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **Check:** this was the last reel on the site with a local render and no poster. The other 95 without posters would need stills from Instagram, which I haven't downloaded.
 - **Undo:** revert the commit.
 - **Commit:** `6bc5575`
+
+## 42. Three more kinds of line figure
+
+- **What:** cards without a poster drew one of four figures, so neighbours often matched (two near-identical rosettes side by side in a Related row). Three more kinds join them, in the same thin-line style: a spiral, a sunflower (golden-angle) dot pattern, and a field of parallel lines bent by one disturbance. Every slug is re-dealt across seven kinds, so most existing cards change figure. The new shapes use one decimal place and single paths to keep weight down: the transmissions page is 93 KB compressed (84 KB after change 35; 108 KB before it). Files: `app/_ui/slug-figure.tsx`; `.slug-figure-dots` in `app/style.css`.
+- **Undo:** revert the commit (cards go back to the four kinds and their previous figures).

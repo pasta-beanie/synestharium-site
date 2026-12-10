@@ -20,6 +20,8 @@ function seeded(slug: string) {
 }
 
 const r2 = (n: number) => Math.round(n * 100) / 100;
+/** One decimal: enough for the denser figures at card size, and half the bytes. */
+const r1 = (n: number) => Math.round(n * 10) / 10;
 
 function polygon(cx: number, cy: number, r: number, sides: number, turn: number) {
   return Array.from({ length: sides }, (_, i) => {
@@ -33,7 +35,7 @@ export function SlugFigure({ slug, vertical = true }: { slug: string; vertical?:
   const w = 100, h = vertical ? 178 : 56;
   const cx = w / 2, cy = vertical ? h * 0.46 : h / 2;
   const R = vertical ? 21 : 17;
-  const kind = Math.floor(rand() * 4);
+  const kind = Math.floor(rand() * 7);
   const n = 5 + Math.floor(rand() * 7);
   const turn = rand() * Math.PI;
   const parts: ReactNode[] = [];
@@ -63,6 +65,42 @@ export function SlugFigure({ slug, vertical = true }: { slug: string; vertical?:
       parts.push(<circle key={"p" + i} cx={r2(cx + r * Math.cos(a))} cy={r2(cy + r * Math.sin(a))} r={1.1} className="slug-figure-point" />);
     }
     parts.push(<circle key="c" cx={cx} cy={cy} r={0.9} className="slug-figure-point" />);
+  } else if (kind === 4) {
+    // Spiral: a single line winding out from the centre.
+    const turns = 3 + rand() * 2.5;
+    const steps = 110;
+    const pts = Array.from({ length: steps + 1 }, (_, i) => {
+      const t = i / steps;
+      const a = turn + t * turns * Math.PI * 2;
+      return r1(cx + R * t * Math.cos(a)) + "," + r1(cy + R * t * Math.sin(a));
+    }).join(" ");
+    parts.push(<polyline key="s" points={pts} />);
+  } else if (kind === 5) {
+    // Phyllotaxis: dots placed at the golden angle, as in a sunflower head. One path keeps it light.
+    const count = 45 + Math.floor(rand() * 35);
+    let d = "";
+    for (let i = 1; i <= count; i++) {
+      const r = R * Math.sqrt(i / count);
+      const a = turn + i * 2.39996;
+      // A zero-length stroke with round caps draws a dot.
+      d += `M${r1(cx + r * Math.cos(a))} ${r1(cy + r * Math.sin(a))}h0`;
+    }
+    parts.push(<path key="p" d={d} className="slug-figure-dots" />);
+  } else if (kind === 6) {
+    // Field: parallel lines bent by one local disturbance.
+    const lines = 7 + Math.floor(rand() * 5);
+    const x0 = cx + (rand() - 0.5) * R, y0 = cy + (rand() - 0.5) * R;
+    const pull = (rand() < 0.5 ? -1 : 1) * (4 + rand() * 5);
+    let d = "";
+    for (let j = 0; j < lines; j++) {
+      const y = cy - R + (2 * R * j) / (lines - 1);
+      for (let i = 0; i <= 14; i++) {
+        const x = cx - R + (2 * R * i) / 14;
+        const bend = pull * Math.exp(-((x - x0) ** 2 + (y - y0) ** 2) / (2 * (R * 0.45) ** 2));
+        d += (i === 0 ? "M" : "L") + r1(x) + " " + r1(y + bend);
+      }
+    }
+    parts.push(<path key="f" d={d} opacity={0.85} />);
   } else {
     // Spokes and a lissajous-like loop.
     const fx = 1 + Math.floor(rand() * 3), fy = fx + 1 + Math.floor(rand() * 2);
