@@ -411,3 +411,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** the homepage carries a small JSON-LD block naming Synestharium as an organisation and website, linked to the Instagram account (`sameAs`), so search engines connect the site and the channel. No logo is given, because the site has no square icon yet. File: `app/(site)/page.tsx`.
 - **Undo:** revert the commit.
 - **Commit:** `aeb03ec`
+
+## 61. A favicon
+
+- **What:** the site had no favicon (`/favicon.ico` returned 404), so tabs and bookmarks showed a blank page icon. `app/icon.svg` is the site's own seven-circle seed mark (the `SeedMark` in `app/_ui/icons.tsx`) in the accent blue on a black rounded square; Next.js links it on every page.
+- **Undo:** delete `app/icon.svg`, or revert the commit.
