@@ -244,3 +244,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** `/archive` showed all 125 works as one unbroken list. It now has the same month headings as the transmissions grid ("December 2026 · 10"). The grouping helper (`monthKey`, `byMonth`) moved from `app/(site)/transmissions/page.tsx` into `lib/archive.ts` so both pages share it; `EntryList` in `app/_ui/archive-ui.tsx` takes an optional heading level so card titles sit under the month heading. Files: `app/(site)/archive/page.tsx`, `app/(site)/transmissions/page.tsx`, `app/_ui/archive-ui.tsx`, `lib/archive.ts`.
 - **Undo:** revert the commit.
+- **Commit:** `a4f995d`
