@@ -452,4 +452,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** checked live, the suggested reel title in change 55 blended into the grey intro text. It now uses the same underlined, brighter style as links in page footers (`.intro a` added to that rule in `app/style.css`). The first attempt used `text-link`, which is smaller than the sentence around it.
 - **Undo:** revert the commit.
-- **Commits:** `38f4a53`, then the fix below (revert the newer first)
+- **Commits:** `38f4a53`, `30365fa` (revert the newer first)
