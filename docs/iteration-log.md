@@ -392,3 +392,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** under the archive's intro, "Looking for one piece? Search the transmissions →" links to `/transmissions`, where the search is. File: `app/(site)/archive/page.tsx`.
 - **Undo:** revert the commit.
+- **Commit:** `7e9d960`
