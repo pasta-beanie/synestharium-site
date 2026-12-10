@@ -113,3 +113,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** reel pages with a poster still carry a schema.org `VideoObject` (title, synopsis, thumbnail, date, length, Instagram embed URL, transcript where there is one), so search engines can list them as videos. Pages without a poster are left out, because Google requires a thumbnail. In `app/(site)/transmissions/[slug]/page.tsx`.
 - **Undo:** revert the commit.
+- **Commit:** `170f1d1`
