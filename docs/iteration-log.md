@@ -410,3 +410,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** the homepage carries a small JSON-LD block naming Synestharium as an organisation and website, linked to the Instagram account (`sameAs`), so search engines connect the site and the channel. No logo is given, because the site has no square icon yet. File: `app/(site)/page.tsx`.
 - **Undo:** revert the commit.
+- **Commit:** `aeb03ec`
