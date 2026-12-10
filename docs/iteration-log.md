@@ -381,3 +381,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** when an address under `/transmissions/` doesn't exist (a typo, or a link written from memory), the 404 page suggests the reel whose address best covers the typed words, e.g. `/transmissions/brain-spirals` → "Did you mean Your Brain Is Full of Spirals?". It needs at least two matching words (or the only word typed), so unrelated addresses get no suggestion. It runs in the browser from a list of slugs and titles. New file `app/_ui/closest-transmission.tsx`; used in `app/not-found.tsx`.
 - **Undo:** revert the commit.
 - **Commit:** `c079281`
+
+## 56. Placeholder figures labelled as placeholders
+
+- **What:** a short line at the foot of `/transmissions` says that cards without a still show a line figure drawn from the piece's address, and that it is a placeholder, not an image from the transmission. In keeping with keeping what's illustrative apart from what's real. Files: `app/(site)/transmissions/page.tsx`; `.page-foot.quiet` in `app/style.css`.
+- **Undo:** revert the commit.

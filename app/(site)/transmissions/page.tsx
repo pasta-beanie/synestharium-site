@@ -50,5 +50,7 @@ export default function Transmissions() {
     <p className="page-foot">Every transmission is free to watch. <a href={instagramProfile} rel="noopener">Follow @synestharium</a> or
       the <a href="/feed.xml">RSS feed</a> for new ones. The research behind them is gathered on one page:
       <a href="/transmissions/sources">Sources</a>.</p>
+    <p className="page-foot quiet">Cards without a still from the film show a line figure drawn from the piece&rsquo;s address;
+      it is a placeholder, not an image from the transmission.</p>
   </div>;
 }
