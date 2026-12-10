@@ -14,6 +14,8 @@ export const metadata: Metadata = {
 export default function Transmissions() {
   const entries = featuredTransmissions(transmissions.length);
   const months = byMonth(entries);
+  // The first row is on screen at load, so its posters skip lazy loading.
+  const firstRow = new Set((months[0]?.items ?? []).slice(0, 4).map((entry) => entry.slug));
   const index = entries.map((entry) => ({
     slug: entry.slug,
     month: monthKey(entry),
@@ -38,7 +40,7 @@ export default function Transmissions() {
           {month.label} <span>{month.items.length}</span>
         </h2>
         <div className="entry-grid entry-grid-vertical">{month.items.map((entry) => <div key={entry.slug} data-slug={entry.slug}>
-          <EntryCard entry={entry} headingLevel={3} />
+          <EntryCard entry={entry} headingLevel={3} eager={firstRow.has(entry.slug)} />
         </div>)}</div>
       </section>)}
     </> : <div className="callout">

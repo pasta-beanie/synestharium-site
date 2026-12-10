@@ -369,3 +369,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** the homepage, `/transmissions`, `/archive`, `/collective` and each archive theme page declare their canonical address, so shared filter links such as `/transmissions?theme=mind&q=memory` are treated by search engines as the same page rather than duplicates. Reel pages and the Sources page already had one. Files: `app/(site)/page.tsx`, `app/(site)/transmissions/page.tsx`, `app/(site)/archive/page.tsx`, `app/(site)/collective/page.tsx`, `app/(site)/archive/themes/[theme]/page.tsx`.
 - **Undo:** revert the commit.
 - **Commit:** `7a068b9`
+
+## 54. First-row posters load straight away
+
+- **What:** on `/transmissions` the first four cards are on screen when the page opens, but their posters waited for the lazy loader. They now load immediately; every other card stays lazy. `EntryCard` takes an optional `eager` flag. Files: `app/_ui/archive-ui.tsx`, `app/(site)/transmissions/page.tsx`.
+- **Undo:** revert the commit.
