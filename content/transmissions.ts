@@ -212,6 +212,9 @@ export const transmissions: Transmission[] = [
       "In the visual, a faint shape only crosses its ring when its outline trembles by the right amount.",
       "What in your life only becomes noticeable when things are a little unsettled?",
     ],
+    sources: [
+      { title: "Noise enhancement of information transfer in crayfish mechanoreceptors by stochastic resonance", author: "Douglass, Wilkens, Pantazelou and Moss", year: 1993, kind: "research", url: "https://doi.org/10.1038/365337a0" },
+    ],
   },
   {
     slug: "your-brain-can-invent-a-presence",
@@ -234,6 +237,9 @@ export const transmissions: Transmission[] = [
       "In 2014, Olaf Blanke's team studied patients with brain lesions who reported sensing a person nearby, then recreated the feeling in healthy volunteers. A robot copied each finger movement as a touch on the back. In sync, the touch felt self-made. With a delay of about half a second, some volunteers sensed someone standing close. Whether this explains every ghostly presence people report is still an open question.",
       "In the visual, the same curve is drawn twice. Only its timing decides who owns it.",
       "When did you last feel watched in an empty room?",
+    ],
+    sources: [
+      { title: "Neurological and robot-controlled induction of an apparition", author: "Blanke et al.", year: 2014, kind: "research", url: "https://doi.org/10.1016/j.cub.2014.09.049" },
     ],
   },
   {
@@ -449,6 +455,9 @@ export const transmissions: Transmission[] = [
     notes: [
       "In 2005, Petter Johansson, Lars Hall and colleagues asked people to pick the more attractive of two faces, then used sleight of hand to give them the one they had rejected. Most swaps went unnoticed, and the reasons people gave for swapped faces were about as detailed and confident as for real choices, an effect they named choice blindness. The hidden world is Murakami's image. The finding itself is plainer: limits to knowing our own reasons.",
     ],
+    sources: [
+      { title: "Failure to detect mismatches between intention and outcome in a simple decision task", author: "Johansson, Hall, Sikström and Olsson", year: 2005, kind: "research", url: "https://doi.org/10.1126/science.1111709" },
+    ],
   },
   {
     slug: "you-are-both-the-prisoner-and-the-architect",
@@ -489,6 +498,9 @@ export const transmissions: Transmission[] = [
     ],
     notes: [
       "In a 2014 training study, Olga Klimecki, Tania Singer and colleagues first trained participants in empathic resonance: sharing the distress of people shown suffering on video. Their negative feelings rose. Compassion training that followed, which cultivates warmth and care rather than shared pain, reversed that rise, increased positive feelings and engaged different brain networks. The study measured reactions to others' suffering in a lab; it says nothing about which relationships to keep or which boundaries to set.",
+    ],
+    sources: [
+      { title: "Differential pattern of functional brain plasticity after compassion and empathy training", author: "Klimecki, Leiberg, Ricard and Singer", year: 2014, kind: "research", url: "https://doi.org/10.1093/scan/nst060" },
     ],
   },
   {
@@ -531,6 +543,9 @@ export const transmissions: Transmission[] = [
     ],
     notes: [
       "In 2023, Jerry Tang, Alexander Huth and colleagues decoded the gist of stories from fMRI scans of three volunteers. Each decoder needed about 16 hours of training data from one person, failed on anyone else, and could be resisted by thinking of something else. \"I don't have my driver's license yet\" came back as \"She has not even started to learn to drive yet.\" The authors themselves called for rules to protect mental privacy.",
+    ],
+    sources: [
+      { title: "Semantic reconstruction of continuous language from non-invasive brain recordings", author: "Tang, LeBel, Jain and Huth", year: 2023, kind: "research", url: "https://doi.org/10.1038/s41593-023-01304-9" },
     ],
   },
   {
@@ -636,6 +651,9 @@ export const transmissions: Transmission[] = [
     ],
     notes: [
       "In 1993, Bruce McEwen and Eliot Stellar introduced allostatic load: the cumulative physiological cost of repeatedly adapting to stress. McEwen later described how it builds, through repeated hits, a failure to adapt, and responses that don't switch off. The stress response is protective in short bursts. The research links prolonged activation to disease risk; the animation is a metaphor, not a biological model.",
+    ],
+    sources: [
+      { title: "Stress and the individual: mechanisms leading to disease", author: "McEwen and Stellar", year: 1993, kind: "research", url: "https://pubmed.ncbi.nlm.nih.gov/8379800/" },
     ],
   },
   {
@@ -846,6 +864,9 @@ export const transmissions: Transmission[] = [
     notes: [
       "In 2016, Matthew Nour, Robin Carhart-Harris and colleagues published the Ego-Dissolution Inventory, a short questionnaire scoring how strongly people recall their sense of self loosening on drugs such as psilocybin and LSD. It measures intensity, as reported afterwards, not value. People with depersonalisation describe a similar detachment as distressing and persistent. Whether a dissolving self is a gift may depend less on how deep it goes than on whether it was welcome, and what returns.",
     ],
+    sources: [
+      { title: "Ego-Dissolution and Psychedelics: Validation of the Ego-Dissolution Inventory (EDI)", author: "Nour, Evans, Nutt and Carhart-Harris", year: 2016, kind: "research", url: "https://doi.org/10.3389/fnhum.2016.00269" },
+    ],
   },
   {
     slug: "are-you-adapting-or-disappearing",
@@ -1037,6 +1058,9 @@ export const transmissions: Transmission[] = [
     notes: [
       "A moving ring and a brief flash line up exactly, yet the ring seems to be ahead. In 2000, David Eagleman and Terrence Sejnowski showed that what the ring did after the flash (kept going, stopped or reversed) changed where people saw it at the moment of the flash. They called their explanation postdiction: motion gathered over roughly 80 milliseconds is used to construct the earlier moment. Other researchers argue the brain is predicting ahead instead.",
     ],
+    sources: [
+      { title: "Motion integration and postdiction in visual awareness", author: "Eagleman and Sejnowski", year: 2000, kind: "research", url: "https://doi.org/10.1126/science.287.5460.2036" },
+    ],
   },
   {
     slug: "end-of-beginning",
@@ -1072,6 +1096,9 @@ export const transmissions: Transmission[] = [
     ],
     notes: [
       "In 2014, John Murray and colleagues analysed recordings from seven areas of macaque cortex and measured how long each area's spontaneous activity stayed correlated with its own recent past. Sensory areas let go within tens of milliseconds; prefrontal areas, especially the anterior cingulate, held on for hundreds. That ordering is the finding. The idea that it lets different regions integrate information over different spans, and that a felt present might gather them together, is interpretation.",
+    ],
+    sources: [
+      { title: "A hierarchy of intrinsic timescales across primate cortex", author: "Murray et al.", year: 2014, kind: "research", url: "https://doi.org/10.1038/nn.3862" },
     ],
   },
   {
@@ -1165,6 +1192,9 @@ export const transmissions: Transmission[] = [
       "Where does responsiveness end and experience begin?",
       "Source: Yokawa et al. (2018), Annals of Botany.",
     ],
+    sources: [
+      { title: "Anaesthetics stop diverse plant organ movements, affect endocytic vesicle recycling and ROS homeostasis, and block action potentials in Venus flytraps", author: "Yokawa et al.", year: 2018, kind: "research", url: "https://doi.org/10.1093/aob/mcx155" },
+    ],
   },
   {
     slug: "as-within-so-without",
@@ -1207,6 +1237,9 @@ export const transmissions: Transmission[] = [
       "This offers a powerful metaphor for habitual thinking.",
       "Perhaps transformation is less about fighting familiar thoughts and more about reshaping the conditions that sustain them.",
       "What keeps pulling your mind back to the same place?",
+    ],
+    sources: [
+      { title: "Neural networks and physical systems with emergent collective computational abilities", author: "Hopfield", year: 1982, kind: "research", url: "https://doi.org/10.1073/pnas.79.8.2554" },
     ],
   },
   {
