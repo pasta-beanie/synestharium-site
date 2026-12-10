@@ -251,3 +251,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** the line figures on cards without a poster are now a client component. The HTML still contains each drawn figure, but React's hydration data carries only the slug instead of a second copy of every circle and line. The transmissions page went from 668 KB to 543 KB (108 KB to 84 KB compressed). File: `app/_ui/slug-figure.tsx` (one line, `"use client"`).
 - **Check:** the figure is seeded from the slug and rounded to two decimals, so server and browser draw the same thing.
 - **Undo:** revert the commit.
+- **Commit:** `7668dc3`
