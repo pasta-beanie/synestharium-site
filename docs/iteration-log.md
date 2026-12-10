@@ -80,3 +80,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** the figure SVG now fills and crops (`preserveAspectRatio="xMidYMid slice"` in `app/_ui/slug-figure.tsx`) instead of fitting inside. In tall card boxes nothing changes; in the wide rows of the archive and theme lists the figure stays full size instead of shrinking to a speck.
 - **Undo:** revert the commit.
+- **Commit:** `4fba835`
