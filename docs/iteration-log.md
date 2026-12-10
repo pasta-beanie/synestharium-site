@@ -270,3 +270,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** under the homepage's row of transmissions, "All 125 transmissions →" is joined by a quieter "The research behind them →" linking to `/transmissions/sources`. Files: `app/(site)/page.tsx`; `.link-row`, `.text-link.quiet` in `app/style.css`.
 - **Undo:** revert the commit.
 - **Commit:** `bb7ffef`
+
+## 39. RSS items carry their sources
+
+- **What:** each feed item's description now ends with its sources, one line each ("Source: title, authors, year, link"). File: `app/feed.xml/route.ts`.
+- **Undo:** revert the commit.

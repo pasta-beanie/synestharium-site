@@ -13,7 +13,9 @@ const rfc822 = (iso: string) => new Date(iso + "T12:00:00Z").toUTCString();
 export function GET() {
   const items = transmissions.map((entry) => {
     const url = site + "/transmissions/" + entry.slug;
-    const body = [entry.synopsis, ...(entry.notes ?? []).filter((paragraph) => paragraph !== entry.synopsis)];
+    const sources = (entry.sources ?? []).map((source) =>
+      "Source: " + [source.title, source.author, source.year].filter(Boolean).join(", ") + (source.url ? " " + source.url : ""));
+    const body = [entry.synopsis, ...(entry.notes ?? []).filter((paragraph) => paragraph !== entry.synopsis), ...sources];
     return `    <item>
       <title>${escape(entry.title)}</title>
       <link>${url}</link>
