@@ -1,13 +1,14 @@
 import { findWork, findSeries, findSpace } from "./catalog";
+import { findEdition } from "./editions";
 import { rooms } from "./collective";
 
 /** Holds the post-sign-in destination between requesting and confirming a magic link. */
 export const nextCookie = "synestharium_next";
 
-const memberPrefixes = ["/dashboard", "/community", "/learn", "/works", "/spaces", "/library", "/account"];
+const memberPrefixes = ["/edition", "/dashboard", "/community", "/learn", "/works", "/spaces", "/library", "/account"];
 
 /** Accepts only same-site member paths so `next` and `return` cannot redirect off-site. */
-export function safePath(value: unknown, fallback = "/dashboard") {
+export function safePath(value: unknown, fallback = "/edition") {
   if (typeof value !== "string" || value.length > 200) return fallback;
   if (!/^\/[A-Za-z0-9\-_/]*(?:\?[A-Za-z0-9\-_=&%.]*)?(?:#[A-Za-z0-9\-_]*)?$/.test(value)) return fallback;
   if (value.startsWith("//")) return fallback;
@@ -19,6 +20,7 @@ export function safePath(value: unknown, fallback = "/dashboard") {
 export function describePath(value: string) {
   const [path] = value.split(/[?#]/);
   const [, section, slug] = path.split("/");
+  if (section === "edition" && slug) return findEdition(slug)?.title;
   if (section === "works" && slug) return findWork(slug)?.title;
   if (section === "spaces" && slug) return findSpace(slug)?.title;
   if (section === "learn" && path.startsWith("/learn/series/")) return findSeries(path.split("/")[3])?.title;

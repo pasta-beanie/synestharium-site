@@ -9,7 +9,7 @@ export const metadata: Metadata = { title: "Releases" };
 export const dynamic = "force-dynamic";
 
 const filters: { id: string; label: string; access?: Access }[] = [
-  { id: "all", label: "All" }, { id: "free", label: "Free", access: "free" }, { id: "member", label: "Synestharium+", access: "member" },
+  { id: "all", label: "All" }, { id: "free", label: "Free", access: "free" }, { id: "member", label: "The Collective", access: "member" },
 ];
 
 export default async function Releases({ searchParams }: { searchParams: Promise<{ access?: string }> }) {

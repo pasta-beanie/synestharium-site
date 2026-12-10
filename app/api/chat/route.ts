@@ -15,7 +15,7 @@ async function authorize() {
   const { data: { user }, error: authError } = await client.auth.getUser();
   if (authError?.name === "AuthRetryableFetchError" || (authError?.status ?? 0) >= 500) throw authError;
   if (!user) return json({ error: "Sign in to enter The Collective." }, 401);
-  if (!await hasAccess(user.id)) return json({ error: "An active Synestharium+ membership is required." }, 403);
+  if (!await hasAccess(user.id)) return json({ error: "An active membership of The Collective is required." }, 403);
 
   const db = database();
   const { data: profile, error } = await db.from("collective_profiles")

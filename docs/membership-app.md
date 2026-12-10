@@ -2,15 +2,19 @@
 
 How the public site, enrollment and the signed-in workspace fit together, what is live, and what each planned feature still needs.
 
+The paid membership is **The Collective** (formerly Synestharium+), built around a monthly edition. See [collective-pilot.md](collective-pilot.md) for the edition, the sales switch, measurement and test results.
+
 ## Route map
 
 | Area | Route | Status | Notes |
 |---|---|---|---|
 | Landing | `/` | Live | Scroll-led chapters (Learn, Library, Collective, Spaces), each ending in a call to action that leads to `/plans`. Links to the public films. |
 | Public films | `/observatory/[slug]` | Live | Free films only. Member works redirect into the workspace. |
-| Plan selection | `/plans` | Live | One page for every membership call to action. Entitlements come from `lib/plans.ts`, which derives them from the catalogue. |
+| The Collective (offer) | `/collective` | Live | Edition preview, what members get, cadence, price and terms. Checkout only when sales are open. |
+| This month's edition | `/edition`, `/edition/[slug]` | Live | Members' start page and post-checkout landing. Free accounts see a preview. |
+| Plan selection | `/plans` | Redirects to `/collective` | One page for every membership call to action. Entitlements come from `lib/plans.ts`, which derives them from the catalogue. |
 | Sign in, register, recover | `/signin`, `/signin?mode=register` | Live | Supabase email magic link. `next` is preserved through the emailed link with a short-lived cookie. |
-| Home | `/dashboard` | Live | Membership status, series progress with Start/Continue, Collective and Spaces cards, latest releases. |
+| Home | `/dashboard` | Redirects to `/edition` | Membership status, series progress with Start/Continue, Collective and Spaces cards, latest releases. |
 | Collective | `/community`, `/community/[room]` | Live (needs Supabase) | Room directory, then a room view with history, composer, presence and moderation. The existing Collective implementation. |
 | Messages | `/community/messages` | Planned | See below. |
 | Learn | `/learn`, `/learn/series/[slug]`, `/learn/studies` | Live | Series (ordered syllabus) and Studies (standalone films). |
@@ -39,7 +43,7 @@ Account states:
 |---|---|
 | Signed out | Public site, plans, and public films. |
 | Free account | Everything open, plus progress tracking and browsing syllabi and the Library. |
-| Synestharium+ | Everything. |
+| The Collective | Everything. |
 
 ### Catalogue
 
@@ -60,7 +64,7 @@ Home, Learn, Library and the plan page all pick it up.
 
 ## Adding a second paid tier
 
-Today there is one paid tier, Synestharium+ (`STRIPE_PRICE_ID`). A second tier (for example, a higher "patron" level) would need:
+Today there is one paid tier, The Collective (`STRIPE_PRICE_ID`). A second tier (for example, a higher "patron" level) would need:
 
 1. **Stripe**: a second Price, its ID in a new env var, and the Billing Portal configured to switch between the two products.
 2. **Billing sync**:

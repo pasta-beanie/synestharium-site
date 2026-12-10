@@ -4,8 +4,10 @@ import { createHash } from "node:crypto";
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { subscriptionsFor, ensureCustomer } from "@/lib/billing";
+import { currentEdition, editionReady } from "@/lib/editions";
 import { nextCookie, safePath } from "@/lib/paths";
 import { auth, authReady, billingCustomer, billingReady, siteOrigin, stripeClient, verifiedUser } from "@/lib/service";
+import { membershipOffer, salesState } from "@/lib/viewer";
 
 export async function requestLogin(form: FormData) {
   const mode = form.get("mode") === "register" ? "register" : "signin";
@@ -44,6 +46,11 @@ export async function startCheckout(form: FormData) {
   if (!billingReady()) redirect(plan("notice=unavailable"));
   const user = await verifiedUser();
   if (!user) redirect("/signin?next=" + encodeURIComponent(plan("select=plus")));
+  // No payment is taken until the edition is complete, the price is set, and sales are switched on.
+  const edition = currentEdition();
+  if (salesState(editionReady(edition), await membershipOffer()) === "closed") redirect(plan("notice=closed"));
+  // Recorded on the subscription so joins from the edition preview can be counted in Stripe.
+  const metadata = { edition: edition.slug, source: returnTo.startsWith("/edition") ? "edition-preview" : "account" };
   const stripe = stripeClient();
   const price = process.env.STRIPE_PRICE_ID!;
   let destination: string;
@@ -62,6 +69,8 @@ export async function startCheckout(form: FormData) {
         customer,
         mode: "subscription",
         line_items: [{ price, quantity: 1 }],
+        metadata,
+        subscription_data: { metadata },
         success_url: siteOrigin() + plan("checkout=success"),
         cancel_url: siteOrigin() + plan("checkout=cancelled"),
       }, { idempotencyKey: "synestharium-checkout-" + price + "-" + (mostRecent?.id ?? customer) + "-" + returnKey });

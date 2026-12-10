@@ -20,9 +20,10 @@ export default function SiteLayout({ children }: { children: React.ReactNode }) 
           <p>An independent audiovisual project on consciousness and the nature of reality.</p>
         </div>
         <nav aria-label="Footer">
-          <Link href="/transmissions">Transmissions</Link>
+          <Link href="/transmissions">Watch</Link>
+          <Link href="/collective">The Collective</Link>
           <Link href="/archive">Archive</Link>
-          <Link href="/plans">Membership</Link>
+          <Link href="/#philosophy">About</Link>
           <Link href="/signin">Sign in</Link>
           <a href={instagramProfile} rel="noopener">Instagram</a>
         </nav>

@@ -1,4 +1,5 @@
 import { findWork } from "@/lib/catalog";
+import { findEdition, usageKey, usageParts, type UsagePart } from "@/lib/editions";
 import { auth, authReady, dataReady, database, hasAccess, siteOrigin } from "@/lib/service";
 
 export const dynamic = "force-dynamic";
@@ -11,8 +12,24 @@ export async function POST(request: Request) {
   try {
     const raw = await request.text();
     if (raw.length > 512) return json({ error: "Request is too large." }, 413);
-    let input: { slug?: unknown; position?: unknown; completed?: unknown };
+    let input: { slug?: unknown; position?: unknown; completed?: unknown; edition?: unknown; part?: unknown };
     try { input = JSON.parse(raw); } catch { return json({ error: "Invalid request." }, 400); }
+
+    // Edition usage: one row per part a member opens, stored in the same table as work progress.
+    if (input.edition !== undefined) {
+      const edition = typeof input.edition === "string" ? findEdition(input.edition) : undefined;
+      if (!edition || !usageParts.includes(input.part as UsagePart)) return json({ error: "Invalid request." }, 400);
+      const client = await auth();
+      const { data: { user } } = await client.auth.getUser();
+      if (!user) return json({ error: "Sign in to save progress." }, 401);
+      if (!await hasAccess(user.id)) return json({ error: "Membership required." }, 403);
+      const { error } = await database().rpc("record_progress", {
+        member: user.id, work_slug: usageKey(edition, input.part as UsagePart), position: 0, done: true,
+      });
+      if (error) throw error;
+      return json({ ok: true });
+    }
+
     const work = typeof input.slug === "string" ? findWork(input.slug) : undefined;
     const position = input.position;
     if (!work || typeof position !== "number" || !Number.isInteger(position) || position < 0 || position > 86_400

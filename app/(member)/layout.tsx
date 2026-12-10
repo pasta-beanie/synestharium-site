@@ -10,19 +10,19 @@ export default async function MemberLayout({ children }: { children: React.React
   const viewer = await requireViewer();
   return <div className="member-shell">
     <aside className="member-rail">
-      <Link href="/dashboard" className="brand"><SeedMark /> Synestharium</Link>
+      <Link href="/edition" className="brand"><SeedMark /> Synestharium</Link>
       <MemberNav variant="rail" />
       <div className="member-rail-foot">
-        {!viewer.member && <Link className="upgrade-link" href="/account/plan">Upgrade to Synestharium+</Link>}
+        {!viewer.member && <Link className="upgrade-link" href="/account/plan">Join The Collective</Link>}
         <AccountLink member={viewer.member} />
       </div>
     </aside>
     <header className="member-topbar">
-      <Link href="/dashboard" className="brand"><SeedMark /> Synestharium</Link>
+      <Link href="/edition" className="brand"><SeedMark /> Synestharium</Link>
       <AccountLink member={viewer.member} compact />
     </header>
     <main id="main" className="member-main">
-      {viewer.dev && <p className="dev-banner mono" role="note">Local preview account ({viewer.member ? "Synestharium+" : "free"}). Not available in production.</p>}
+      {viewer.dev && <p className="dev-banner mono" role="note">Local preview account ({viewer.member ? "The Collective" : "free"}). Not available in production.</p>}
       {children}
     </main>
     <MemberNav variant="bar" />

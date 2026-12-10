@@ -9,8 +9,8 @@ import { Icon } from "./icons";
 export function AccessBadge({ access, viewer }: { access: Access; viewer: Viewer | null }) {
   if (access === "free") return <span className="badge badge-free">Free</span>;
   return viewer?.member
-    ? <span className="badge badge-member">Synestharium+</span>
-    : <span className="badge badge-locked"><Icon name="lock" size={12} /> Synestharium+</span>;
+    ? <span className="badge badge-member">The Collective</span>
+    : <span className="badge badge-locked"><Icon name="lock" size={12} /> The Collective</span>;
 }
 
 export const PlannedBadge = () => <span className="badge badge-planned">Planned</span>;
@@ -39,15 +39,15 @@ export function WorkCard({ work, viewer, status, href }: {
 export function UpgradeGate({ title, returnTo, viewer, children }: {
   title: string; returnTo: string; viewer: Viewer | null; children?: React.ReactNode;
 }) {
-  return <div className="gate" role="region" aria-label={title + " is for Synestharium+ members"}>
+  return <div className="gate" role="region" aria-label={title + " is for members of The Collective"}>
     <span className="gate-icon"><Icon name="lock" size={22} /></span>
     <div>
-      <h2>{title} is part of Synestharium+</h2>
+      <h2>{title} is part of The Collective</h2>
       {children ?? <p>Membership unlocks this and every other member work, room and space.</p>}
       {viewer?.statusUnavailable && <p className="fineprint">We couldn’t confirm your membership just now. Refresh to try again.</p>}
       <div className="actions">
-        <Link className="button primary" href={upgradeHref(returnTo)}>Upgrade to Synestharium+</Link>
-        <Link className="button secondary" href="/plans">Compare plans</Link>
+        <Link className="button primary" href={upgradeHref(returnTo)}>Join The Collective</Link>
+        <Link className="button secondary" href="/collective">What members get</Link>
       </div>
       <p className="fineprint">After checkout you’ll come straight back here.</p>
     </div>

@@ -1,7 +1,7 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 
-const memberRoutes = /^\/(dashboard|community|learn|works|spaces|library|account)(\/|$)/;
+const memberRoutes = /^\/(edition|dashboard|community|learn|works|spaces|library|account)(\/|$)/;
 
 export async function proxy(request: NextRequest) {
   const path = request.nextUrl.pathname + request.nextUrl.search;
@@ -43,8 +43,8 @@ export async function proxy(request: NextRequest) {
 // The header learns the session from /api/session, which is matched so the session is refreshed there.
 export const config = {
   matcher: [
-    "/plans", "/signin", "/membership", "/chat", "/api/session",
-    "/dashboard/:path*", "/community/:path*", "/learn/:path*", "/works/:path*",
+    "/plans", "/collective", "/signin", "/membership", "/chat", "/api/session",
+    "/edition", "/edition/:path*", "/dashboard/:path*", "/community/:path*", "/learn/:path*", "/works/:path*",
     "/spaces/:path*", "/library/:path*", "/account/:path*",
     "/api/chat", "/api/progress", "/api/billing/:path*",
   ],

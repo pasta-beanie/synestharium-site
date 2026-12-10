@@ -8,8 +8,8 @@ import { SeedMark } from "./icons";
  * An Instagram reel behind a click-to-load facade. Nothing is requested from Instagram
  * (no script, no cookies) until the visitor chooses to play, which keeps pages fast and private.
  */
-export function Reel({ embedSrc, pageHref, title, poster, autoload = false }: {
-  embedSrc: string; pageHref: string; title: string; poster?: string; autoload?: boolean;
+export function Reel({ embedSrc, pageHref, title, poster, autoload = false, onPlay }: {
+  embedSrc: string; pageHref: string; title: string; poster?: string; autoload?: boolean; onPlay?: () => void;
 }) {
   const [loaded, setLoaded] = useState(autoload);
   const [height, setHeight] = useState<number | null>(null);
@@ -36,7 +36,7 @@ export function Reel({ embedSrc, pageHref, title, poster, autoload = false }: {
         style={height ? { height } : undefined} allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
         allowFullScreen loading="lazy" />
     ) : (
-      <button type="button" className="reel-facade" onClick={() => setLoaded(true)}>
+      <button type="button" className="reel-facade" onClick={() => { setLoaded(true); onPlay?.(); }}>
         {poster ? <Image src={poster} alt="" fill sizes="(max-width: 700px) 100vw, 400px" />
           : <span className="reel-blank" aria-hidden="true"><SeedMark size={40} /></span>}
         <span className="reel-play">

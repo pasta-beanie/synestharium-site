@@ -8,5 +8,5 @@ export default async function Membership({ searchParams }: { searchParams: Promi
   const { notice } = await searchParams;
   const viewer = await getViewer().catch(() => null);
   if (viewer) redirect(notice === "checkout" ? "/account/plan?checkout=success" : "/account");
-  redirect(notice === "invalid-link" ? "/signin?notice=invalid-link" : "/plans");
+  redirect(notice === "invalid-link" ? "/signin?notice=invalid-link" : "/collective");
 }
