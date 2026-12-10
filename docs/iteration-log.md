@@ -450,6 +450,6 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 ## 67. "Did you mean" link looks like a link
 
-- **What:** checked live, the suggested reel title in change 55 blended into the grey intro text. It now uses the site's standard `text-link` style. File: `app/_ui/closest-transmission.tsx`.
+- **What:** checked live, the suggested reel title in change 55 blended into the grey intro text. It now uses the same underlined, brighter style as links in page footers (`.intro a` added to that rule in `app/style.css`). The first attempt used `text-link`, which is smaller than the sentence around it.
 - **Undo:** revert the commit.
-- **Commit:** `38f4a53`
+- **Commits:** `38f4a53`, then the fix below (revert the newer first)

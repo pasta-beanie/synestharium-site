@@ -35,5 +35,5 @@ export function ClosestTransmission({ options }: { options: Option[] }) {
   }, [options]);
 
   if (!match) return null;
-  return <p className="intro">Did you mean <Link className="text-link" href={"/transmissions/" + match.slug}>{match.title}</Link>?</p>;
+  return <p className="intro">Did you mean <Link href={"/transmissions/" + match.slug}>{match.title}</Link>?</p>;
 }
