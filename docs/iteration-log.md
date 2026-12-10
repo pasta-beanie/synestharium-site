@@ -286,7 +286,7 @@ Commit hashes are listed under each change. A change made of several commits lis
 ## 41. Poster for Your Brain Has More Than One Clock
 
 - **What:** a 540×960 still taken 55% of the way into the reel's local visual-only render (`channels/synestharium/reels/20/visual/visual_generated.mp4`), the same method as change 1's posters. It replaces the generated line figure on its card and player, and becomes its link-preview image and video thumbnail. Files: `public/art/transmissions/your-brain-has-more-than-one-clock.jpg`, one `poster:` line in `content/transmissions.ts`.
-- **Check:** this was the last reel on the site with a local render and no poster. The other 95 without posters would need stills from Instagram, which I haven't downloaded.
+- **Check:** this was the last reel on the site with a local render and no poster. The other 93 without posters would need stills from Instagram, which I haven't downloaded.
 - **Undo:** revert the commit.
 - **Commit:** `6bc5575`
 
