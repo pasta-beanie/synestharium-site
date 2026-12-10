@@ -171,3 +171,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** in the list rows of `/archive` and the theme pages, reels get a narrower 3:4 thumbnail (84px wide on phones, up to 150px on desktop) instead of a wide 16:9 box. Three rules for `.entry-list .entry-vertical` in `app/style.css`.
 - **Why:** checked live on a phone: cropping a tall 9:16 still into 16:9 left a thin black strip where the figure barely showed.
 - **Undo:** revert the commit.
+- **Commit:** `17a05e1`
