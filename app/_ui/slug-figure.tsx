@@ -75,7 +75,7 @@ export function SlugFigure({ slug, vertical = true }: { slug: string; vertical?:
     }
   }
 
-  return <svg className="slug-figure" viewBox={`0 0 ${w} ${h}`} preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+  return <svg className="slug-figure" viewBox={`0 0 ${w} ${h}`} preserveAspectRatio="xMidYMid slice" aria-hidden="true">
     <g fill="none" stroke="currentColor">{parts}</g>
   </svg>;
 }

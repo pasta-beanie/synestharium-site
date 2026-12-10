@@ -75,3 +75,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **Why:** 125 new pages were only reachable by clicking through, and a shared link showed no image.
 - **Undo:** revert the commit, or delete `app/sitemap.ts` / `app/robots.ts` on their own.
 - **Commit:** `0b89351`
+
+## 9. Line figures fill wide boxes too
+
+- **What:** the figure SVG now fills and crops (`preserveAspectRatio="xMidYMid slice"` in `app/_ui/slug-figure.tsx`) instead of fitting inside. In tall card boxes nothing changes; in the wide rows of the archive and theme lists the figure stays full size instead of shrinking to a speck.
+- **Undo:** revert the commit.
