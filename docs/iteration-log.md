@@ -440,3 +440,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** the canonical tags from change 53 replaced the site-wide `alternates` setting, which also held the RSS auto-discovery link, so feed readers given a page address could no longer find the feed. `lib/alternates.ts` now returns both together, and every page that sets a canonical uses it. Files: `lib/alternates.ts` plus the seven pages from change 53.
 - **Undo:** revert the commit (this brings the bug back; reverting 53 as well removes both).
+- **Commit:** `33bbd52`
