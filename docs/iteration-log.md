@@ -158,3 +158,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** the not-found page's main button is now "Browse transmissions" (with the count and a mention of search), then "Synestharium home". The members-only "This month's edition" link moved to a small line for members, since it sent visitors to a sign-in wall. File: `app/not-found.tsx`.
 - **Undo:** revert the commit.
+- **Commit:** `03d2202`
