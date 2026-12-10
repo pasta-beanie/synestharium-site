@@ -325,3 +325,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** the loop (Lissajous) figure took a random phase, and at some phases the curve folds back on itself and draws as a plain arch. The phase now comes from a small table of values that keep each frequency pair an open loop (found by measuring how much of the frame each curve covers), with a few degrees of jitter per slug. Only cards with this kind of figure change. File: `app/_ui/slug-figure.tsx`.
 - **Undo:** revert the commit.
 - **Commit:** `8a040b2`
+
+## 48. Theme chip counts follow the search
+
+- **What:** while a search is typed on `/transmissions`, each theme chip's count shows how many of the matches fall under that theme ("All 3", "The Mind 2", "Reality 0"), and chips with none are dimmed. With no search the counts are the totals, as before. Files: `app/_ui/transmission-browser.tsx`; one rule in `app/style.css`.
+- **Undo:** revert the commit.

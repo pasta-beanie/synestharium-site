@@ -192,6 +192,7 @@ input[type=email], input[type=text], .account-panel input { display: block; widt
 .search-empty { color: var(--muted); padding-block: 24px; }
 .theme-filter button { background: none; font: inherit; font-size: 13px; cursor: pointer; }
 .chip-count { margin-left: 4px; opacity: .6; font-variant-numeric: tabular-nums; }
+.theme-filter button[data-empty]:not([aria-pressed="true"]) { opacity: .4; }
 .theme-line { margin: -4px 0 10px; color: var(--silver); font-size: 15px; }
 .source-note { display: block; margin-top: 4px; color: var(--muted); font-size: 13px; }
 .sources-index { gap: 22px; }

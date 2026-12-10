@@ -64,13 +64,16 @@ export function TransmissionSearch({ items, themes }: { items: SearchItem[]; the
   ];
   const themeTitle = themes.find((option) => option.id === theme)?.title;
   const themeLine = themes.find((option) => option.id === theme)?.line;
-  const counts = new Map(themes.map((option) => [option.id, items.filter((item) => item.themes.includes(option.id)).length]));
+  // Chip counts follow the search text (not the chosen theme), so they show where the current matches sit.
+  const textMatches = items.filter((item) => words.every((word) => item.text.includes(word)));
+  const counts = new Map(themes.map((option) => [option.id, textMatches.filter((item) => item.themes.includes(option.id)).length]));
 
   return <>
     {hidden.length > 0 && <style>{hidden.join(",") + "{display:none}"}</style>}
     <div className="theme-filter" role="group" aria-label="Filter by theme">
-      <button type="button" aria-pressed={!theme} onClick={() => setTheme("")}>All <span className="chip-count">{total}</span></button>
+      <button type="button" aria-pressed={!theme} onClick={() => setTheme("")}>All <span className="chip-count">{textMatches.length}</span></button>
       {themes.map((option) => <button key={option.id} type="button" aria-pressed={theme === option.id}
+        data-empty={counts.get(option.id) === 0 ? "" : undefined}
         onClick={() => setTheme(theme === option.id ? "" : option.id)}>
         {option.title} <span className="chip-count">{counts.get(option.id) ?? 0}</span>
       </button>)}
