@@ -375,3 +375,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** on `/transmissions` the first four cards are on screen when the page opens, but their posters waited for the lazy loader. They now load immediately; every other card stays lazy. `EntryCard` takes an optional `eager` flag. Files: `app/_ui/archive-ui.tsx`, `app/(site)/transmissions/page.tsx`.
 - **Undo:** revert the commit.
 - **Commit:** `f1bfeaa`
+
+## 55. "Did you mean…?" on mistyped reel addresses
+
+- **What:** when an address under `/transmissions/` doesn't exist (a typo, or a link written from memory), the 404 page suggests the reel whose address best covers the typed words, e.g. `/transmissions/brain-spirals` → "Did you mean Your Brain Is Full of Spirals?". It needs at least two matching words (or the only word typed), so unrelated addresses get no suggestion. It runs in the browser from a list of slugs and titles. New file `app/_ui/closest-transmission.tsx`; used in `app/not-found.tsx`.
+- **Undo:** revert the commit.
