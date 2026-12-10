@@ -134,3 +134,8 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** on reel pages the poster still in the player loads eagerly at high priority (`loading="eager" fetchPriority="high"` on the `Image` in `app/_ui/reel.tsx`). It was lazy-loaded, and on the live site the player showed blank for a moment.
 - **Undo:** revert the commit.
 - **Commit:** `5ea8f37`
+
+## 18. Notes don't repeat the synopsis
+
+- **What:** on a reel page, a note paragraph identical to the synopsis under the title is skipped, so the page doesn't say the same line twice. In `app/(site)/transmissions/[slug]/page.tsx`. The data is unchanged.
+- **Undo:** revert the commit.

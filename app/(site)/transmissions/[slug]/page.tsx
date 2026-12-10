@@ -29,6 +29,8 @@ export default async function TransmissionPage({ params }: { params: Promise<{ s
   if (!entry) notFound();
   const related = relatedEntries(entry.slug, entry.related);
   const { newer, older } = adjacentTransmissions(entry.slug);
+  // The synopsis already sits under the title, so a note paragraph that repeats it word for word is skipped.
+  const notes = (entry.notes ?? []).filter((paragraph) => paragraph.trim() !== entry.synopsis.trim());
   // Structured data for search engines. Google needs a thumbnail for a video, so only reels with a poster carry it.
   const site = new URL(process.env.SITE_URL || "https://synestharium.com").origin;
   const [minutes, seconds] = (entry.duration ?? "").split(":").map(Number);
@@ -76,9 +78,9 @@ export default async function TransmissionPage({ params }: { params: Promise<{ s
       </div>
     </div>
 
-    {entry.notes && entry.notes.length > 0 && <section className="detail-block" aria-labelledby="notes-title">
+    {notes.length > 0 && <section className="detail-block" aria-labelledby="notes-title">
       <h2 id="notes-title" className="label mono">Notes</h2>
-      <div className="prose notes">{entry.notes.map((paragraph, index) => <p key={index}>{paragraph}</p>)}</div>
+      <div className="prose notes">{notes.map((paragraph, index) => <p key={index}>{paragraph}</p>)}</div>
     </section>}
 
     {entry.transcript && entry.transcript.length > 0 && <section className="detail-block" aria-labelledby="transcript-title">
