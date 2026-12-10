@@ -142,7 +142,7 @@ input[type=email], input[type=text], .account-panel input { display: block; widt
 .entry-grid-vertical { grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); margin-bottom: 28px; }
 /* Homepage: a fixed count of columns so the eight latest reels always fill whole rows. */
 .home-reels { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-@media (max-width: 820px) { .home-reels { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 14px; } }
+@media (max-width: 820px) { .home-reels { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 14px; } .home-reels > :nth-child(n+5) { display: none; } }
 .entry { display: grid; gap: 14px; align-content: start; }
 .entry-art { display: block; position: relative; overflow: hidden; background: var(--panel); aspect-ratio: 16 / 9; }
 .entry-vertical .entry-art { aspect-ratio: 9 / 16; }

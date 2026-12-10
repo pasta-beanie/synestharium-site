@@ -140,3 +140,9 @@ Commit hashes are listed under each change. A change made of several commits lis
 - **What:** on a reel page, a note paragraph identical to the synopsis under the title is skipped, so the page doesn't say the same line twice. In `app/(site)/transmissions/[slug]/page.tsx`. The data is unchanged.
 - **Undo:** revert the commit.
 - **Commit:** `cb84703`
+
+## 19. Homepage on phones: four reels, not eight
+
+- **What:** below 820px wide the homepage reel grid shows the newest four (two full rows) and hides the other four, which still show on wider screens. One rule in the `.home-reels` media query in `app/style.css`.
+- **Why:** eight tall 9:16 cards made a very long scroll before the rest of the homepage.
+- **Undo:** revert the commit.
