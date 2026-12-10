@@ -152,3 +152,4 @@ Commit hashes are listed under each change. A change made of several commits lis
 
 - **What:** a 1200×630 preview image (`public/art/og.jpg`: the seed mark from `public/art/seed.jpg`, centred on black) is now the default Open Graph and Twitter image for every page, with the site name. Reel pages with a poster still use the poster; reel pages without one now get this image instead of none. Files: `app/layout.tsx`, `app/(site)/transmissions/[slug]/page.tsx`.
 - **Undo:** revert the commit.
+- **Commit:** `74bf478`
